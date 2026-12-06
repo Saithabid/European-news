@@ -1,6 +1,166 @@
 [
   {
     "region": "Europe",
+    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 18:55:01 GMT",
+    "source": "BBC News",
+    "id": "c075def5af2db639a844ffee13078ffd",
+    "fetched_at": "2026-12-06T01:22:55.556937+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 20:46:13 GMT",
+    "source": "BBC News",
+    "id": "ee9c9750e0716b24e0b39d7d82fb1cc5",
+    "fetched_at": "2026-12-06T01:22:55.556935+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
+    "summary": "Addressing the Doha Forum in Qatar, Syria's president presented his country as an emerging destination for investment and energy transit, while Turkey called for greater regional security cooperation and Russia reaffirmed its opposition to Ukraine joining NATO.",
+    "link": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
+    "published": "Sat, 05 Dec 2026 21:21:20 +0100",
+    "source": "News | Euronews RSS",
+    "id": "fda856ba7bc429133c2970b540d42499",
+    "fetched_at": "2026-12-06T01:22:55.556933+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+    "summary": "Hezbollah has refused to disarm until Israel withdraws from areas it occupies in southern Lebanon, some of which have been levelled by detonations.",
+    "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+    "published": "Sat, 05 Dec 2026 21:24:09 +0100",
+    "source": "News | Euronews RSS",
+    "id": "ae529434eef01f61975924d7b70d8b6b",
+    "fetched_at": "2026-12-06T01:22:55.556931+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+    "summary": "Former US Army Major Nidal Hasan has been executed at Fort Hood, more than 17 years after killing 13 people in a shooting at the Texas military base.",
+    "link": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+    "published": "Sat, 05 Dec 2026 21:40:07 +0100",
+    "source": "News | Euronews RSS",
+    "id": "b7aa6b32d9da5bf019ba1a78094f50f4",
+    "fetched_at": "2026-12-06T01:22:55.556929+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 20:16:36 GMT",
+    "source": "BBC News",
+    "id": "744fa2ce6212d7290b87a34cc14a425a",
+    "fetched_at": "2026-12-06T01:22:55.556926+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+    "summary": "Russia&apos;s Emergency Ministry says five people died in a fire at the Sarov nuclear research center, with radiation levels reported normal and no threat.",
+    "link": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+    "published": "Fri, 04 Dec 2026 12:53:29 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "1ef230e63714c2f97d13da7eccdc518a",
+    "fetched_at": "2026-12-06T01:22:55.556924+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+    "summary": "A jet with a Cuban flag painted on its tail flew low over Havana, prompting President Miguel Díaz-Canel to denounce the flight as a &quot;provocation.&quot;",
+    "link": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
+    "published": "Fri, 04 Dec 2026 13:47:43 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "1340e053d71b3c9517a4bf6c112af0bf",
+    "fetched_at": "2026-12-06T01:22:55.556921+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
+    "summary": "Drone warfare caused an estimated 9,000 fatalities in Africa in the past year, with Sudan&apos;s SAF and RSF conflict driving the deadly surge, experts warn.",
+    "link": "https://www.foxnews.com/world/terrifying-ghost-drone-strikes-changing-face-war-africa",
+    "published": "Fri, 04 Dec 2026 15:46:28 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "389f245fe7f8350294c3148e4e72257c",
+    "fetched_at": "2026-12-06T01:22:55.556892+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Nayib Bukele says Salvadoran troops, Haitian forces stormed coastal gang stronghold in sea raid",
+    "summary": "Nayib Bukele says Salvadoran troops joined Haitian forces in an overnight raid to seize a power plant and Coast Guard base in gang-controlled Carrefour.",
+    "link": "https://www.foxnews.com/world/nayib-bukele-salvadoran-troops-haitian-forces-stormed-coastal-gang-stronghold-sea-raid",
+    "published": "Fri, 04 Dec 2026 17:42:20 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "1a99f06a45606fb18f22fde573760f10",
+    "fetched_at": "2026-12-06T01:22:54.477488+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+    "summary": "GoPro footage shows Hamas fighters using a Gaza warehouse with World Central Kitchen aid boxes as a combat base, the IDF says, as U.N. pressure mounts.",
+    "link": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+    "published": "Sat, 05 Dec 2026 15:18:25 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "020d0456021db3deee767a2ce23bccce",
+    "fetched_at": "2026-12-06T01:22:53.381693+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+    "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+    "published": "Fri, 04 Dec 2026 12:45:22 -0500",
+    "source": "NPR Topics: World",
+    "id": "8376ffd8b5b029528e0011083762463e",
+    "fetched_at": "2026-12-06T01:22:52.300286+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+    "published": "Sat, 05 Dec 2026 17:48:43 -0500",
+    "source": "NPR Topics: World",
+    "id": "4ded0d6b978e3b57988786506c536e05",
+    "fetched_at": "2026-12-06T01:22:51.224753+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 03:48:08 GMT",
+    "source": "BBC News",
+    "id": "5cc186f2b3add56ec35918d0c22449e0",
+    "fetched_at": "2026-12-06T01:22:50.146039+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 19:04:15 GMT",
+    "source": "BBC News",
+    "id": "ccc509790115f5288aa0e8bc3ebd18aa",
+    "fetched_at": "2026-12-06T01:22:49.070222+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+    "source": "BBC News",
+    "id": "fcf082ca26e55cf70cb17ef5ca68973d",
+    "fetched_at": "2026-12-06T01:22:47.987863+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Latest news bulletin | December 5th, 2026 – Midday",
     "summary": "Catch up with the most important stories from around Europe and beyond this December 5th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
     "link": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday",
@@ -438,165 +598,5 @@
     "source": "NPR Topics: World",
     "id": "396694cf88a615e25f82d456eee8e0b5",
     "fetched_at": "2026-12-05T10:00:11.133469+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-    "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-    "published": "Thu, 03 Dec 2026 12:34:54 -0500",
-    "source": "NPR Topics: World",
-    "id": "f49f2730d77f1f524fd32b7a104079be",
-    "fetched_at": "2026-12-05T10:00:10.032173+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-    "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-    "published": "Fri, 04 Dec 2026 01:32:22 -0500",
-    "source": "NPR Topics: World",
-    "id": "c43aa27ab3d60c4172031ef098f838e1",
-    "fetched_at": "2026-12-05T10:00:08.919826+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "The biggest revelations of Jensen Huang's week in Washington",
-    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 05 Dec 2026 02:08:26 GMT",
-    "source": "BBC News",
-    "id": "75a48f4ea8f986aba7d65f5cd6eedfe4",
-    "fetched_at": "2026-12-05T10:00:07.802573+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-    "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 05 Dec 2026 05:25:10 GMT",
-    "source": "BBC News",
-    "id": "70bae605f916a13b563e9cf25a35c6ee",
-    "fetched_at": "2026-12-05T10:00:06.671829+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-    "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 05 Dec 2026 03:44:06 GMT",
-    "source": "BBC News",
-    "id": "101f0440dc9a224be0fbd18c0c383e7a",
-    "fetched_at": "2026-12-05T10:00:05.560696+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-    "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 04 Dec 2026 20:54:46 GMT",
-    "source": "BBC News",
-    "id": "f7cb80ea98ec4dbe37ea999f3925d112",
-    "fetched_at": "2026-12-05T00:26:17.615359+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-    "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-    "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 04 Dec 2026 19:02:19 GMT",
-    "source": "BBC News",
-    "id": "f2c4ea8063dc6a55dccedb20cfe429be",
-    "fetched_at": "2026-12-05T00:26:17.615357+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Eisenkot promises new Israel government next week without Netanyahu",
-    "summary": "Gadi Eisenkot announced he'd unveil Israel's new government next week after rejecting Netanyahu's call for unity.",
-    "link": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-    "published": "Fri, 04 Dec 2026 17:47:59 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0ccb4305fe8c3a9ae336bb2cb83c7612",
-    "fetched_at": "2026-12-05T00:26:17.615355+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 4th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 4th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-evening",
-    "published": "Fri, 04 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ab6ef601abc0595c6b57aa7a46fd46cb",
-    "fetched_at": "2026-12-05T00:26:17.615354+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Brazilian president warns Mercosur allies over independent trade deals",
-    "summary": "The Brazilian president warned on Friday that Brazil could negotiate trade agreements on its own in response to efforts by Argentina and Uruguay to secure bilateral deals with third countries.",
-    "link": "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
-    "published": "Fri, 04 Dec 2026 19:49:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "d85cfa5f5becbba1d0a60648d4c54540",
-    "fetched_at": "2026-12-05T00:26:17.615352+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US Supreme Court refuses to halt execution of military base shooter",
-    "summary": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
-    "link": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
-    "published": "Fri, 04 Dec 2026 22:30:28 +0100",
-    "source": "News | Euronews RSS",
-    "id": "2cf79d2ab124ec703a656385dca80a11",
-    "fetched_at": "2026-12-05T00:26:17.615350+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-    "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 02 Dec 2026 13:50:57 GMT",
-    "source": "BBC News",
-    "id": "f7f05d4c7da42b45f532c9b1209071c0",
-    "fetched_at": "2026-12-05T00:26:17.615348+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-    "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 02 Dec 2026 16:57:18 GMT",
-    "source": "BBC News",
-    "id": "8a261b0a50aad9cc15ac551a6a2a96c9",
-    "fetched_at": "2026-12-05T00:26:17.615346+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Rubio warns Ukraine war risks spreading into other countries",
-    "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 02 Dec 2026 23:41:16 GMT",
-    "source": "BBC News",
-    "id": "6f448c2fee9a7dfa4c225b4f0e25a4a6",
-    "fetched_at": "2026-12-05T00:26:17.615344+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Norway ousts Nobel Peace Prize chair in rare move",
-    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 03 Dec 2026 15:17:53 GMT",
-    "source": "BBC News",
-    "id": "456706218ad479ab4dd04d43c922d086",
-    "fetched_at": "2026-12-05T00:26:17.615342+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 04 Dec 2026 18:34:47 GMT",
-    "source": "BBC News",
-    "id": "599fa50626fd58a9bb7bd0c488eeb08d",
-    "fetched_at": "2026-12-05T00:26:17.615340+00:00"
   }
 ]
