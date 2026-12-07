@@ -1,6 +1,266 @@
 [
   {
     "region": "Europe",
+    "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 10:27:14 GMT",
+    "source": "BBC News",
+    "id": "8aaf9e0ae444fa230afaacc869d032f2",
+    "fetched_at": "2026-12-07T10:49:57.554108+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "South Africa's ports face fresh disruption after cyber threat",
+    "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 08:37:10 GMT",
+    "source": "BBC News",
+    "id": "81d24812530c426c666b20ae3ad3f4c7",
+    "fetched_at": "2026-12-07T10:49:57.554107+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+    "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 07:39:15 GMT",
+    "source": "BBC News",
+    "id": "2b086eb23fc0d6bae73797949c1a1ca4",
+    "fetched_at": "2026-12-07T10:49:57.554105+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+    "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 04:25:00 GMT",
+    "source": "BBC News",
+    "id": "0be1985373843cad8965cec6eec25d3a",
+    "fetched_at": "2026-12-07T10:49:57.554104+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef, state media says",
+    "summary": "Police have arrested and charged two boys, aged 12 and 17, with attempted murder, while a 15-year-old girl has been charged with gang assault, the New York Times daily reported.",
+    "link": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says",
+    "published": "Mon, 07 Dec 2026 07:48:40 +0100",
+    "source": "News | Euronews RSS",
+    "id": "0dd82c1c70b79bbb8be72d9552588151",
+    "fetched_at": "2026-12-07T10:49:57.554103+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
+    "summary": "Since 2015, fewer than 30 pieces believed to be from the aircraft, including bits of wing, landing gear and fuselage, have washed ashore thousands of kilometres apart, from Réunion to Mozambique.",
+    "link": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
+    "published": "Mon, 07 Dec 2026 08:28:27 +0100",
+    "source": "News | Euronews RSS",
+    "id": "09d6d73b73f427f81c3386a4cddb9998",
+    "fetched_at": "2026-12-07T10:49:57.554101+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Brazil: Rio de Janeiro unveils giant 80-metre Christmas tree on Botafogo Beach",
+    "summary": "An 80-metre Christmas tree illuminated by more than 2.3 million LED lights has been unveiled on Rio de Janeiro's Botafogo Beach. A spectacular fireworks display marked the start of the festive season.",
+    "link": "https://www.euronews.com/video/2026/12/07/brazil-rio-de-janeiro-unveils-giant-80-metre-christmas-tree-on-botafogo-beach",
+    "published": "Mon, 07 Dec 2026 08:45:14 +0100",
+    "source": "News | Euronews RSS",
+    "id": "d0cc3bb9eab1b23b435673f57f131a96",
+    "fetched_at": "2026-12-07T10:49:57.554100+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
+    "summary": "Thousands of supporters gathered in Banjul, on Sunday 6 December 2026, to celebrate President Adama Barrow's re-election. The incumbent secured a third five-year term with around 39% of the vote.",
+    "link": "https://www.euronews.com/video/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
+    "published": "Mon, 07 Dec 2026 09:59:33 +0100",
+    "source": "News | Euronews RSS",
+    "id": "3f792cd0a5649b5694c8c628b4ea8b98",
+    "fetched_at": "2026-12-07T10:49:57.554098+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "German president Steinmeier visits Holocaust memorial, warns Jews face growing threats",
+    "summary": "During a visit to Israel, German President Frank-Walter Steinmeier condemns the resurgence of antisemitism in Germany as “shameful” and says Jewish institutions, schools and kindergartens need greater protection.",
+    "link": "https://www.euronews.com/2026/12/07/german-president-steinmeier-visits-holocaust-memorial-warns-jews-face-growing-threats",
+    "published": "Mon, 07 Dec 2026 10:20:03 +0100",
+    "source": "News | Euronews RSS",
+    "id": "2b32ee44916f221d507865f8f38acfc0",
+    "fetched_at": "2026-12-07T10:49:57.554096+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Meet the Azerbaijani weavers behind Trump's viral silk carpet",
+    "summary": "Weavers at a state workshop in Guba spent three and a half months hand-tying the carpet President Aliyev gifted to Trump, who called it a \"magnificent masterpiece\". They tell Euronews about the traditional craft and the importance of this special gift which has since gone viral.",
+    "link": "https://www.euronews.com/2026/12/07/meet-the-azerbaijani-weavers-behind-trumps-viral-silk-carpet",
+    "published": "Mon, 07 Dec 2026 10:28:11 +0100",
+    "source": "News | Euronews RSS",
+    "id": "b674556e48755e77e40309a3804ec7f8",
+    "fetched_at": "2026-12-07T10:49:57.554095+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Uzbekistan looks to deepen economic ties with Qatar and the Gulf",
+    "summary": "Uzbekistan's investment minister told Euronews that the country's joint investment portfolio with Qatar exceeds $6 billion, highlighting opportunities in energy and infrastructure.",
+    "link": "https://www.euronews.com/2026/12/07/uzbekistan-looks-to-deepen-economic-ties-with-qatar-and-the-gulf",
+    "published": "Mon, 07 Dec 2026 10:44:18 +0100",
+    "source": "News | Euronews RSS",
+    "id": "2ce700b3193800fe1e06c810cc858811",
+    "fetched_at": "2026-12-07T10:49:57.554093+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Cuba gets 36-tonne EU-UN medical aid shipment amid medicine shortages",
+    "summary": "The island, mired in a serious crisis of social and health supplies worsened by the US blockade, will receive 36 tonnes of obstetric, first-aid and family and sexual planning material.",
+    "link": "https://www.euronews.com/2026/12/07/cuba-gets-36-tonne-eu-un-medical-aid-shipment-amid-medicine-shortages",
+    "published": "Mon, 07 Dec 2026 10:56:11 +0100",
+    "source": "News | Euronews RSS",
+    "id": "c96b73c85e4b652c4d3cdb939a62b5bd",
+    "fetched_at": "2026-12-07T10:49:57.554092+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
+    "summary": "At least three people have died and several others are missing after torrential rains battered Ecuador's Pacific coast. Hundreds of homes have been damaged, with the town of San Vicente particularly hard hit.",
+    "link": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
+    "published": "Mon, 07 Dec 2026 11:04:52 +0100",
+    "source": "News | Euronews RSS",
+    "id": "09cbe02c43eefe5a603055b9ae82de58",
+    "fetched_at": "2026-12-07T10:49:57.554090+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
+    "summary": "Far-right politicians have criticised Eisenkot's reliance on Arab parties, whose leaders have mostly declined to clearly assign a terrorist label to Hamas, which on 7 October 2023 led the deadliest attack ever on Israel.",
+    "link": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+    "published": "Mon, 07 Dec 2026 11:27:23 +0100",
+    "source": "News | Euronews RSS",
+    "id": "906e3f5e18e01da8a31193bbbcf20bf8",
+    "fetched_at": "2026-12-07T10:49:57.554088+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 20:16:36 GMT",
+    "source": "BBC News",
+    "id": "744fa2ce6212d7290b87a34cc14a425a",
+    "fetched_at": "2026-12-07T10:49:57.554086+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+    "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 07:41:57 GMT",
+    "source": "BBC News",
+    "id": "3d97a732931561e65635dc21630b2d1a",
+    "fetched_at": "2026-12-07T10:49:57.554083+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+    "summary": "GoPro footage shows Hamas fighters using a Gaza warehouse with World Central Kitchen aid boxes as a combat base, the IDF says, as U.N. pressure mounts.",
+    "link": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+    "published": "Sat, 05 Dec 2026 15:18:25 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "020d0456021db3deee767a2ce23bccce",
+    "fetched_at": "2026-12-07T10:49:57.554082+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
+    "summary": "Volodymyr Zelenskyy dared Vladimir Putin to attend the Florida G20 summit and offered to meet if invited, questioning why President Trump left Ukraine off the guest list.",
+    "link": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+    "published": "Sun, 06 Dec 2026 21:47:51 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "c6ed06401419991a5735c286bff8ac6c",
+    "fetched_at": "2026-12-07T10:49:57.554079+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+    "published": "Sat, 05 Dec 2026 17:48:43 -0500",
+    "source": "NPR Topics: World",
+    "id": "4ded0d6b978e3b57988786506c536e05",
+    "fetched_at": "2026-12-07T10:49:57.554045+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+    "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
+    "published": "Sun, 06 Dec 2026 03:53:14 -0500",
+    "source": "NPR Topics: World",
+    "id": "a557aed18ee145234632e61b21935dbe",
+    "fetched_at": "2026-12-07T10:49:56.478821+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "published": "Sun, 06 Dec 2026 04:20:25 -0500",
+    "source": "NPR Topics: World",
+    "id": "4c5bbb3633f6e2561f25bd5375e62996",
+    "fetched_at": "2026-12-07T10:49:55.384032+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 03:48:08 GMT",
+    "source": "BBC News",
+    "id": "5cc186f2b3add56ec35918d0c22449e0",
+    "fetched_at": "2026-12-07T10:49:54.282568+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 05:25:10 GMT",
+    "source": "BBC News",
+    "id": "70bae605f916a13b563e9cf25a35c6ee",
+    "fetched_at": "2026-12-07T10:49:53.190972+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "49ers win again as Patriots sweep Bills - NFL week 13",
+    "summary": "The San Francisco 49ers stand alone as the NFL pacesetters after the Buffalo Bills' win streak was halted on Sunday.",
+    "link": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 06:35:42 GMT",
+    "source": "BBC News",
+    "id": "f3c19e547bee7670c1ed6381463ab41c",
+    "fetched_at": "2026-12-07T10:49:52.104222+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 20:46:13 GMT",
+    "source": "BBC News",
+    "id": "ee9c9750e0716b24e0b39d7d82fb1cc5",
+    "fetched_at": "2026-12-07T10:49:50.998870+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+    "source": "BBC News",
+    "id": "fcf082ca26e55cf70cb17ef5ca68973d",
+    "fetched_at": "2026-12-07T10:49:49.891849+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Gambian president wins third term in tight election",
     "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
     "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
@@ -338,265 +598,5 @@
     "source": "BBC News",
     "id": "149025d27d75047e14d379c0a5528e8f",
     "fetched_at": "2026-12-06T18:25:42.322311+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 6th, 2026 – Midday",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
-    "published": "Sun, 06 Dec 2026 12:00:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0281e48d975f487ccca9a671b842c257",
-    "fetched_at": "2026-12-06T18:25:42.322309+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Turkish Cypriots head to the polls in pivotal parliamentary and local elections",
-    "summary": "The vote comes a year after Turkish Cypriots overwhelmingly elected Tufan Erhürman as president of the self-declared territory in the island's north. Erhürman is a pro-reunification figure who is in favour of resuming talks with Greek Cypriots.",
-    "link": "https://www.euronews.com/2026/12/06/turkish-cypriots-head-to-the-polls-in-pivotal-parliamentary-and-local-elections",
-    "published": "Sun, 06 Dec 2026 13:35:36 +0100",
-    "source": "News | Euronews RSS",
-    "id": "a0677404f0c0d1b74d079b0e011bf7da",
-    "fetched_at": "2026-12-06T18:25:42.322308+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Qatar urges Europe to work together with the Gulf as one bloc during Doha Forum meetings",
-    "summary": "Qatar and the Gulf are seeking cooperation with Europe as one bloc, in a joint effort to address global wars and geopolitical rivalries. During high-level meetings at the Doha Forum in Qatar, European and Gulf leaders discussed the urgency for diplomacy and cooperation in defence, energy and trade.",
-    "link": "https://www.euronews.com/2026/12/06/qatar-urges-europe-to-work-together-with-the-gulf-as-one-bloc-during-doha-forum-meetings",
-    "published": "Sun, 06 Dec 2026 14:08:08 +0100",
-    "source": "News | Euronews RSS",
-    "id": "9d7e9a4571d552da53507b1b6b93c211",
-    "fetched_at": "2026-12-06T18:25:42.322306+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
-    "summary": "Around 500 people dressed as Santa Claus paraded through the streets of Chișinău on Saturday 5 December 2026, marking the start of the festive season. The festivities culminated in the lighting of the city's Christmas tree as heavy snow began to fall.",
-    "link": "https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market",
-    "published": "Sun, 06 Dec 2026 14:31:53 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ddb6f5a319ab433a9e4ab5546e2d3734",
-    "fetched_at": "2026-12-06T18:25:42.322303+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-    "summary": "The current Ebola epidemic has already killed over 6,200 people in the DR Congo since it was declared in May.",
-    "link": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-    "published": "Sun, 06 Dec 2026 17:20:22 +0100",
-    "source": "News | Euronews RSS",
-    "id": "aad4ec476e826d7d0a73853c7e01e797",
-    "fetched_at": "2026-12-06T18:25:42.322301+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 6th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
-    "published": "Sun, 06 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ea395d0db094b191907287e396d84ca4",
-    "fetched_at": "2026-12-06T18:25:42.322299+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-    "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 03 Dec 2026 18:48:17 GMT",
-    "source": "BBC News",
-    "id": "9a7fccd0267bcca7e6409181cff0e6c5",
-    "fetched_at": "2026-12-06T18:25:42.322297+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
-    "summary": "A U.S. F-16 pilot was rescued by a Saronic Corsair drone boat after crashing near the Strait of Hormuz, as officials say the cause remains unknown.",
-    "link": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
-    "published": "Fri, 04 Dec 2026 20:18:40 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "0acdb4166580a0e2f4fcefda648cb842",
-    "fetched_at": "2026-12-06T18:25:42.322265+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
-    "summary": "Kazakhstan and Kyrgyzstan pressed Moscow to return citizens recruited into the Russian military under the guise of civilian jobs, reports say.",
-    "link": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
-    "published": "Fri, 04 Dec 2026 20:26:09 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "dff63a188a650caf53942b53a0941b08",
-    "fetched_at": "2026-12-06T18:25:41.236719+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
-    "summary": "Gadi Eisenkot sits at just 47 Knesset seats with hours left before Sunday&apos;s deadline, courting Haredi and Arab parties to oust Benjamin Netanyahu.",
-    "link": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
-    "published": "Sun, 06 Dec 2026 07:39:16 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "5f0506c5d26e0add3d25371c83b963ff",
-    "fetched_at": "2026-12-06T18:25:40.153087+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Israeli strike kills Hamas military chief in Gaza",
-    "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-    "published": "Sun, 06 Dec 2026 09:55:35 -0500",
-    "source": "NPR Topics: World",
-    "id": "1aa25a7976f9e715acf31683d5081bed",
-    "fetched_at": "2026-12-06T18:25:39.061991+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-    "published": "Sun, 06 Dec 2026 12:13:38 -0500",
-    "source": "NPR Topics: World",
-    "id": "55e7a993a69ef4b1aacb2f0d4270a6d1",
-    "fetched_at": "2026-12-06T18:25:37.976720+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 16:45:33 GMT",
-    "source": "BBC News",
-    "id": "09e714b8e5365addbfb764d2c647c1b1",
-    "fetched_at": "2026-12-06T18:25:36.886574+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "summary": "Schumer, who first won election to public office in 1974,  said on Sunday that \"this is where I pass the baton\".",
-    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 18:02:44 GMT",
-    "source": "BBC News",
-    "id": "86d6022fe8fa121e51abb4530bc123d4",
-    "fetched_at": "2026-12-06T18:25:35.801050+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 01:04:36 GMT",
-    "source": "BBC News",
-    "id": "bdc33d66f5f3e833f9e8c7ceef888fb5",
-    "fetched_at": "2026-12-06T18:25:34.705512+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Surfer dies in shark attack in eastern Australia",
-    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 03:04:45 GMT",
-    "source": "BBC News",
-    "id": "e4c0331023c9aee448eee445feece268",
-    "fetched_at": "2026-12-06T09:43:34.788333+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 09:08:08 GMT",
-    "source": "BBC News",
-    "id": "0be7a3656db617c2ff866e9300d7468d",
-    "fetched_at": "2026-12-06T09:43:34.788332+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-    "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 06 Dec 2026 09:12:23 GMT",
-    "source": "BBC News",
-    "id": "58666185070ea67d5a281a58c0a16105",
-    "fetched_at": "2026-12-06T09:43:34.788330+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 6th, 2026 – Morning",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
-    "published": "Sun, 06 Dec 2026 07:00:32 +0100",
-    "source": "News | Euronews RSS",
-    "id": "53ddfefc93b32dc37a5f943d5d6a9986",
-    "fetched_at": "2026-12-06T09:43:34.788329+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats",
-    "summary": "The head of MI6 has warned that artificial intelligence could accelerate cyberattacks, enable the development of dangerous weapons and outpace human ability to control it.",
-    "link": "https://www.euronews.com/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats",
-    "published": "Sun, 06 Dec 2026 07:03:42 +0100",
-    "source": "News | Euronews RSS",
-    "id": "da151cbc16d97ba174cc863851c85415",
-    "fetched_at": "2026-12-06T09:43:34.788327+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US military carries out execution of Fort Hood attacker by firing squad",
-    "summary": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\"",
-    "link": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-    "published": "Sun, 06 Dec 2026 07:51:13 +0100",
-    "source": "News | Euronews RSS",
-    "id": "b2993aa1366ba5ce20fc03ed4bfdf7b7",
-    "fetched_at": "2026-12-06T09:43:34.788325+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
-    "summary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
-    "link": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
-    "published": "Sun, 06 Dec 2026 08:39:22 +0100",
-    "source": "News | Euronews RSS",
-    "id": "5d22f1d9976f52dda369fd223a29cd39",
-    "fetched_at": "2026-12-06T09:43:34.788323+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-    "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 02 Dec 2026 16:57:18 GMT",
-    "source": "BBC News",
-    "id": "8a261b0a50aad9cc15ac551a6a2a96c9",
-    "fetched_at": "2026-12-06T09:43:34.788321+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Rubio warns Ukraine war risks spreading into other countries",
-    "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 02 Dec 2026 23:41:16 GMT",
-    "source": "BBC News",
-    "id": "6f448c2fee9a7dfa4c225b4f0e25a4a6",
-    "fetched_at": "2026-12-06T09:43:34.788289+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Norway ousts Nobel Peace Prize chair in rare move",
-    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 03 Dec 2026 15:17:53 GMT",
-    "source": "BBC News",
-    "id": "456706218ad479ab4dd04d43c922d086",
-    "fetched_at": "2026-12-06T09:43:33.685558+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 04 Dec 2026 18:34:47 GMT",
-    "source": "BBC News",
-    "id": "599fa50626fd58a9bb7bd0c488eeb08d",
-    "fetched_at": "2026-12-06T09:43:32.597780+00:00"
   }
 ]
