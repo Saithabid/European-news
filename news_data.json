@@ -1,6 +1,376 @@
 [
   {
     "region": "Europe",
+    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 19:31:06 GMT",
+    "source": "BBC News",
+    "id": "b478e62cd8d64fa3fcd946876167dedb",
+    "fetched_at": "2026-12-09T00:28:24.346012+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 17:18:43 GMT",
+    "source": "BBC News",
+    "id": "149d44d9716271e994f64d0dd559f7af",
+    "fetched_at": "2026-12-09T00:28:24.346011+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Slovenian botanical garden lights up for Christmas with 2.3 million lights",
+    "summary": "A Slovenian botanical garden is twinkling with 2.3 million Christmas lights. Visitors are also adding their wishes to a giant letter to Santa Claus, now stretching 130 metres.",
+    "link": "https://www.euronews.com/video/2026/12/08/slovenian-botanical-garden-lights-up-for-christmas-with-23-million-lights",
+    "published": "Tue, 08 Dec 2026 17:12:52 +0100",
+    "source": "News | Euronews RSS",
+    "id": "15309a3246afd70a9fef1d92ae199caa",
+    "fetched_at": "2026-12-09T00:28:24.346010+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Wedged between Russia and China, Mongolia pitches itself as an AI data hub",
+    "summary": "Deputy Prime Minister Togmidyn Dorjkhand tells Euronews at the Doha Forum that Mongolia, a democracy between Russia and China, offers partners from Europe to the Gulf cheap clean power and 40% cheaper cooling for the data centres behind AI.",
+    "link": "https://www.euronews.com/2026/12/08/wedged-between-russia-and-china-mongolia-pitches-itself-as-an-ai-data-hub",
+    "published": "Tue, 08 Dec 2026 17:39:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "637a2fb1c211614bf6926e3668b3b9c8",
+    "fetched_at": "2026-12-09T00:28:24.346008+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 8th, 2026 – Evening",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 8th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-evening",
+    "published": "Tue, 08 Dec 2026 18:00:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "be5aece770dec1abde899a038e56f17c",
+    "fetched_at": "2026-12-09T00:28:24.346007+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Norway's foreign minister warns world could 'get worse quickly' in 2027",
+    "summary": "Norway's Foreign Minister Espen Barth Eide tells Euronews at the Doha Forum that the world could deteriorate quickly in 2027, while Norway keeps Europe supplied with energy, the Arctic remains stable and its decades of mediation experience back efforts to end today's wars.",
+    "link": "https://www.euronews.com/2026/12/08/norways-foreign-minister-warns-world-could-get-worse-quickly-in-2027",
+    "published": "Tue, 08 Dec 2026 18:23:54 +0100",
+    "source": "News | Euronews RSS",
+    "id": "a6725ddb01ac70a51c841a259e0ac645",
+    "fetched_at": "2026-12-09T00:28:24.346006+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Two years after al-Assad's fall, Syrian minorities in Homs say attacks continue",
+    "summary": "Two years after Bashar al-Assad's fall, Homs has shown signs of revival, but residents told Euronews of shootings, online incitement and institutional change. A rights monitor has documented 500 killings in the province in 18 months that it said were identity-driven.",
+    "link": "https://www.euronews.com/2026/12/08/two-years-after-al-assads-fall-syrian-minorities-in-homs-say-attacks-continue",
+    "published": "Tue, 08 Dec 2026 19:42:07 +0100",
+    "source": "News | Euronews RSS",
+    "id": "1878ec81540cda65b12ebf7cbbd35985",
+    "fetched_at": "2026-12-09T00:28:24.346005+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Trump's communications director Steven Cheung leaving White House",
+    "summary": "His exit follows the departures of former White House Press Secretary Karoline Leavitt and former White House Chief of Staff Susie Wiles.",
+    "link": "https://www.euronews.com/2026/12/08/trumps-communications-director-steven-cheung-leaving-white-house",
+    "published": "Tue, 08 Dec 2026 21:14:44 +0100",
+    "source": "News | Euronews RSS",
+    "id": "8d7e15ffeabd2d50c6d3dbc85b9f8f44",
+    "fetched_at": "2026-12-09T00:28:24.346003+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Iran strikes Qatari tanker as Gulf states project new regional security reality",
+    "summary": "A new Iranian attack on a Qatari ship signals Tehran’s military determination to continue its grip on the Strait of Hormuz, against the US blockade, just as the Gulf nations seek to build their response to the fundamental reshape of the region, living side by side with Iran \"for eternity\".",
+    "link": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
+    "published": "Tue, 08 Dec 2026 21:43:45 +0100",
+    "source": "News | Euronews RSS",
+    "id": "c26304edfeae8b0605968680dcc36e1e",
+    "fetched_at": "2026-12-09T00:28:24.346002+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Celebrations and uncertainty: Syria two years after Assad's fall",
+    "summary": "While some Syrians believe the fall of the regime opened the door to a new era, others feel that political change has yet to be reflected in their daily lives.",
+    "link": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
+    "published": "Tue, 08 Dec 2026 22:08:18 +0100",
+    "source": "News | Euronews RSS",
+    "id": "b8949233e17348158f021989e7fb01a8",
+    "fetched_at": "2026-12-09T00:28:24.346000+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Denmark: Architect Kengo Kuma brings Japanese bathing culture to Copenhagen",
+    "summary": "A new swimming and wellness complex designed by renowned Japanese architect Kengo Kuma has opened on Copenhagen's waterfront, attracting considerable public interest. All 600 opening-day tickets sold out in less than a minute.",
+    "link": "https://www.euronews.com/video/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen",
+    "published": "Tue, 08 Dec 2026 22:29:06 +0100",
+    "source": "News | Euronews RSS",
+    "id": "0f5ac9e5f08687e834e6ce27298a4f9e",
+    "fetched_at": "2026-12-09T00:28:24.345998+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Poland: Rescuers battle thick mud to save nine trapped European bison",
+    "summary": "Nine European bison were rescued on Monday 7 December 2026 after becoming trapped in a muddy swamp near Lake Gniewosz, close to the northwestern town of Mirosławiec. Firefighters and conservationists worked for three hours to free the exhausted animals.",
+    "link": "https://www.euronews.com/video/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison",
+    "published": "Tue, 08 Dec 2026 22:57:44 +0100",
+    "source": "News | Euronews RSS",
+    "id": "dd7b52203c7b9f7b2ae4eeb61408a8e4",
+    "fetched_at": "2026-12-09T00:28:24.345996+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 05 Dec 2026 20:16:36 GMT",
+    "source": "BBC News",
+    "id": "744fa2ce6212d7290b87a34cc14a425a",
+    "fetched_at": "2026-12-09T00:28:24.345995+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+    "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 07 Dec 2026 11:38:45 GMT",
+    "source": "BBC News",
+    "id": "3d97a732931561e65635dc21630b2d1a",
+    "fetched_at": "2026-12-09T00:28:24.345993+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+    "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 15:16:32 GMT",
+    "source": "BBC News",
+    "id": "aa276111edd90b1ed6348830952cde47",
+    "fetched_at": "2026-12-09T00:28:24.345991+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+    "summary": "Ulrich Siegmund&apos;s win puts pressure on Chancellor Friedrich Merz as AfD polls at 28% nationwide, topping the CDU ahead of the 2029 federal election.",
+    "link": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor",
+    "published": "Tue, 08 Dec 2026 09:06:30 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "2b9f15cef0eafcd04d6ab0886dc65c83",
+    "fetched_at": "2026-12-09T00:28:24.345990+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US, Israel question UN official for urging Gaza rebuilding without saying Hamas must disarm",
+    "summary": "Israel faults a U.N. official who urged full implementation of Trump’s Gaza peace plan without explicitly calling on Hamas to disarm. The U.S. says disarmament must come before rebuilding.",
+    "link": "https://www.foxnews.com/world/us-israel-question-un-official-urging-gaza-rebuilding-without-saying-hamas-must-disarm",
+    "published": "Tue, 08 Dec 2026 14:49:49 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "29f041b1b88bad0f00af8a39204c5c16",
+    "fetched_at": "2026-12-09T00:28:24.345988+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "India touts 'advanced stage' of trade talks with US as new threat of 25% tariff looms",
+    "summary": "U.S.-India trade talks are at an &quot;advanced stage&quot; after USTR negotiations, with Narendra Modi and President Trump eyeing a deal at the G20 Summit in Florida.",
+    "link": "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
+    "published": "Tue, 08 Dec 2026 15:26:16 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "5266467706f76d97b1420154745ee1fc",
+    "fetched_at": "2026-12-09T00:28:24.345986+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount",
+    "summary": "British troops are digging trenches and tunnels along Estonia&apos;s Russian border on a scale not seen since the Cold War, as a NATO ally warns of war by 2028.",
+    "link": "https://www.foxnews.com/world/nato-ally-digs-cold-war-style-trenches-russia-border-fears-war-2028-mount",
+    "published": "Tue, 08 Dec 2026 16:11:29 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "82a4e041276b2ed16c28726dd96cbddf",
+    "fetched_at": "2026-12-09T00:28:24.345985+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+    "summary": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf claims he ordered commanders to target U.S. warships if they advanced during peace talks with JD Vance.",
+    "link": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
+    "published": "Tue, 08 Dec 2026 17:46:14 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "ffa4e2673fcd3baa979c5e0d4a1f9f5f",
+    "fetched_at": "2026-12-09T00:28:24.345983+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
+    "summary": "Treasury says Viktor Baranskyi&apos;s oil network used front companies to move Iranian oil for the IRGC as new sanctions hit Moldova, Hong Kong and the UK.",
+    "link": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
+    "published": "Tue, 08 Dec 2026 18:38:07 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "0e3a299286db086c4ecd397b67450e85",
+    "fetched_at": "2026-12-09T00:28:24.345981+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+    "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+    "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+    "published": "Mon, 07 Dec 2026 07:09:08 -0500",
+    "source": "NPR Topics: World",
+    "id": "2be152943f7aeb2e487097538ae23eab",
+    "fetched_at": "2026-12-09T00:28:24.345980+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+    "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+    "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+    "published": "Mon, 07 Dec 2026 08:51:42 -0500",
+    "source": "NPR Topics: World",
+    "id": "0fe5680682e2c8c9b137ab579efe844f",
+    "fetched_at": "2026-12-09T00:28:24.345978+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+    "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+    "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+    "published": "Mon, 07 Dec 2026 10:38:13 -0500",
+    "source": "NPR Topics: World",
+    "id": "ec268935d3fb858403bc135b36a91855",
+    "fetched_at": "2026-12-09T00:28:24.345976+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+    "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+    "published": "Tue, 08 Dec 2026 08:59:29 -0500",
+    "source": "NPR Topics: World",
+    "id": "780de6edf4bfb0507a651cb3e0a87eaf",
+    "fetched_at": "2026-12-09T00:28:24.345974+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+    "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+    "published": "Tue, 08 Dec 2026 15:34:56 -0500",
+    "source": "NPR Topics: World",
+    "id": "49f9dab547ca1c54abe5497b8a671627",
+    "fetched_at": "2026-12-09T00:28:24.345972+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+    "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+    "published": "Tue, 08 Dec 2026 18:15:44 -0500",
+    "source": "NPR Topics: World",
+    "id": "1e933296c2e4020e1c05855ba0274d40",
+    "fetched_at": "2026-12-09T00:28:24.345970+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+    "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+    "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+    "published": "Tue, 08 Dec 2026 19:00:54 -0500",
+    "source": "NPR Topics: World",
+    "id": "81757769d9fa9a3cab42761ac21631b7",
+    "fetched_at": "2026-12-09T00:28:24.345968+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+    "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+    "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 22:09:55 GMT",
+    "source": "BBC News",
+    "id": "cd0d96a1636cb009b5ee96bf61bc36fa",
+    "fetched_at": "2026-12-09T00:28:24.345965+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 19:15:56 GMT",
+    "source": "BBC News",
+    "id": "222e06bdd77b8ba40174c62f12bed5bd",
+    "fetched_at": "2026-12-09T00:28:24.345934+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+    "summary": "Mark Carney said he accepted a key defeat of his party in Montreal with \"humility\" after losing a seat to the left-leaning NDP in Monday's special election.",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 18:04:33 GMT",
+    "source": "BBC News",
+    "id": "847bdf62764f585f211adc8d10ea5a70",
+    "fetched_at": "2026-12-09T00:28:23.265333+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+    "summary": "The musician was not home at the time of the blaze, according to his representatives.",
+    "link": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 22:02:35 GMT",
+    "source": "BBC News",
+    "id": "693d6a2d3a004051d759f2b7039157e2",
+    "fetched_at": "2026-12-09T00:28:22.175884+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+    "source": "BBC News",
+    "id": "0bbe687ceb3e19de65abe9480078ab9f",
+    "fetched_at": "2026-12-09T00:28:21.093535+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+    "source": "BBC News",
+    "id": "2d6eb49d50b734b7994fb67b23834ace",
+    "fetched_at": "2026-12-09T00:28:19.992083+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+    "summary": "The boy accused of stomping on the victim's neck could walk free long before his co-accused.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 23:30:37 GMT",
+    "source": "BBC News",
+    "id": "a7ca7a3a08b58d9f118a006d5230baf2",
+    "fetched_at": "2026-12-09T00:28:18.906542+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "What AOC's Senate run could mean for her political future",
+    "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+    "link": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 21:24:03 GMT",
+    "source": "BBC News",
+    "id": "ce54b8a881c59fad813c9690d0b03cc9",
+    "fetched_at": "2026-12-09T00:28:17.824380+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+    "summary": "Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations.",
+    "link": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 08 Dec 2026 20:07:00 GMT",
+    "source": "BBC News",
+    "id": "6d73d6e3847725012df26d6319fba602",
+    "fetched_at": "2026-12-09T00:28:16.733013+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Kenya court declares $2.5bn US health deal unconstitutional",
     "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
     "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
@@ -228,375 +598,5 @@
     "source": "Latest World News on Fox News",
     "id": "59e3211d4f9d6b813f9b91e36f63174f",
     "fetched_at": "2026-12-08T12:40:09.699004+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
-    "summary": "Convicted murderer Jessica Lancini escaped Haren prison in Belgium by swapping clothes with her 15-year-old daughter during a family visit, police said.",
-    "link": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
-    "published": "Mon, 07 Dec 2026 21:53:54 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "8bf24a2f57595811b1eb78dc22d9041e",
-    "fetched_at": "2026-12-08T12:40:09.699001+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "British spy chief under scrutiny over report she fears far-right more than Islamist terrorism",
-    "summary": "A report claims MI6 chief Blaise Metreweli privately said the far-right worries her more than Islamist terrorism, raising questions.",
-    "link": "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism",
-    "published": "Tue, 08 Dec 2026 06:00:42 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "eef372f3f82ed42d54461548fccc6026",
-    "fetched_at": "2026-12-08T12:40:09.698999+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
-    "summary": "Israeli opposition leader Gadi Eisenkot says he secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-    "published": "Sun, 06 Dec 2026 15:46:57 -0500",
-    "source": "NPR Topics: World",
-    "id": "0589255c741ac83dba809ad7506cae8c",
-    "fetched_at": "2026-12-08T12:40:09.698997+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-    "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-    "published": "Sun, 06 Dec 2026 17:49:03 -0500",
-    "source": "NPR Topics: World",
-    "id": "eb3794dec25612b9086076ed31326cb0",
-    "fetched_at": "2026-12-08T12:40:09.698995+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Israel's Gadi Eisenkot announces formation of government",
-    "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-    "published": "Sun, 06 Dec 2026 17:49:07 -0500",
-    "source": "NPR Topics: World",
-    "id": "ce8a7475773464304e8b1bf4ff4a00c7",
-    "fetched_at": "2026-12-08T12:40:09.698960+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
-    "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
-    "published": "Tue, 08 Dec 2026 04:43:55 -0500",
-    "source": "NPR Topics: World",
-    "id": "dd149a2ad32876f24f4a297c28e15b41",
-    "fetched_at": "2026-12-08T12:40:08.601491+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch",
-    "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-    "published": "Tue, 08 Dec 2026 06:57:52 -0500",
-    "source": "NPR Topics: World",
-    "id": "2f88d1f453bf0a3c69320edb716e3c15",
-    "fetched_at": "2026-12-08T12:40:07.487624+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "A far-right party will lead a German state for the first time since the Nazi era",
-    "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-    "published": "Tue, 08 Dec 2026 07:29:28 -0500",
-    "source": "NPR Topics: World",
-    "id": "4b9b897a2b43df03b452117c8d85d177",
-    "fetched_at": "2026-12-08T12:40:06.382422+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "'We cannot accept this' - Cousin of NYC subway attack victim decries assault",
-    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was travelling home from work on 25 November when he was attacked by three young people on the train and platform.",
-    "link": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 08 Dec 2026 01:13:37 GMT",
-    "source": "BBC News",
-    "id": "ff2c1650456e1de8d3ec6bad92e3ce2b",
-    "fetched_at": "2026-12-08T12:40:05.269696+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-    "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 08 Dec 2026 10:17:17 GMT",
-    "source": "BBC News",
-    "id": "cd48751d0d08d6565826c609202bff99",
-    "fetched_at": "2026-12-08T12:40:04.159491+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Carney's Liberals flip two seats but lose one in Canada special elections",
-    "summary": "The Liberal Party's wins include in Brantford-Brant South, Ontario, a riding held by Conservatives since 2008.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz6q2wg1yg3o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 08 Dec 2026 11:43:07 GMT",
-    "source": "BBC News",
-    "id": "f427015c6df4780374c7cd94c50a3f4b",
-    "fetched_at": "2026-12-08T12:40:03.062581+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 08 Dec 2026 12:18:11 GMT",
-    "source": "BBC News",
-    "id": "a8eae92e1e04110765ec8fdb9eb49b59",
-    "fetched_at": "2026-12-08T12:40:01.947691+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-    "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-    "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 14:50:45 GMT",
-    "source": "BBC News",
-    "id": "f48b9aa37d397923cc65e8c7ef5e6dae",
-    "fetched_at": "2026-12-08T01:02:08.440048+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Former South African football star found murdered in Johannesburg",
-    "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 17:16:57 GMT",
-    "source": "BBC News",
-    "id": "ca72b9e66c989d6cf1a995216f6dbed5",
-    "fetched_at": "2026-12-08T01:02:08.440047+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "What we know about New York subway killing of chef Liang Jie Cai",
-    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 20:04:54 GMT",
-    "source": "BBC News",
-    "id": "75ca2cd44b11f3b2bf0d8b80f820bad1",
-    "fetched_at": "2026-12-08T01:02:08.440046+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Belgian murderer swaps clothes with daughter to escape prison",
-    "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 17:08:23 GMT",
-    "source": "BBC News",
-    "id": "b19232a63bd83b1e8c879a43e5724fa4",
-    "fetched_at": "2026-12-08T01:02:08.440044+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-    "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 13:10:26 GMT",
-    "source": "BBC News",
-    "id": "46552237445b21f4c6258f38a19b9564",
-    "fetched_at": "2026-12-08T01:02:08.440043+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 15:21:07 GMT",
-    "source": "BBC News",
-    "id": "ef4e7385c27481c100371c3456f1bfdf",
-    "fetched_at": "2026-12-08T01:02:08.440041+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia attacked global security in Europe and Middle East, Ukrainian deputy FM tells Euronews",
-    "summary": "In an interview at the Doha Forum, Ukraine's deputy foreign minister told Euronews Russia has attacked “the entire global and security order” and that \"Ukraine has emerged as a real superpower, military and political, with a unique experience.”",
-    "link": "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
-    "published": "Mon, 07 Dec 2026 14:03:27 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ed2936e1f7f845d6599b68c8137f625d",
-    "fetched_at": "2026-12-08T01:02:08.440039+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
-    "summary": "Hezbollah supporters blocked major roads in Beirut and its suburbs for a sixth consecutive day on Sunday, as tensions mounted over a government decision involving a seized weapons shipment.",
-    "link": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
-    "published": "Mon, 07 Dec 2026 14:32:21 +0100",
-    "source": "News | Euronews RSS",
-    "id": "e726cb1174f45bbb7f4caedd6aa6403c",
-    "fetched_at": "2026-12-08T01:02:08.440038+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
-    "summary": "The death of 42-year-old Chinese chef Jacky Liang following a subway assault in New York has prompted rallies and candlelight vigils across the US. China has urged Washington to take action against discriminatory violence, as three teenagers face charges in connection with the attack.",
-    "link": "https://www.euronews.com/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
-    "published": "Mon, 07 Dec 2026 14:48:04 +0100",
-    "source": "News | Euronews RSS",
-    "id": "7b08f35923e5f7cce3c5d28217be30c9",
-    "fetched_at": "2026-12-08T01:02:08.440037+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Black Sea is now 'a theatre of military activity,' Bulgarian foreign minister tells Euronews",
-    "summary": "Speaking to Euronews on the sidelines of the Doha Forum in Qatar, Velislava Petrova-Chamova warned Black Sea shipping attacks now claim more victims than Hormuz and pushed for a moratorium to halt them.",
-    "link": "https://www.euronews.com/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews",
-    "published": "Mon, 07 Dec 2026 14:58:37 +0100",
-    "source": "News | Euronews RSS",
-    "id": "c6eceb3eb891fde9deb48c3cd0ae2e40",
-    "fetched_at": "2026-12-08T01:02:08.440035+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Israelis react as Eisenkot forms new government to replace Netanyahu",
-    "summary": "Jerusalem residents have given mixed reactions after opposition leader Gadi Eisenkot said he had formed a coalition to replace Prime Minister Benjamin Netanyahu. The proposed government still needs parliamentary approval and lacks a majority, leaving its future uncertain.",
-    "link": "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
-    "published": "Mon, 07 Dec 2026 15:53:03 +0100",
-    "source": "News | Euronews RSS",
-    "id": "a9f0646656bff25c3f0d738e2174aa0f",
-    "fetched_at": "2026-12-08T01:02:08.440034+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "UN increases its warnings over AI, including biological warfare threat",
-    "summary": "The next UN secretary-general is expected to address global concerns over uncontrolled AI evolution, with calls for a UN global AI safeguards convention to be implemented.",
-    "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-    "published": "Mon, 07 Dec 2026 17:26:45 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0a20840d871999760bf910be48c25a4a",
-    "fetched_at": "2026-12-08T01:02:08.440032+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 7th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 7th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening",
-    "published": "Mon, 07 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "df479415317421457ec198fc01ce6ff4",
-    "fetched_at": "2026-12-08T01:02:08.440031+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
-    "summary": "A cold snap has blanketed parts of Greece and Türkiye on Monday 7 December 2026, as a cold snap swept across southeastern Europe and the Balkans. transforming landscapes around Athens and Istanbul. Freezing temperatures have prompted school closures and disrupted road travel.",
-    "link": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
-    "published": "Mon, 07 Dec 2026 18:32:14 +0100",
-    "source": "News | Euronews RSS",
-    "id": "87bfdb535cd668f13f267d8f08334917",
-    "fetched_at": "2026-12-08T01:02:08.440029+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-    "summary": "Speaking at the Reagan National Defense Forum on Friday, Trump called on US lawmakers to \"finish the job\" and pass what he called the \"most sweeping investment in America's military ever.\"",
-    "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
-    "published": "Mon, 07 Dec 2026 21:39:01 +0100",
-    "source": "News | Euronews RSS",
-    "id": "d4ba43cbe3ed77adcaed900975a765d0",
-    "fetched_at": "2026-12-08T01:02:08.440028+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
-    "summary": "Thousands gathered in St Peter's Square on Monday evening, 7 December 2026, for the lighting of the Vatican's giant Christmas tree and the unveiling of its traditional Nativity scene.. Hospitalised children and prisoners contributed to the decorations.",
-    "link": "https://www.euronews.com/video/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square",
-    "published": "Mon, 07 Dec 2026 23:26:10 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0e742762c7514b73d95801f63306b78a",
-    "fetched_at": "2026-12-08T01:02:08.440026+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-    "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 03 Dec 2026 18:48:17 GMT",
-    "source": "BBC News",
-    "id": "9a7fccd0267bcca7e6409181cff0e6c5",
-    "fetched_at": "2026-12-08T01:02:08.440025+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 04 Dec 2026 18:34:47 GMT",
-    "source": "BBC News",
-    "id": "599fa50626fd58a9bb7bd0c488eeb08d",
-    "fetched_at": "2026-12-08T01:02:08.440023+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-    "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 13:43:25 GMT",
-    "source": "BBC News",
-    "id": "a047852fc89ed18696309eeeb01b89c1",
-    "fetched_at": "2026-12-08T01:02:08.440022+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-    "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
-    "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 07 Dec 2026 11:52:38 GMT",
-    "source": "BBC News",
-    "id": "fa0bcc92228518ccf3f0b0a9a295760f",
-    "fetched_at": "2026-12-08T01:02:08.440020+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
-    "summary": "Malaysia&apos;s renewed MH370 search deploys the Armada 86-05 in the southern Indian Ocean under a $70 million no-find, no-fee deal with Ocean Infinity.",
-    "link": "https://www.foxnews.com/world/search-malaysia-airlines-jet-restarts-12-years-after-airliner-disappeared-239-board",
-    "published": "Mon, 07 Dec 2026 07:35:26 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "e7ec66fabb9cf6080642f84f1b69a043",
-    "fetched_at": "2026-12-08T01:02:08.440018+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-    "summary": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council.",
-    "link": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
-    "published": "Mon, 07 Dec 2026 13:00:11 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "e33d4c555bf4f971a2b08376370a73a3",
-    "fetched_at": "2026-12-08T01:02:08.440017+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
-    "summary": "Germany&apos;s BND plans to give Ukraine targeting intel for military strikes deep inside Russia, as its spy chief vows Moscow&apos;s side will feel the pain.",
-    "link": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
-    "published": "Mon, 07 Dec 2026 16:11:43 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "dc665283e3ac17aec82716395b7ca691",
-    "fetched_at": "2026-12-08T01:02:08.440015+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
-    "summary": "Iranian clerics have endorsed Supreme Leader Mojtaba Khamenei as a &quot;marja&quot; in Shiite Islam, granting authority to issue fatwas on war and jihad.",
-    "link": "https://www.foxnews.com/world/death-america-iran-cements-mojtaba-khamenei-religious-authority-declare-jihad",
-    "published": "Mon, 07 Dec 2026 17:38:20 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "5b0634dd1bf1d5ca594c06682753b100",
-    "fetched_at": "2026-12-08T01:02:08.440013+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Israeli strike kills Hamas military chief in Gaza",
-    "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-    "published": "Sun, 06 Dec 2026 09:55:35 -0500",
-    "source": "NPR Topics: World",
-    "id": "1aa25a7976f9e715acf31683d5081bed",
-    "fetched_at": "2026-12-08T01:02:08.440012+00:00"
   }
 ]
