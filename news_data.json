@@ -1,6 +1,256 @@
 [
   {
     "region": "Europe",
+    "title": "Journey drummer Deen Castronovo dies aged 62",
+    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 20:10:42 GMT",
+    "source": "BBC News",
+    "id": "91ebc4549efe936fe6cac83f21f07487",
+    "fetched_at": "2026-12-14T05:59:39.662438+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+    "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 19:02:42 GMT",
+    "source": "BBC News",
+    "id": "f6fe20b9d40eeea1add9e86f2892cc02",
+    "fetched_at": "2026-12-14T05:59:39.662437+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+    "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 18:45:13 GMT",
+    "source": "BBC News",
+    "id": "30b2778e30fe25c0e366a78917ef2bb1",
+    "fetched_at": "2026-12-14T05:59:39.662436+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Burnham will call out Putin if he joins G20 via video",
+    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 14 Dec 2026 01:18:38 GMT",
+    "source": "BBC News",
+    "id": "4602e1a3ce41c0271bec84bb4276bd17",
+    "fetched_at": "2026-12-14T05:59:39.662435+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party",
+    "summary": "The Musée d'Orsay turns back the clock to the 1980s for its 40th anniversary, with a spectacular celebration orchestrated by 2024 Paris Olympics artistic director Thomas Jolly.",
+    "link": "https://www.euronews.com/video/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party",
+    "published": "Sun, 13 Dec 2026 17:17:10 +0100",
+    "source": "News | Euronews RSS",
+    "id": "6249827976563e838fe36560ed8f3411",
+    "fetched_at": "2026-12-14T05:59:39.662434+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Hungary: Half-naked Santas brave the cold for charity in Budapest",
+    "summary": "Santa hats, swimming costumes and temperatures of just 6°C: around 100 scantily clad runners took to the streets of Budapest on Sunday 13 December 2026 for the 23rd edition of the Santa Speedo Run, an unconventional Christmas charity event.",
+    "link": "https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest",
+    "published": "Sun, 13 Dec 2026 17:46:07 +0100",
+    "source": "News | Euronews RSS",
+    "id": "38a0eceb04b583fd6c9c6ff76e62a448",
+    "fetched_at": "2026-12-14T05:59:39.662433+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 13th, 2026 – Evening",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
+    "published": "Sun, 13 Dec 2026 18:00:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "27bb328b2ff6665dde2e4f3b9c3a82ba",
+    "fetched_at": "2026-12-14T05:59:39.662431+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
+    "summary": "The new government of Gadi Eisenkot announces the return of the Israeli ambassador to Madrid and the reopening of its embassy in Dublin after years of tensions over the war in Gaza.",
+    "link": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
+    "published": "Sun, 13 Dec 2026 20:54:07 +0100",
+    "source": "News | Euronews RSS",
+    "id": "160c1ce33a8ca07da6f04e157b3ef678",
+    "fetched_at": "2026-12-14T05:59:39.662430+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Ukraine: Russian strikes hit a hospital in Zaporizhzhia and an industrial site in Chernihiv region",
+    "summary": "At least six people were injured and 29 patients transferred to other medical facilities after a Russian strike hit a hospital in Zaporizhzhia on Sunday 13 December 2026. A separate attack sparked a major industrial fire in northern Ukraine.",
+    "link": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv",
+    "published": "Sun, 13 Dec 2026 22:24:35 +0100",
+    "source": "News | Euronews RSS",
+    "id": "407e951420a90f7acc6fd09b89636428",
+    "fetched_at": "2026-12-14T05:59:39.662428+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Powerful 5.8 magnitude earthquake kills at least 39 people in China's northwestern Gansu province",
+    "summary": "Local officials warn that powerful aftershocks may continue in the hours to come and have urged residents of the affected areas to exercise caution and heed official instruction.",
+    "link": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+    "published": "Mon, 14 Dec 2026 05:03:18 +0100",
+    "source": "News | Euronews RSS",
+    "id": "31f51e5b6fdc97b75c1b3acd46fccca5",
+    "fetched_at": "2026-12-14T05:59:39.662427+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Kuwaiti authorities report drone interceptions early on Monday amid suspicions of renewed Iranian attacks",
+    "summary": "Regional media outlets say Tehran was targeting a US drone centre in the country it suspects was supporting efforts to defy the blockade of the Hormuz strait and of “smuggling” oil via the key waterway.",
+    "link": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+    "published": "Mon, 14 Dec 2026 05:48:24 +0100",
+    "source": "News | Euronews RSS",
+    "id": "0f0f93723cfb4ba0d22227f8da00f35e",
+    "fetched_at": "2026-12-14T05:59:39.662425+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+    "summary": "The Gaza-based agency says it has recorded at least 24 deaths since Friday in various Israeli attacks across the enclave. The attacks have continued despite an ongoing ceasefire, brokered by the US, and Israel’s newly appointed government led by Gadi Eisenkot.",
+    "link": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+    "published": "Mon, 14 Dec 2026 06:19:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "55caf0ac4d9cf155d4658a9a969c3172",
+    "fetched_at": "2026-12-14T05:59:39.662424+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+    "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 12 Dec 2026 00:32:35 GMT",
+    "source": "BBC News",
+    "id": "50179dc4de5ef689ab2e8494b229e010",
+    "fetched_at": "2026-12-14T05:59:39.662423+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 20:59:41 GMT",
+    "source": "BBC News",
+    "id": "8f0df9dfcedfd24bedc90b7b4c11a524",
+    "fetched_at": "2026-12-14T05:59:39.662420+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
+    "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
+    "link": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+    "published": "Fri, 11 Dec 2026 21:07:09 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "073af0f629f5ae493c18ebdeba1fe006",
+    "fetched_at": "2026-12-14T05:59:39.662418+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+    "summary": "Russian President Vladimir Putin says the Sarmat missile system, dubbed Satan II, is on combat duty, claiming it can overcome all missile defense systems.",
+    "link": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+    "published": "Sun, 13 Dec 2026 16:15:05 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "878e1e8df0be6c6146a965391c1ebd47",
+    "fetched_at": "2026-12-14T05:59:39.662416+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials",
+    "summary": "El Paso teen Karla Hernández Talavera and her sister Alexa were found dead under concrete in a Ciudad Juárez ditch after police arrested her boyfriend.",
+    "link": "https://www.foxnews.com/world/texas-teen-sister-found-shot-buried-under-concrete-mexico-after-vanishing-atv-ride-officials",
+    "published": "Sun, 13 Dec 2026 18:17:31 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "0ca0f7618e22d767be1bae5b671ac5f2",
+    "fetched_at": "2026-12-14T05:59:39.662414+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
+    "summary": "Itamar Ben-Gvir was hit by a police water cannon in Tel Aviv as ousted Benjamin Netanyahu urged right-wing protesters to rise up against the government.",
+    "link": "https://www.foxnews.com/world/israeli-police-blast-ben-gvir-water-cannon-netanyahu-urges-protesters-rise",
+    "published": "Sun, 13 Dec 2026 20:18:27 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "e343e20be97ff07fd37c3b993a7a395a",
+    "fetched_at": "2026-12-14T05:59:39.662375+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+    "summary": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia&apos;s invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
+    "link": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+    "published": "Sun, 13 Dec 2026 21:56:14 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "ec8dc058247c802f34b63e58d068bd08",
+    "fetched_at": "2026-12-14T05:59:38.576710+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+    "summary": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+    "published": "Sun, 13 Dec 2026 17:01:47 -0500",
+    "source": "NPR Topics: World",
+    "id": "c6a57df481ecc0af4824ef234e907c6b",
+    "fetched_at": "2026-12-14T05:59:37.491673+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+    "summary": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+    "published": "Sun, 13 Dec 2026 17:01:49 -0500",
+    "source": "NPR Topics: World",
+    "id": "7310d6550410c3959999aebdf3389c55",
+    "fetched_at": "2026-12-14T05:59:36.403961+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "A return to Haiti's Hotel Oloffson",
+    "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+    "published": "Sun, 13 Dec 2026 17:01:53 -0500",
+    "source": "NPR Topics: World",
+    "id": "e209ce85de5f867d805948b00f4b7f16",
+    "fetched_at": "2026-12-14T05:59:35.312707+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+    "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+    "published": "Sun, 13 Dec 2026 17:28:54 -0500",
+    "source": "NPR Topics: World",
+    "id": "366efedc714065a80fe0217c29b0d6cb",
+    "fetched_at": "2026-12-14T05:59:34.224599+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 13 Dec 2026 19:22:18 GMT",
+    "source": "BBC News",
+    "id": "6ddc973f63dff8385929f292fe8a7e89",
+    "fetched_at": "2026-12-14T05:59:33.141696+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 14 Dec 2026 01:08:02 GMT",
+    "source": "BBC News",
+    "id": "ed20bba957760ef241f18936c83d4a16",
+    "fetched_at": "2026-12-14T05:59:32.041638+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Escaped tiger recaptured alive in India after a week on loose",
     "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
     "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
@@ -348,255 +598,5 @@
     "source": "News | Euronews RSS",
     "id": "f6c9211af0e2e0efdfd705ff9738a410",
     "fetched_at": "2026-12-13T01:42:28.265545+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 12th, 2026 – Midday",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday",
-    "published": "Sat, 12 Dec 2026 12:00:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "32edc1d8c2f571c5db1052a85bc713f8",
-    "fetched_at": "2026-12-13T01:42:28.265543+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Macron's farewell tour and Mélenchon's campaign trail collide in Martinique",
-    "summary": "Asked on the tarmac at Fort-de-France's Aimé Césaire airport on Friday evening whether the two might meet, Macron replied: \"I have always greeted Mr Mélenchon when I have met him, and he has greeted me too.\"",
-    "link": "https://www.euronews.com/2026/12/12/macrons-farewell-tour-and-melenchons-campaign-trail-collide-in-martinique",
-    "published": "Sat, 12 Dec 2026 15:22:17 +0100",
-    "source": "News | Euronews RSS",
-    "id": "8bc61932cbaf3ef91fd20e419720f247",
-    "fetched_at": "2026-12-13T01:42:28.265542+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
-    "summary": "Catalan independence leader Carles Puigdemont returned to Barcelona on Saturday 12 December 2026, nine years after fleeing the country following Catalonia's failed bid for independence. The former Catalan president renewed his call for independence during an address to the regional parliament.",
-    "link": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
-    "published": "Sat, 12 Dec 2026 15:57:34 +0100",
-    "source": "News | Euronews RSS",
-    "id": "b3c1c81f2ab71294148cfccdef73a1bc",
-    "fetched_at": "2026-12-13T01:42:28.265541+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
-    "summary": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war.",
-    "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
-    "published": "Sat, 12 Dec 2026 17:09:08 +0100",
-    "source": "News | Euronews RSS",
-    "id": "626c4e9f3d12ce5c6bccf5b2192ac98a",
-    "fetched_at": "2026-12-13T01:42:28.265539+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 12th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening",
-    "published": "Sat, 12 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "929ce1a99c8ebce254efe932bc2b7ddf",
-    "fetched_at": "2026-12-13T01:42:28.265538+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
-    "summary": "Kazakhstan will participate in the G20 Leaders’ Summit for the first time in Miami. Representing it, at the invitation by the US President Donald Trump, will be the head of state, President Kassym-Jomart Tokayev.",
-    "link": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
-    "published": "Sat, 12 Dec 2026 20:08:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "57b469f88722f7e78c87f05693f352bd",
-    "fetched_at": "2026-12-13T01:42:28.265536+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-    "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-    "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 10 Dec 2026 15:21:37 GMT",
-    "source": "BBC News",
-    "id": "6e551b06ff8a9dec672165533d5b2c32",
-    "fetched_at": "2026-12-13T01:42:28.265534+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-    "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 10 Dec 2026 13:44:50 GMT",
-    "source": "BBC News",
-    "id": "835883d91694a3648fc6885782dc6c0f",
-    "fetched_at": "2026-12-13T01:42:28.265533+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-    "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 12 Dec 2026 13:56:31 GMT",
-    "source": "BBC News",
-    "id": "63141c728886beef36fa115aaafff986",
-    "fetched_at": "2026-12-13T01:42:28.265531+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Belgium's prime minister resigns after failed budget negotiations",
-    "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-    "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 12 Dec 2026 19:03:04 GMT",
-    "source": "BBC News",
-    "id": "f855da0c41cf7bb145082dd2be5516f4",
-    "fetched_at": "2026-12-13T01:42:28.265529+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 12 Dec 2026 19:36:43 GMT",
-    "source": "BBC News",
-    "id": "90c33ca80d12e2ebe31029622e2b9b83",
-    "fetched_at": "2026-12-13T01:42:28.265527+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-    "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 12 Dec 2026 21:08:28 GMT",
-    "source": "BBC News",
-    "id": "8e6f6f56850077e6193c6daf1935b219",
-    "fetched_at": "2026-12-13T01:42:28.265525+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
-    "summary": "Aleksandar Vučić warns the Russia-Ukraine war likely won&apos;t end soon despite Donald Trump&apos;s peace efforts, pointing to spring 2027 as potentially decisive.",
-    "link": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
-    "published": "Sat, 12 Dec 2026 06:00:48 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "30be7e7122a83c5170ba8a604d2956b4",
-    "fetched_at": "2026-12-13T01:42:28.265524+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
-    "summary": "The Prva Iskra Barič factory explosion killed 11 and injured more than 1,600, with the defense minister not ruling out sabotage as a possible cause.",
-    "link": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
-    "published": "Sat, 12 Dec 2026 09:52:57 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "bc8711c909942c1b242ac9bd355f2a01",
-    "fetched_at": "2026-12-13T01:42:28.265522+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
-    "summary": "Israel&apos;s new government is advancing President Donald Trump&apos;s Middle East agenda and reversing settler policies, but experts warn a reset takes more.",
-    "link": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
-    "published": "Sat, 12 Dec 2026 10:00:33 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "6ba5193180732839b9ada260cce5a03a",
-    "fetched_at": "2026-12-13T01:42:28.265520+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
-    "summary": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel&apos;s new government just two days after his ouster.",
-    "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
-    "published": "Sat, 12 Dec 2026 18:47:36 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "da79c939da362e900ece4ef918ac0ace",
-    "fetched_at": "2026-12-13T01:42:28.265518+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-    "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
-    "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-    "published": "Fri, 11 Dec 2026 07:14:30 -0500",
-    "source": "NPR Topics: World",
-    "id": "c060860f6e29a1f3cec4974bd02d4a63",
-    "fetched_at": "2026-12-13T01:42:28.265516+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Indonesia elects new vice president as authorities probe alleged plot",
-    "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-    "published": "Fri, 11 Dec 2026 08:55:39 -0500",
-    "source": "NPR Topics: World",
-    "id": "6d9a2f3e05fb79cfe13718bef4c6d3c2",
-    "fetched_at": "2026-12-13T01:42:28.265513+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-    "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
-    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-    "published": "Sat, 12 Dec 2026 04:18:01 -0500",
-    "source": "NPR Topics: World",
-    "id": "c374ddc3e4fba49c7894a9c011f85611",
-    "fetched_at": "2026-12-13T01:42:28.265511+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-    "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
-    "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-    "published": "Sat, 12 Dec 2026 05:00:00 -0500",
-    "source": "NPR Topics: World",
-    "id": "04ca009dbaa2edd2352541576fb074db",
-    "fetched_at": "2026-12-13T01:42:28.265509+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Will the UN enter the new year without a secretary-general?",
-    "summary": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
-    "published": "Sat, 12 Dec 2026 07:40:41 -0500",
-    "source": "NPR Topics: World",
-    "id": "b7d76af24239fc76818f77024e691ece",
-    "fetched_at": "2026-12-13T01:42:28.265477+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-    "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-    "published": "Sat, 12 Dec 2026 09:05:15 -0500",
-    "source": "NPR Topics: World",
-    "id": "ea379e48aefb4a037f4cb36f33145f33",
-    "fetched_at": "2026-12-13T01:42:27.181748+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-    "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
-    "published": "Sat, 12 Dec 2026 17:35:46 -0500",
-    "source": "NPR Topics: World",
-    "id": "5cd8de3c3ab7abf8a0f8b315d7034d08",
-    "fetched_at": "2026-12-13T01:42:26.089354+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Massive explosion rips through Serbian sky early Saturday morning",
-    "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-    "published": "Sat, 12 Dec 2026 18:15:10 -0500",
-    "source": "NPR Topics: World",
-    "id": "45c6a2e07ac7772f6fdae3f91e495bae",
-    "fetched_at": "2026-12-13T01:42:24.996605+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
-    "summary": "Authorities say the shooter, who killed one victim and injured another, was motivated by hostility against Muslims.",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 12 Dec 2026 20:05:43 GMT",
-    "source": "BBC News",
-    "id": "19180cfb488a5dd69f4c2ec8517b1ee9",
-    "fetched_at": "2026-12-13T01:42:23.900754+00:00"
   }
 ]
