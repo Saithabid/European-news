@@ -1,6 +1,396 @@
 [
   {
     "region": "Europe",
+    "title": "UN decries Haiti raids that killed nearly 300 people",
+    "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+    "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 17:32:27 GMT",
+    "source": "BBC News",
+    "id": "6af26537769c30db9a80ad09f30db6c6",
+    "fetched_at": "2026-12-15T21:01:38.830685+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+    "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+    "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 11:32:52 GMT",
+    "source": "BBC News",
+    "id": "d2733b43c6bf6ef014050beb3678353a",
+    "fetched_at": "2026-12-15T21:01:38.830683+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Belgium confirms raids on houses linked to DR Congo president",
+    "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 16:49:17 GMT",
+    "source": "BBC News",
+    "id": "4b57101c27839f379b39496ee0002caa",
+    "fetched_at": "2026-12-15T21:01:38.830682+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+    "summary": "The European Parliament awarded the ICC the 2026 Sakharov Prize for Freedom of Thought in a show of support, lauding it as a \"crucial actor in the global fight to end impunity.\"",
+    "link": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
+    "published": "Tue, 15 Dec 2026 16:00:23 +0100",
+    "source": "News | Euronews RSS",
+    "id": "0ffea664c041a58bbb7836f755feabc2",
+    "fetched_at": "2026-12-15T21:01:38.830681+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "More than 50 injured in explosion during village festival in Colombia",
+    "summary": "Colombian President Abelardo De La Espriella has vowed to wage war on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
+    "link": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+    "published": "Tue, 15 Dec 2026 16:38:02 +0100",
+    "source": "News | Euronews RSS",
+    "id": "5b43f8c193761bab58a86ed448854f6f",
+    "fetched_at": "2026-12-15T21:01:38.830679+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+    "summary": "A 17-year-old has been charged with murder and will be tried as an adult over the fatal beating of Chinese immigrant Jie Cai Liang in New York. Surveillance footage released by the Metropolitan Transport Authority shows the confrontation between Liang and three teenagers on a subway train.",
+    "link": "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+    "published": "Tue, 15 Dec 2026 17:11:57 +0100",
+    "source": "News | Euronews RSS",
+    "id": "d4899ec00fd5a926927d741494eee9c1",
+    "fetched_at": "2026-12-15T21:01:38.830677+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 15th, 2026 – Evening",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 15th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening",
+    "published": "Tue, 15 Dec 2026 18:00:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "ced0d23e6594a49e92f79e87039df245",
+    "fetched_at": "2026-12-15T21:01:38.830676+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "'A loss for all of Brazil': Brazilians mourn Amazon activist Chief Raoni",
+    "summary": "Brazilians have paid tribute to Indigenous leader and Amazon conservation activist Chief Raoni, who died aged 94. Residents in Brasília described his death as a loss for the country's cultural heritage and Indigenous communities.",
+    "link": "https://www.euronews.com/2026/12/15/a-loss-for-all-of-brazil-brazilians-mourn-amazon-activist-chief-raoni",
+    "published": "Tue, 15 Dec 2026 18:36:28 +0100",
+    "source": "News | Euronews RSS",
+    "id": "a8b709bc0d753491f9fa620f3098a714",
+    "fetched_at": "2026-12-15T21:01:38.830674+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Three injured after two planes collide at JFK International Airport",
+    "summary": "JFK said the airport was \"operating normally following an incident overnight in which two aircraft tails made contact on the ramp outside a terminal.\"",
+    "link": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+    "published": "Tue, 15 Dec 2026 18:53:02 +0100",
+    "source": "News | Euronews RSS",
+    "id": "4090389d25b35a4836b600771e05214f",
+    "fetched_at": "2026-12-15T21:01:38.830672+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
+    "summary": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Turkey adopt a historic Declaration at the G20 Summit, advancing regional peace and trans-Eurasian transit connectivity, in major geopolitical shift. Trump recalls with vivid details how Pashinyan and Aliyev made peace.",
+    "link": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr",
+    "published": "Tue, 15 Dec 2026 19:00:31 +0100",
+    "source": "News | Euronews RSS",
+    "id": "54b3a24cd071c05500661a9527be0203",
+    "fetched_at": "2026-12-15T21:01:38.830670+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Uzbekistan proposes G20 partnership with emerging middle powers and new trade links to Europe",
+    "summary": "The Central Asian country is making its debut at the Miami summit at Donald Trump's invitation. President Shavkat Mirziyoyev also discussed critical raw materials and green energy projects with EU leaders.",
+    "link": "https://www.euronews.com/2026/12/15/uzbekistan-proposes-g20-partnership-with-emerging-middle-powers-and-new-trade-links-to-eur",
+    "published": "Tue, 15 Dec 2026 19:27:18 +0100",
+    "source": "News | Euronews RSS",
+    "id": "bf67dfd5f762597b95fa47a203ded065",
+    "fetched_at": "2026-12-15T21:01:38.830668+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+    "summary": "Trump’s comments came a day after Putin delivered a remote speech at the G20 summit in which he hit out at \"endless\" western sanctions and denied that Russia had carried out an \"invasion\" of Ukraine.",
+    "link": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+    "published": "Tue, 15 Dec 2026 19:57:08 +0100",
+    "source": "News | Euronews RSS",
+    "id": "821a525bb6dd548c613e915fc8a5cfc6",
+    "fetched_at": "2026-12-15T21:01:38.830667+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Putin decree prompts state to seize funds from deceased Russians' bank accounts",
+    "summary": "Russia has found a new way to funnel funds into its battered economy after five years of war by seizing unclaimed funds from accounts and deposits of deceased citizens.",
+    "link": "https://www.euronews.com/2026/12/15/putin-decree-prompts-state-to-seize-funds-from-deceased-russians-bank-accounts",
+    "published": "Tue, 15 Dec 2026 20:38:19 +0100",
+    "source": "News | Euronews RSS",
+    "id": "497622190796f507e25561f211bc7469",
+    "fetched_at": "2026-12-15T21:01:38.830665+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
+    "summary": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 14 Dec 2026 18:03:33 GMT",
+    "source": "BBC News",
+    "id": "2d29ebc9ab417d93d051311e9e9109d2",
+    "fetched_at": "2026-12-15T21:01:38.830664+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "First major redesign of euro banknotes revealed",
+    "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+    "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 02:21:05 GMT",
+    "source": "BBC News",
+    "id": "0ab9c75d4962c25a7bc998c06354d234",
+    "fetched_at": "2026-12-15T21:01:38.830662+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Israel and EU's top diplomats promise to repair strained relations",
+    "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 14:46:47 GMT",
+    "source": "BBC News",
+    "id": "81e2e9cbe0f3b8e55afe4e1b50a28a82",
+    "fetched_at": "2026-12-15T21:01:38.830661+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+    "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+    "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 19:32:53 GMT",
+    "source": "BBC News",
+    "id": "33aea21a10ef321965f44e9a3b4214ee",
+    "fetched_at": "2026-12-15T21:01:38.830659+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+    "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 17:00:53 GMT",
+    "source": "BBC News",
+    "id": "3e0cd82123e7759026f728e166d4e3ab",
+    "fetched_at": "2026-12-15T21:01:38.830658+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Europe votes to develop independent astronaut programme",
+    "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+    "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 16:49:01 GMT",
+    "source": "BBC News",
+    "id": "22b9284ec4951778203429081df4ef83",
+    "fetched_at": "2026-12-15T21:01:38.830656+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 17:02:38 GMT",
+    "source": "BBC News",
+    "id": "82bc3b6c10c542f4d22aad6472d5ed3c",
+    "fetched_at": "2026-12-15T21:01:38.830655+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 17:38:11 GMT",
+    "source": "BBC News",
+    "id": "3fd50dbe39f6b4c433c96f1337c6679b",
+    "fetched_at": "2026-12-15T21:01:38.830653+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
+    "summary": "Syrian forces captured senior Islamic State operative Sulayman al-Agal, a close Abu Bakr al-Baghdadi associate, in a Raqqa raid, CENTCOM confirmed Monday.",
+    "link": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid",
+    "published": "Mon, 14 Dec 2026 21:46:04 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "ded228056b41e363a93d5f87dcc8fed9",
+    "fetched_at": "2026-12-15T21:01:38.830651+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
+    "summary": "An EU report says Vladimir Putin&apos;s 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal.",
+    "link": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal",
+    "published": "Tue, 15 Dec 2026 05:00:25 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "9a8711a36cadf54de604c0762c213a55",
+    "fetched_at": "2026-12-15T21:01:38.830650+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
+    "summary": "Javier Milei skipped the Falkland Islands dispute in his G20 Summit opening speech, but an ally says Argentina&apos;s claim to the islands is top of mind.",
+    "link": "https://www.foxnews.com/world/argentina-president-keeps-cards-close-chest-g20-summit-amid-200-year-uk-territory-dispute",
+    "published": "Tue, 15 Dec 2026 13:38:44 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "3fab790f208dfa813b359bfbb889bb6c",
+    "fetched_at": "2026-12-15T21:01:38.830648+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+    "summary": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+    "published": "Tue, 15 Dec 2026 03:21:29 -0500",
+    "source": "NPR Topics: World",
+    "id": "904fcd52597161f9931fde2e6c0c119d",
+    "fetched_at": "2026-12-15T21:01:38.830647+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+    "published": "Tue, 15 Dec 2026 04:30:15 -0500",
+    "source": "NPR Topics: World",
+    "id": "f6299be6b69f0502e9cba8b937ae4b2b",
+    "fetched_at": "2026-12-15T21:01:38.830645+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+    "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+    "published": "Tue, 15 Dec 2026 05:16:20 -0500",
+    "source": "NPR Topics: World",
+    "id": "5933828d097f7bb18ba9125787d43bd0",
+    "fetched_at": "2026-12-15T21:01:38.830643+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+    "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+    "published": "Tue, 15 Dec 2026 06:11:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "ba9a2699881efe2e2ed6bec24ed7710b",
+    "fetched_at": "2026-12-15T21:01:38.830641+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+    "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+    "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+    "published": "Tue, 15 Dec 2026 07:31:01 -0500",
+    "source": "NPR Topics: World",
+    "id": "b93c930b5aad6211715dcfabbc676021",
+    "fetched_at": "2026-12-15T21:01:38.830639+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+    "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+    "published": "Tue, 15 Dec 2026 08:58:16 -0500",
+    "source": "NPR Topics: World",
+    "id": "89bfc5d59ce57dd012d4e4d0d3cf0af7",
+    "fetched_at": "2026-12-15T21:01:38.830637+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump puts himself at the center of G20 in Miami",
+    "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+    "published": "Tue, 15 Dec 2026 12:01:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "45ed7667f97f02d3057640e9b75ee84a",
+    "fetched_at": "2026-12-15T21:01:38.830634+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+    "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+    "published": "Tue, 15 Dec 2026 14:10:20 -0500",
+    "source": "NPR Topics: World",
+    "id": "57a053d64c82f3974fa714c597f854aa",
+    "fetched_at": "2026-12-15T21:01:38.830601+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US star Dionne Warwick, 86, announces retirement from performing",
+    "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 11:08:09 GMT",
+    "source": "BBC News",
+    "id": "0fcaabbeef6f5bfe9c96eaa75b63d326",
+    "fetched_at": "2026-12-15T21:01:37.717870+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 08:47:52 GMT",
+    "source": "BBC News",
+    "id": "9511acecaffad2cc70f3c89e6597d8e4",
+    "fetched_at": "2026-12-15T21:01:36.607737+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Three people injured after planes clip tails at JFK airport in New York",
+    "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 12:51:18 GMT",
+    "source": "BBC News",
+    "id": "57500f5791e63208930d60f4f2dc372e",
+    "fetched_at": "2026-12-15T21:01:35.489358+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 18:22:58 GMT",
+    "source": "BBC News",
+    "id": "e0b961aef4d0c356c171a5861641e717",
+    "fetched_at": "2026-12-15T21:01:34.374991+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 18:02:43 GMT",
+    "source": "BBC News",
+    "id": "d72046bb1aa3deffe0e79da8eeb501b6",
+    "fetched_at": "2026-12-15T21:01:33.259816+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "'Some of them I do not like': Trump on G20 leaders",
+    "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+    "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 07:42:28 GMT",
+    "source": "BBC News",
+    "id": "d83a7b8ad567b83213a5050a370e4912",
+    "fetched_at": "2026-12-15T21:01:32.106458+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 15 Dec 2026 10:24:52 GMT",
+    "source": "BBC News",
+    "id": "d07a835dc5ae287d1c34e31a1bc86b79",
+    "fetched_at": "2026-12-15T21:01:30.980534+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Satellite images reveal scale of Serbia blast damage",
     "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
     "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
@@ -208,395 +598,5 @@
     "source": "BBC News",
     "id": "d414fa4a141dd217c86363b200f5a2d3",
     "fetched_at": "2026-12-15T01:02:25.777923+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-    "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 16:23:19 GMT",
-    "source": "BBC News",
-    "id": "0848db19158482f0f997e99642ff58e6",
-    "fetched_at": "2026-12-15T01:02:25.777922+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-    "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-    "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 17:55:28 GMT",
-    "source": "BBC News",
-    "id": "ffce762d6253adb82c5fef1b1fef0e00",
-    "fetched_at": "2026-12-15T01:02:25.777921+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
-    "summary": "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China.",
-    "link": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
-    "published": "Mon, 14 Dec 2026 05:15:09 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "f90c3d4c67e83dba962c6e737402de94",
-    "fetched_at": "2026-12-15T01:02:25.777919+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
-    "summary": "Israel&apos;s cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas.",
-    "link": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
-    "published": "Mon, 14 Dec 2026 09:04:03 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "ec6e6a2915aec96f1083ef9d7683797c",
-    "fetched_at": "2026-12-15T01:02:25.777918+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
-    "summary": "Sources say Rebeca Grynspan&apos;s backers are taking her United Nations secretary-general bid straight to President Donald Trump at his Miami G20 summit.",
-    "link": "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief",
-    "published": "Mon, 14 Dec 2026 13:28:56 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "d720c1f14416292020ae4c7f6b3ab4a7",
-    "fetched_at": "2026-12-15T01:02:25.777917+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
-    "summary": "The United Kingdom blamed Russia&apos;s FSB for its first known state-sponsored cyberattack on its energy sector, as PM Andy Burnham vowed a robust response.",
-    "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
-    "published": "Mon, 14 Dec 2026 15:25:31 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "2174bdd0a0f379c3700c3d1bca065fd6",
-    "fetched_at": "2026-12-15T01:02:25.777915+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
-    "summary": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a &quot;heinous&quot; violation of sovereignty, with Saudi Arabia and the UAE in solidarity.",
-    "link": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
-    "published": "Mon, 14 Dec 2026 17:26:54 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "5bca86d231490023ae0866def30a75fa",
-    "fetched_at": "2026-12-15T01:02:25.777913+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "WATCH: Ukraine turns drone warfare on its head with lifesaving battlefield innovation",
-    "summary": "Ukraine&apos;s 43rd Separate Mechanized Brigade released footage of a heavy-lift drone carrying a wounded soldier, its third successful aerial evacuation.",
-    "link": "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation",
-    "published": "Mon, 14 Dec 2026 17:35:45 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "b70a44a027db24ebc4dec4a18610fb45",
-    "fetched_at": "2026-12-15T01:02:25.777912+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
-    "summary": "Agioi Fanendes, stalled for weeks off New York with Russian diesel, is rerouting to Brazil&apos;s Port of Paranaguá as U.S. firms balk at legal risks.",
-    "link": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
-    "published": "Mon, 14 Dec 2026 18:25:13 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "1c54f788ebac8512154d1a5067091beb",
-    "fetched_at": "2026-12-15T01:02:25.777910+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Caregiver sings as she pockets dementia patient’s cash, then panics when she spots camera",
-    "summary": "Susan Jordan watched live footage as caregiver Lesley Taylor sang while pulling cash from her 80-year-old stepfather&apos;s wallet, blurting an expletive.",
-    "link": "https://www.foxnews.com/world/caregiver-sings-she-pockets-dementia-patients-cash-panics-when-she-spots-camera",
-    "published": "Mon, 14 Dec 2026 19:25:07 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "3ba621707fd755d7ebffba6cc2c5b835",
-    "fetched_at": "2026-12-15T01:02:25.777909+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-    "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-    "published": "Mon, 14 Dec 2026 01:46:24 -0500",
-    "source": "NPR Topics: World",
-    "id": "eff41122749d61175b36b8c28b0ba238",
-    "fetched_at": "2026-12-15T01:02:25.777907+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-    "summary": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-    "published": "Mon, 14 Dec 2026 04:03:21 -0500",
-    "source": "NPR Topics: World",
-    "id": "87b3ea82de810aace4c728f8f07906b5",
-    "fetched_at": "2026-12-15T01:02:25.777906+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-    "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
-    "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-    "published": "Mon, 14 Dec 2026 07:02:02 -0500",
-    "source": "NPR Topics: World",
-    "id": "1f53525ac0f7f1faf50919523050aca4",
-    "fetched_at": "2026-12-15T01:02:25.777904+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-    "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-    "published": "Mon, 14 Dec 2026 07:42:40 -0500",
-    "source": "NPR Topics: World",
-    "id": "3ca57445e8ae0617cd1bb7ded164bfe7",
-    "fetched_at": "2026-12-15T01:02:25.777903+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-    "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-    "published": "Mon, 14 Dec 2026 14:04:49 -0500",
-    "source": "NPR Topics: World",
-    "id": "fbe445b47578c620e5ddcd35392a7d11",
-    "fetched_at": "2026-12-15T01:02:25.777900+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
-    "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.",
-    "link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 14:20:27 GMT",
-    "source": "BBC News",
-    "id": "3a389f0bfd021df1fe4cade164d55bdd",
-    "fetched_at": "2026-12-15T01:02:25.777899+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-    "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 12:53:07 GMT",
-    "source": "BBC News",
-    "id": "3b8a3da1a5005c5cff4021abe4663e42",
-    "fetched_at": "2026-12-15T01:02:25.777897+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
-    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 10:50:02 GMT",
-    "source": "BBC News",
-    "id": "aa883f8a0942f57839c7654bceb0627e",
-    "fetched_at": "2026-12-15T01:02:25.777859+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
-    "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution.",
-    "link": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 23:16:22 GMT",
-    "source": "BBC News",
-    "id": "3fffc718102f4a1ada6d128a30167757",
-    "fetched_at": "2026-12-15T01:02:24.688946+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
-    "summary": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 15 Dec 2026 00:25:06 GMT",
-    "source": "BBC News",
-    "id": "cb351928a45b2a9201c921f1b8d5c28c",
-    "fetched_at": "2026-12-15T01:02:23.593666+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 23:27:58 GMT",
-    "source": "BBC News",
-    "id": "efebe44ffea846da6371b85635aff4c4",
-    "fetched_at": "2026-12-15T01:02:22.504314+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
-    "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15,  will face charges in family court.",
-    "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 22:25:15 GMT",
-    "source": "BBC News",
-    "id": "4faa6a7209c3e32ce5d6a93ef7d34f45",
-    "fetched_at": "2026-12-15T01:02:21.416875+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Diplomacy and Trump branding collide at G20 summit",
-    "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-    "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 21:38:18 GMT",
-    "source": "BBC News",
-    "id": "2e782aea11f124d03b99f4c9e9be5125",
-    "fetched_at": "2026-12-15T01:02:20.322960+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Why even AI's creators don't fully understand it",
-    "summary": "Anthropic CEO Dario Amodei said he doesn't fully understand how AI models work. The BBC's Chris Vallance explains why even their creators don't always know how AI makes decisions.",
-    "link": "https://www.bbc.co.uk/news/videos/cjn50d9k45z2o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 17:06:29 GMT",
-    "source": "BBC News",
-    "id": "7ee9a28b493a23c714287df04e9f5013",
-    "fetched_at": "2026-12-15T01:02:19.226636+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Anthropic boss says 'we don't know how' AI models work",
-    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 04:45:19 GMT",
-    "source": "BBC News",
-    "id": "b3e89556f24e12f744a7e35f3471d580",
-    "fetched_at": "2026-12-15T01:02:18.126115+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Journey drummer Deen Castronovo dies aged 62",
-    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 13 Dec 2026 20:10:42 GMT",
-    "source": "BBC News",
-    "id": "91ebc4549efe936fe6cac83f21f07487",
-    "fetched_at": "2026-12-14T05:59:39.662438+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-    "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 13 Dec 2026 19:02:42 GMT",
-    "source": "BBC News",
-    "id": "f6fe20b9d40eeea1add9e86f2892cc02",
-    "fetched_at": "2026-12-14T05:59:39.662437+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-    "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 13 Dec 2026 18:45:13 GMT",
-    "source": "BBC News",
-    "id": "30b2778e30fe25c0e366a78917ef2bb1",
-    "fetched_at": "2026-12-14T05:59:39.662436+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Burnham will call out Putin if he joins G20 via video",
-    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 14 Dec 2026 01:18:38 GMT",
-    "source": "BBC News",
-    "id": "4602e1a3ce41c0271bec84bb4276bd17",
-    "fetched_at": "2026-12-14T05:59:39.662435+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party",
-    "summary": "The Musée d'Orsay turns back the clock to the 1980s for its 40th anniversary, with a spectacular celebration orchestrated by 2024 Paris Olympics artistic director Thomas Jolly.",
-    "link": "https://www.euronews.com/video/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party",
-    "published": "Sun, 13 Dec 2026 17:17:10 +0100",
-    "source": "News | Euronews RSS",
-    "id": "6249827976563e838fe36560ed8f3411",
-    "fetched_at": "2026-12-14T05:59:39.662434+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Hungary: Half-naked Santas brave the cold for charity in Budapest",
-    "summary": "Santa hats, swimming costumes and temperatures of just 6°C: around 100 scantily clad runners took to the streets of Budapest on Sunday 13 December 2026 for the 23rd edition of the Santa Speedo Run, an unconventional Christmas charity event.",
-    "link": "https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest",
-    "published": "Sun, 13 Dec 2026 17:46:07 +0100",
-    "source": "News | Euronews RSS",
-    "id": "38a0eceb04b583fd6c9c6ff76e62a448",
-    "fetched_at": "2026-12-14T05:59:39.662433+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 13th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
-    "published": "Sun, 13 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "27bb328b2ff6665dde2e4f3b9c3a82ba",
-    "fetched_at": "2026-12-14T05:59:39.662431+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
-    "summary": "The new government of Gadi Eisenkot announces the return of the Israeli ambassador to Madrid and the reopening of its embassy in Dublin after years of tensions over the war in Gaza.",
-    "link": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
-    "published": "Sun, 13 Dec 2026 20:54:07 +0100",
-    "source": "News | Euronews RSS",
-    "id": "160c1ce33a8ca07da6f04e157b3ef678",
-    "fetched_at": "2026-12-14T05:59:39.662430+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Ukraine: Russian strikes hit a hospital in Zaporizhzhia and an industrial site in Chernihiv region",
-    "summary": "At least six people were injured and 29 patients transferred to other medical facilities after a Russian strike hit a hospital in Zaporizhzhia on Sunday 13 December 2026. A separate attack sparked a major industrial fire in northern Ukraine.",
-    "link": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv",
-    "published": "Sun, 13 Dec 2026 22:24:35 +0100",
-    "source": "News | Euronews RSS",
-    "id": "407e951420a90f7acc6fd09b89636428",
-    "fetched_at": "2026-12-14T05:59:39.662428+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Powerful 5.8 magnitude earthquake kills at least 39 people in China's northwestern Gansu province",
-    "summary": "Local officials warn that powerful aftershocks may continue in the hours to come and have urged residents of the affected areas to exercise caution and heed official instruction.",
-    "link": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
-    "published": "Mon, 14 Dec 2026 05:03:18 +0100",
-    "source": "News | Euronews RSS",
-    "id": "31f51e5b6fdc97b75c1b3acd46fccca5",
-    "fetched_at": "2026-12-14T05:59:39.662427+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Kuwaiti authorities report drone interceptions early on Monday amid suspicions of renewed Iranian attacks",
-    "summary": "Regional media outlets say Tehran was targeting a US drone centre in the country it suspects was supporting efforts to defy the blockade of the Hormuz strait and of “smuggling” oil via the key waterway.",
-    "link": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
-    "published": "Mon, 14 Dec 2026 05:48:24 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0f0f93723cfb4ba0d22227f8da00f35e",
-    "fetched_at": "2026-12-14T05:59:39.662425+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
-    "summary": "The Gaza-based agency says it has recorded at least 24 deaths since Friday in various Israeli attacks across the enclave. The attacks have continued despite an ongoing ceasefire, brokered by the US, and Israel’s newly appointed government led by Gadi Eisenkot.",
-    "link": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
-    "published": "Mon, 14 Dec 2026 06:19:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "55caf0ac4d9cf155d4658a9a969c3172",
-    "fetched_at": "2026-12-14T05:59:39.662424+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-    "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-    "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 12 Dec 2026 00:32:35 GMT",
-    "source": "BBC News",
-    "id": "50179dc4de5ef689ab2e8494b229e010",
-    "fetched_at": "2026-12-14T05:59:39.662423+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-    "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 13 Dec 2026 20:59:41 GMT",
-    "source": "BBC News",
-    "id": "8f0df9dfcedfd24bedc90b7b4c11a524",
-    "fetched_at": "2026-12-14T05:59:39.662420+00:00"
   }
 ]
