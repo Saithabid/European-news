@@ -1,6 +1,316 @@
 [
   {
     "region": "Europe",
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 06:05:08 GMT",
+    "source": "BBC News",
+    "id": "9c20e4d33b59368a304247db32fe52f0",
+    "fetched_at": "2026-12-17T14:51:35.124227+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 14:42:20 GMT",
+    "source": "BBC News",
+    "id": "9cf82791382932ab3833ae323724bfa3",
+    "fetched_at": "2026-12-17T14:51:35.124225+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Nigeria hit by nationwide blackout after power grid collapse",
+    "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 09:33:39 GMT",
+    "source": "BBC News",
+    "id": "93e3ff795429007a2733d19920f553f7",
+    "fetched_at": "2026-12-17T14:51:35.124223+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 13:27:38 GMT",
+    "source": "BBC News",
+    "id": "b44c8fe7b0f00f6039b00784452ae9eb",
+    "fetched_at": "2026-12-17T14:51:35.124222+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 11:20:14 GMT",
+    "source": "BBC News",
+    "id": "9a1e57e2549dba6829bc4fbfa226e3e6",
+    "fetched_at": "2026-12-17T14:51:35.124221+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "UK: A new generation of Harry Potter stars makes its debut in London",
+    "summary": "The magic of Hogwarts returned to London's Leicester Square on Wednesday 16 December 2026 as the cast of HBO Max's highly anticipated Harry Potter television series gathered for its world premiere. Fans braved the rain to catch a glimpse of the new cast.",
+    "link": "https://www.euronews.com/video/2026/12/17/uk-a-new-generation-of-harry-potter-stars-makes-its-debut-in-london",
+    "published": "Thu, 17 Dec 2026 09:15:32 +0100",
+    "source": "News | Euronews RSS",
+    "id": "169874efd6635a9c636015d1676bb6d1",
+    "fetched_at": "2026-12-17T14:51:35.124219+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "China says cooperation with Europe 'outweighs competition' after Xi's G20 talks",
+    "summary": "Beijing also hailed \"significant progress\" with Washington, but stayed silent on extending a tariff truce with the US that expires next month.",
+    "link": "https://www.euronews.com/2026/12/17/china-says-cooperation-with-europe-outweighs-competition-after-xis-g20-talks",
+    "published": "Thu, 17 Dec 2026 09:37:00 +0100",
+    "source": "News | Euronews RSS",
+    "id": "697cb6889f7d214eb86c5f34cad97d7f",
+    "fetched_at": "2026-12-17T14:51:35.124217+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+    "summary": "Russian strikes on Zaporizhzhia killed one person and injured 23 others, including two children, one aged three, local authorities said on Thursday 17 December 2026. The attacks affected three districts, damaging a five-storey residential building, houses, vehicles and other civilian infrastructure.",
+    "link": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
+    "published": "Thu, 17 Dec 2026 09:44:23 +0100",
+    "source": "News | Euronews RSS",
+    "id": "21d97053633e518e702b5ea546dd076b",
+    "fetched_at": "2026-12-17T14:51:35.124216+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "China: Mr Doodle unveils his largest outdoor artwork in Shanghai",
+    "summary": "British artist Sam Cox, better known as Mr Doodle, has transformed a six-metre-tall dog sculpture in Shanghai with his signature black-and-white drawings. Installed outside the new Cloud Nine shopping centre in Pudong, the giant 'Doodle Dog' took six days of live painting to complete.",
+    "link": "https://www.euronews.com/video/2026/12/17/china-mr-doodle-unveils-his-largest-outdoor-artwork-in-shanghai",
+    "published": "Thu, 17 Dec 2026 10:43:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "90d12fda0cf8c90fdfda99f72624ce4b",
+    "fetched_at": "2026-12-17T14:51:35.124215+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russian schools teach hundreds of girls 'traditional upbringing'",
+    "summary": "The programme teaching girls to \"to be feminine, well brought up and gentle\" and reject \"male behaviour\" such as wearing trousers backs Putin's conservative push for \"traditional values,\" which has been written into policy since the full-scale invasion of Ukraine in early 2022.",
+    "link": "https://www.euronews.com/2026/12/17/russian-schools-teach-hundreds-of-girls-traditional-upbringing",
+    "published": "Thu, 17 Dec 2026 11:33:24 +0100",
+    "source": "News | Euronews RSS",
+    "id": "979bfe7541e87c93e8b0bc248b303f9b",
+    "fetched_at": "2026-12-17T14:51:35.124214+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 17th, 2026 – Midday",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-midday",
+    "published": "Thu, 17 Dec 2026 12:00:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "2020b10a4ba67056cbb320d70f936669",
+    "fetched_at": "2026-12-17T14:51:35.124212+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "California police chase uncovers $200 million of stolen Nvidia chips",
+    "summary": "Police in Southern California have recovered stolen Nvidia computing chips worth an estimated $200 million after stopping a stolen tractor-trailer.",
+    "link": "https://www.euronews.com/2026/12/17/california-police-chase-uncovers-200-million-of-stolen-nvidia-chips",
+    "published": "Thu, 17 Dec 2026 12:10:53 +0100",
+    "source": "News | Euronews RSS",
+    "id": "fb03aa542154101f39add999caca5454",
+    "fetched_at": "2026-12-17T14:51:35.124211+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
+    "summary": "Santa Claus and Rudolph have swapped their sleigh for scuba gear in Seoul. The costumed divers performed an underwater Christmas routine at Lotte World Aquarium, delighting young spectators.",
+    "link": "https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium",
+    "published": "Thu, 17 Dec 2026 13:01:23 +0100",
+    "source": "News | Euronews RSS",
+    "id": "4787ce643b21517724448690f151bc8c",
+    "fetched_at": "2026-12-17T14:51:35.124209+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Kazakhstan pledges reliable energy supplies to G20 countries",
+    "summary": "Tokayev reaffirmed Kazakhstan's role as a key energy supplier, backed the TRIPP transport route and called for stronger international cooperation on trade and energy security.",
+    "link": "https://www.euronews.com/2026/12/17/kazakhstan-pledges-reliable-energy-supplies-to-g20-countries",
+    "published": "Thu, 17 Dec 2026 13:08:50 +0100",
+    "source": "News | Euronews RSS",
+    "id": "3bb3b016b8895d0ac6cc4aa0b07058ee",
+    "fetched_at": "2026-12-17T14:51:35.124207+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "French explorer braves -43°C to cross Siberia by bike",
+    "summary": "French explorer Yann Busnel has reached Yakutsk in eastern Siberia after cycling thousands of kilometres through temperatures as low as -43°C.",
+    "link": "https://www.euronews.com/2026/12/17/french-explorer-braves-43c-to-cross-siberia-by-bike",
+    "published": "Thu, 17 Dec 2026 13:25:31 +0100",
+    "source": "News | Euronews RSS",
+    "id": "f4901b7ec93f0a62de35862bfba34719",
+    "fetched_at": "2026-12-17T14:51:35.124205+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+    "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 12:55:51 GMT",
+    "source": "BBC News",
+    "id": "ac3042605fa390270b219f9feb0d98a2",
+    "fetched_at": "2026-12-17T14:51:35.124204+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Beloved Christmas markets on high security alert amid terror fears",
+    "summary": "The U.S. and the United Kingdom are warning that Europe&apos;s popular Christmas markets could become &quot;targets for terrorist attacks&quot; and potential violence.",
+    "link": "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
+    "published": "Thu, 17 Dec 2026 07:05:14 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "339f21cd443c4ff2ac78a79f2b667da0",
+    "fetched_at": "2026-12-17T14:51:35.124202+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Takeaways from the Trump-hosted G20 summit",
+    "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+    "published": "Tue, 15 Dec 2026 12:01:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "45ed7667f97f02d3057640e9b75ee84a",
+    "fetched_at": "2026-12-17T14:51:35.124200+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+    "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+    "published": "Tue, 15 Dec 2026 14:10:20 -0500",
+    "source": "NPR Topics: World",
+    "id": "57a053d64c82f3974fa714c597f854aa",
+    "fetched_at": "2026-12-17T14:51:35.124199+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+    "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+    "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+    "published": "Wed, 16 Dec 2026 07:21:39 -0500",
+    "source": "NPR Topics: World",
+    "id": "9dd4b2ccc1114210016f2e3e642d876a",
+    "fetched_at": "2026-12-17T14:51:35.124197+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+    "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+    "published": "Wed, 16 Dec 2026 08:58:16 -0500",
+    "source": "NPR Topics: World",
+    "id": "75a7bcb469e8e520066b1dcfe9141ebf",
+    "fetched_at": "2026-12-17T14:51:35.124194+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+    "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+    "published": "Thu, 17 Dec 2026 04:21:11 -0500",
+    "source": "NPR Topics: World",
+    "id": "a1885af7c5a703b42ad38c164bedf018",
+    "fetched_at": "2026-12-17T14:51:35.124192+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+    "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+    "published": "Thu, 17 Dec 2026 05:22:33 -0500",
+    "source": "NPR Topics: World",
+    "id": "29805c0f6591debcf60a1ed7df774fb3",
+    "fetched_at": "2026-12-17T14:51:35.124190+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+    "published": "Thu, 17 Dec 2026 07:13:24 -0500",
+    "source": "NPR Topics: World",
+    "id": "f165b9e912385269ae822797b4450520",
+    "fetched_at": "2026-12-17T14:51:35.124148+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
+    "summary": "In his year-end remarks, Prime Minister Mark Carney vowed to hold Iran accountable and praised his government's handling of challenges to Canada's sovereignty, including US tariffs.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyw0ye0e1do?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 21:26:27 GMT",
+    "source": "BBC News",
+    "id": "2f670f220dfa418813151c2241e0c3b6",
+    "fetched_at": "2026-12-17T14:51:34.012361+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 03:28:01 GMT",
+    "source": "BBC News",
+    "id": "7058b70e45dd7e6d8f8a2ecbaab3ff51",
+    "fetched_at": "2026-12-17T14:51:32.891694+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 14:03:48 GMT",
+    "source": "BBC News",
+    "id": "be5234224e39a4e8dd89f2e0fd9cd4d8",
+    "fetched_at": "2026-12-17T14:51:31.781385+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+    "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 13:52:29 GMT",
+    "source": "BBC News",
+    "id": "4c8b5b3dbc10ee87d5403050a9f32f7b",
+    "fetched_at": "2026-12-17T14:51:30.669032+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "New York neighbourhood misses its famous owls as case heads to court",
+    "summary": "A Manhattan neighbourhood became transfixed by a family of barn owls - until some repairs destroyed their nest.",
+    "link": "https://www.bbc.co.uk/news/articles/cm75200l6lrro?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 22:39:17 GMT",
+    "source": "BBC News",
+    "id": "70f068b4c960eaa769c2d9e8a10ef803",
+    "fetched_at": "2026-12-17T14:51:29.567627+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+    "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 10:12:48 GMT",
+    "source": "BBC News",
+    "id": "fa5e30a1e009375ad4dbb928fe7c6976",
+    "fetched_at": "2026-12-17T14:51:28.461577+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+    "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 07:52:54 GMT",
+    "source": "BBC News",
+    "id": "0010fc7bd2b2355d31dcf422496286e0",
+    "fetched_at": "2026-12-17T14:51:27.319533+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Former Bachelor Australia star pleads guilty to strangling wife",
     "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
     "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
@@ -288,315 +598,5 @@
     "source": "Latest World News on Fox News",
     "id": "712be99003952c7a66ecf6a8e82b8c99",
     "fetched_at": "2026-12-17T01:14:00.874112+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-    "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-    "published": "Tue, 15 Dec 2026 06:11:00 -0500",
-    "source": "NPR Topics: World",
-    "id": "ba9a2699881efe2e2ed6bec24ed7710b",
-    "fetched_at": "2026-12-17T01:14:00.874109+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-    "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-    "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-    "published": "Tue, 15 Dec 2026 07:31:01 -0500",
-    "source": "NPR Topics: World",
-    "id": "b93c930b5aad6211715dcfabbc676021",
-    "fetched_at": "2026-12-17T01:14:00.874106+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-    "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
-    "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-    "published": "Tue, 15 Dec 2026 08:58:16 -0500",
-    "source": "NPR Topics: World",
-    "id": "89bfc5d59ce57dd012d4e4d0d3cf0af7",
-    "fetched_at": "2026-12-17T01:14:00.874082+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-    "summary": "Curious what we talked about this year beyond the headlines? Here are eight <em>Morning Edition</em> interviews worth a second listen.",
-    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-    "published": "Wed, 16 Dec 2026 15:51:51 -0500",
-    "source": "NPR Topics: World",
-    "id": "962478c9058681ddd71706a9bf2e4363",
-    "fetched_at": "2026-12-17T01:13:59.807139+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-    "published": "Wed, 16 Dec 2026 18:35:16 -0500",
-    "source": "NPR Topics: World",
-    "id": "dad8184cfb58e1470f65e38f7ae6bf4c",
-    "fetched_at": "2026-12-17T01:13:58.737377+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Rapper Doechii responds to Gotye's lawsuit over Anxiety sample",
-    "summary": "Doechii and record label Top Dawg Entertainment blame Capitol Records for not paying Gotye to use his Somebody That I Used to Know.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 22:17:20 GMT",
-    "source": "BBC News",
-    "id": "1a3c01f4bcf34509b11e0247d491ae75",
-    "fetched_at": "2026-12-17T01:13:57.663083+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-    "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-    "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 21:30:21 GMT",
-    "source": "BBC News",
-    "id": "500d7f6d3fb6ce93b71f6ed5722134c5",
-    "fetched_at": "2026-12-17T01:13:56.589952+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-    "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-    "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 21:19:43 GMT",
-    "source": "BBC News",
-    "id": "ab774f9006e2483cb57cb426bb1d3df5",
-    "fetched_at": "2026-12-17T01:13:55.519287+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 21:15:58 GMT",
-    "source": "BBC News",
-    "id": "b4c1e6073fb47cd8e204baca8ac79c27",
-    "fetched_at": "2026-12-17T01:13:54.443252+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 00:18:13 GMT",
-    "source": "BBC News",
-    "id": "fb242440709c5f4a3a85ad235511ddd4",
-    "fetched_at": "2026-12-17T01:13:53.362434+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-    "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-    "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 05:41:11 GMT",
-    "source": "BBC News",
-    "id": "ca65460d54f29f48396fff435929d1e2",
-    "fetched_at": "2026-12-16T19:44:18.703683+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Florida couple charged after pet raccoon kills baby at nursery",
-    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-    "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 17:46:06 GMT",
-    "source": "BBC News",
-    "id": "284820433158a5a363dbf776ac96fc94",
-    "fetched_at": "2026-12-16T19:44:18.703681+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 17:45:34 GMT",
-    "source": "BBC News",
-    "id": "2e25476a3eecc65d1fc6f00a0040f700",
-    "fetched_at": "2026-12-16T19:44:18.703679+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 19:26:16 GMT",
-    "source": "BBC News",
-    "id": "dba2cc75515a2eef58c5fdb72664febf",
-    "fetched_at": "2026-12-16T19:44:18.703678+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 19:24:43 GMT",
-    "source": "BBC News",
-    "id": "2d5caa0aa325f3418bfe94b516def178",
-    "fetched_at": "2026-12-16T19:44:18.703676+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 16th, 2026 – Midday",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-midday",
-    "published": "Wed, 16 Dec 2026 12:00:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "837afe391eb1be637ac47b4c5571bb51",
-    "fetched_at": "2026-12-16T19:44:18.703674+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
-    "summary": "Freed Russian soldiers celebrated their return to Moscow as Ukrainian prisoners of war arrived in Belarus. The operation is expected to secure the release of 3,404 servicemen from both sides.",
-    "link": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
-    "published": "Wed, 16 Dec 2026 12:18:54 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ab19346a150a60c2b830533862df7a4d",
-    "fetched_at": "2026-12-16T19:44:18.703672+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Protests spread across Iranian universities over dormitory eviction orders",
-    "summary": "Students at Alzahra University in Tehran protested on Tuesday against an order to leave their halls, the latest in a wave of campus demonstrations. Officials cited an energy shortage and influenza. Some students have reported threats and tighter security.",
-    "link": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
-    "published": "Wed, 16 Dec 2026 12:31:01 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ae44907969767ac3159ff958f2c6e9c3",
-    "fetched_at": "2026-12-16T19:44:18.703670+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Empty shelves at Australia's Woolworths after cyberattack",
-    "summary": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service. A week later, the company is struggling to process fresh produce deliveries as it switches to manual systems, leaving some shelves empty.",
-    "link": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
-    "published": "Wed, 16 Dec 2026 14:11:56 +0100",
-    "source": "News | Euronews RSS",
-    "id": "22ad318d11e277733f3cf6146c46a7a9",
-    "fetched_at": "2026-12-16T19:44:18.703669+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
-    "summary": "A six-metre-long python weighing 100 kilograms has become an unlikely attraction for children in the village of Cipeundeuy, near Subang, in West Java. Among them is four-year-old Neng Ambar, whose father, Abdul Azis Albar, has raised the reptile, named Abo, since it hatched 12 years ago.",
-    "link": "https://www.euronews.com/video/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python",
-    "published": "Wed, 16 Dec 2026 14:54:46 +0100",
-    "source": "News | Euronews RSS",
-    "id": "66e7c64dd00872676ef1ca9a000e9ad1",
-    "fetched_at": "2026-12-16T19:44:18.703667+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Cyclist rides 160km through freezing temperatures in Kazakhstan, setting a record",
-    "summary": "Kazakh cyclist and television journalist Ernat Rakhmetolla has completed a 160-kilometre ride through the winter cold in Astana, taking almost 17 hours to reach the finish. His achievement has been recognised by Global Best of Records, which lists the ride as a winter cycling record.",
-    "link": "https://www.euronews.com/2026/12/16/cyclist-rides-160km-through-freezing-temperatures-in-kazakhstan-setting-a-record",
-    "published": "Wed, 16 Dec 2026 16:02:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "620b521180f3b15f7d2e0745b6d8a505",
-    "fetched_at": "2026-12-16T19:44:18.703665+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "At least 341 journalists behind bars worldwide, half facing state security charges: press rights group",
-    "summary": "China has the highest number of imprisoned journalists for the fourth consecutive year, while the Middle East and North Africa have become the world's worst-hit regions.",
-    "link": "https://www.euronews.com/2026/12/16/at-least-341-journalists-behind-bars-worldwide-half-facing-state-security-charges-press-ri",
-    "published": "Wed, 16 Dec 2026 16:38:29 +0100",
-    "source": "News | Euronews RSS",
-    "id": "fb19b8372f18305eab813a2921057a9e",
-    "fetched_at": "2026-12-16T19:44:18.703663+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 16th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening",
-    "published": "Wed, 16 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "e173cdd436c9961219236eca9da54edb",
-    "fetched_at": "2026-12-16T19:44:18.703662+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Israeli strike on UN site in Syria kills two Nepalese peacekeepers and injures a dozen others",
-    "summary": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria.",
-    "link": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
-    "published": "Wed, 16 Dec 2026 19:54:54 +0100",
-    "source": "News | Euronews RSS",
-    "id": "08bbf1546639d83cae9e9c758fc16dec",
-    "fetched_at": "2026-12-16T19:44:18.703660+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
-    "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town.",
-    "link": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
-    "published": "Wed, 16 Dec 2026 20:09:31 +0100",
-    "source": "News | Euronews RSS",
-    "id": "5fd12634ba8f01a0617bdd00bd5387db",
-    "fetched_at": "2026-12-16T19:44:18.703658+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-    "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 07:38:40 GMT",
-    "source": "BBC News",
-    "id": "9fb88ee30ee7477eb4158f786a3320b0",
-    "fetched_at": "2026-12-16T19:44:18.703656+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 14:21:56 GMT",
-    "source": "BBC News",
-    "id": "1fb39f4b4046082ed5d8debf68d585aa",
-    "fetched_at": "2026-12-16T19:44:18.703654+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 14:22:58 GMT",
-    "source": "BBC News",
-    "id": "8da0b5ded2911c1e85a5143fb3744a81",
-    "fetched_at": "2026-12-16T19:44:18.703652+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-    "summary": "Iran&apos;s oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring.",
-    "link": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
-    "published": "Wed, 16 Dec 2026 09:15:48 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "aa30353ebaeb45657b931ae4e29d3505",
-    "fetched_at": "2026-12-16T19:44:18.703650+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
-    "summary": "Germany&apos;s AfD pushes tougher migration policies as Austrian state introduces new integration rules and Portugal backs efforts to expand voluntary returns amid a wider European policy shift.",
-    "link": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
-    "published": "Wed, 16 Dec 2026 09:49:20 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "74a2e3f501080fd3ffe2bd077ac48f13",
-    "fetched_at": "2026-12-16T19:44:18.703648+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
-    "summary": "Britain&apos;s government vows to eradicate antisemitism in its National Health Service as Jewish patients report hiding their identity and medical staff describe abuse.",
-    "link": "https://www.foxnews.com/world/nazi-salute-death-threats-abuse-fuel-antisemitism-concerns-uks-national-health-service",
-    "published": "Wed, 16 Dec 2026 10:36:39 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "b09bea10729d71cb60b34acdbc9e3dac",
-    "fetched_at": "2026-12-16T19:44:18.703646+00:00"
   }
 ]
