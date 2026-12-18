@@ -1,6 +1,266 @@
 [
   {
     "region": "Europe",
+    "title": "Eight people die as floods hit Tanzania's main city",
+    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+    "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 12:34:50 GMT",
+    "source": "BBC News",
+    "id": "49577b2d33c0b849676ac8ab51e46ee4",
+    "fetched_at": "2026-12-18T14:34:20.172471+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 07:48:21 GMT",
+    "source": "BBC News",
+    "id": "0fb33f902fdc5d7d9b26563a17c1bf7c",
+    "fetched_at": "2026-12-18T14:34:20.172469+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "US death row inmate who had three 'last meals' walks free after plea deal",
+    "summary": "During his nearly 30 years in prison, Richard Glossip had nine execution dates set for him and was once spared only because of a mix-up with a lethal injection drug.",
+    "link": "https://www.euronews.com/2026/12/18/us-death-row-inmate-who-had-three-last-meals-walks-free-after-plea-deal",
+    "published": "Fri, 18 Dec 2026 09:58:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "4c45eb542e3e4c46811a071f208179a5",
+    "fetched_at": "2026-12-18T14:34:20.172467+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least 19 people killed after mudslide in Peruvian Andes",
+    "summary": "Peruvian President Keiko Fujimori expressed her \"heartfelt condolences\" to the families of the victims and said emergency teams had been mobilised to \"search for missing people, care for the injured and assist affected families.\"",
+    "link": "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+    "published": "Fri, 18 Dec 2026 10:27:59 +0100",
+    "source": "News | Euronews RSS",
+    "id": "555fef2bd3187f91d2f4b14991dab3b9",
+    "fetched_at": "2026-12-18T14:34:20.172466+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Thousands of Cuban pilgrims crawl to San Lázaro shrine",
+    "summary": "Thousands of Cuban pilgrims honour San Lázaro in El Rincón, crawling, walking barefoot and lighting candles to seek healing and fulfil religious vows.",
+    "link": "https://www.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-san-lazaro-shrine",
+    "published": "Fri, 18 Dec 2026 10:30:53 +0100",
+    "source": "News | Euronews RSS",
+    "id": "7e4b1841af1e3c2887e6713be37f2b13",
+    "fetched_at": "2026-12-18T14:34:20.172464+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+    "summary": "Tehran said the ships hit mines on \"unauthorised routes\" in the crucial waterway, while the US rejected the claim, and Iraq reported drone strikes off Basra.",
+    "link": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+    "published": "Fri, 18 Dec 2026 10:36:24 +0100",
+    "source": "News | Euronews RSS",
+    "id": "86e701fa187b078d6351bb0de2924681",
+    "fetched_at": "2026-12-18T14:34:20.172462+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+    "summary": "A royal commission into antisemitism in Australia found \"no reasonable basis\" to say intelligence failures led to the Bondi Beach attack, but warned there was an enduring threat to Jewish Australians.",
+    "link": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+    "published": "Fri, 18 Dec 2026 11:04:08 +0100",
+    "source": "News | Euronews RSS",
+    "id": "dfa4aab16b86d0c562081fc3ed6924df",
+    "fetched_at": "2026-12-18T14:34:20.172461+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russia plans limit on foreign mobile traffic as VPN curbs tighten",
+    "summary": "A draft law would cap foreign mobile traffic at 50 GB per month and charge subscribers extra for more. The ministry said it would keep costs down for most users, but experts said it would make VPNs more expensive. Separately, fines for advertising on Telegram and YouTube will start on 1 January.",
+    "link": "https://www.euronews.com/2026/12/18/russia-plans-limit-on-foreign-mobile-traffic-as-vpn-curbs-tighten",
+    "published": "Fri, 18 Dec 2026 11:34:09 +0100",
+    "source": "News | Euronews RSS",
+    "id": "2bcd3de64a8951ebcd441dddda53fb24",
+    "fetched_at": "2026-12-18T14:34:20.172459+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Paris protesters hold mock funeral for France's university admissions system",
+    "summary": "Around 50 protesters in Paris held a mock funeral for Parcoursup, denouncing France's university admissions platform as it enters its final cycle.",
+    "link": "https://www.euronews.com/video/2026/12/18/paris-protesters-hold-mock-funeral-for-frances-university-admissions-system",
+    "published": "Fri, 18 Dec 2026 11:38:04 +0100",
+    "source": "News | Euronews RSS",
+    "id": "f4b3325b7e074aab3a0b14fb4d8decef",
+    "fetched_at": "2026-12-18T14:34:20.172457+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 18th, 2026 – Midday",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 18th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-midday",
+    "published": "Fri, 18 Dec 2026 12:00:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "b420130fa9e8be405b08cdb0685e9c2f",
+    "fetched_at": "2026-12-18T14:34:20.172455+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "UN P5 'divided between themselves' amid deadlock for Secretary-General, says expert",
+    "summary": "Dr. Jan Wouters speaks to Euronews on the final vote on the next UN Secretary-General failing to agree on a candidate.",
+    "link": "https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert",
+    "published": "Fri, 18 Dec 2026 12:44:32 +0100",
+    "source": "News | Euronews RSS",
+    "id": "f1844ecf54b3333527e273605fee6639",
+    "fetched_at": "2026-12-18T14:34:20.172453+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
+    "summary": "Rescuers had advanced about 2.9 kilometres into the mine by early Friday before operations were suspended due to a damaged ventilation system, the company said.",
+    "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+    "published": "Fri, 18 Dec 2026 14:29:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "af3de415fb07722c49587980d9051b4c",
+    "fetched_at": "2026-12-18T14:34:20.172452+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+    "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 11:57:00 GMT",
+    "source": "BBC News",
+    "id": "0e77d443aba4bd6a1c9954edc7fda2fa",
+    "fetched_at": "2026-12-18T14:34:20.172450+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 14:08:20 GMT",
+    "source": "BBC News",
+    "id": "448d21b927180d0d8f551df33c1441ae",
+    "fetched_at": "2026-12-18T14:34:20.172448+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "German states back commission to assess possible AfD ban",
+    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 14:01:45 GMT",
+    "source": "BBC News",
+    "id": "00c26a2409b53e6a5b9a242aaf1c403b",
+    "fetched_at": "2026-12-18T14:34:20.172446+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Christmas markets are a security ‘fortress,’ attendees can’t help fear for safety: European Parliament member",
+    "summary": "European Parliament member Cristian Terheș said after visiting Christmas markets that it&apos;s better for Europe &quot;to have stronger external borders.&quot;",
+    "link": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
+    "published": "Fri, 18 Dec 2026 09:06:50 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "69a01f09135201620f8f34b8cbed5373",
+    "fetched_at": "2026-12-18T14:34:20.172443+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+    "summary": "Emaciated Ukrainian POWs freed in the largest exchange since 2022 reveal harsh captivity as Steve Witkoff and Jared Kushner witness the deal in Belarus.",
+    "link": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
+    "published": "Fri, 18 Dec 2026 09:28:07 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "f934666355ff948e3fe89cdb0e8d2d7f",
+    "fetched_at": "2026-12-18T14:34:20.172441+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+    "published": "Wed, 16 Dec 2026 18:35:16 -0500",
+    "source": "NPR Topics: World",
+    "id": "dad8184cfb58e1470f65e38f7ae6bf4c",
+    "fetched_at": "2026-12-18T14:34:20.172439+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+    "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+    "published": "Thu, 17 Dec 2026 04:26:44 -0500",
+    "source": "NPR Topics: World",
+    "id": "2988479ce941c3ebe001853c31cf7d3d",
+    "fetched_at": "2026-12-18T14:34:20.172411+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+    "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "published": "Fri, 18 Dec 2026 04:06:24 -0500",
+    "source": "NPR Topics: World",
+    "id": "8d70bedfc19b99f4ac3370d32d7e6641",
+    "fetched_at": "2026-12-18T14:34:19.077434+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+    "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+    "published": "Fri, 18 Dec 2026 05:00:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "18e0d15e84de22cf2317f2fd167b76b9",
+    "fetched_at": "2026-12-18T14:34:17.994765+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+    "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+    "published": "Fri, 18 Dec 2026 06:00:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "a6431f643c151a812c1fd30567d1d831",
+    "fetched_at": "2026-12-18T14:34:16.908030+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+    "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+    "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 16:30:26 GMT",
+    "source": "BBC News",
+    "id": "861543723506690b72f1741fa1303013",
+    "fetched_at": "2026-12-18T14:34:15.813817+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US population grows at lowest rate since records began, as more people leave than enter",
+    "summary": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 20:30:46 GMT",
+    "source": "BBC News",
+    "id": "71e289ed9aa70243863d4c77149c9fb5",
+    "fetched_at": "2026-12-18T14:34:14.701475+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 17 Dec 2026 23:22:33 GMT",
+    "source": "BBC News",
+    "id": "ab69f1ba43677632afe7f3c13899f6b0",
+    "fetched_at": "2026-12-18T14:34:13.613481+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 02:38:57 GMT",
+    "source": "BBC News",
+    "id": "b3c1f7585cf0aacac0b512cd61053823",
+    "fetched_at": "2026-12-18T14:34:12.526385+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
     "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
     "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
@@ -338,265 +598,5 @@
     "source": "Latest World News on Fox News",
     "id": "66569bb7c96838d832f1519eae693e58",
     "fetched_at": "2026-12-18T01:07:31.494299+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
-    "summary": "Alexander Lukashenko says he would personally press the button on Russia&apos;s Oreshnik missile system stationed in Belarus if NATO commits aggression.",
-    "link": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
-    "published": "Thu, 17 Dec 2026 19:57:37 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "031ab2394b92d2cd250c5903e9303ccf",
-    "fetched_at": "2026-12-18T01:07:30.422109+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-    "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-    "published": "Wed, 16 Dec 2026 01:48:18 -0500",
-    "source": "NPR Topics: World",
-    "id": "408ad96c2c51d0cc2c7cbc0efb9ced12",
-    "fetched_at": "2026-12-18T01:07:29.356521+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Is Cuba next? Trump ramps up pressure on Havana",
-    "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-    "published": "Thu, 17 Dec 2026 04:21:11 -0500",
-    "source": "NPR Topics: World",
-    "id": "88fae332e4c81662954618f0570464e1",
-    "fetched_at": "2026-12-18T01:07:28.285928+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-    "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-    "published": "Thu, 17 Dec 2026 17:09:22 -0500",
-    "source": "NPR Topics: World",
-    "id": "37fe25df2320014f68b9f2ea2407351e",
-    "fetched_at": "2026-12-18T01:07:27.213091+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 22:53:10 GMT",
-    "source": "BBC News",
-    "id": "f91aa6035d58389de1ceaa3ce34c45bb",
-    "fetched_at": "2026-12-18T01:07:26.135882+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
-    "summary": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump.",
-    "link": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 21:41:01 GMT",
-    "source": "BBC News",
-    "id": "437d826d269afb3edfee824c41254920",
-    "fetched_at": "2026-12-18T01:07:25.066630+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 23:57:19 GMT",
-    "source": "BBC News",
-    "id": "7003797458860e855ba0f122216a4902",
-    "fetched_at": "2026-12-18T01:07:23.983749+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Five countries first to receive cash from UN loss and damage climate fund",
-    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 16:38:34 GMT",
-    "source": "BBC News",
-    "id": "220011978aa129ff2950884851a6cdc1",
-    "fetched_at": "2026-12-17T20:12:19.604643+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
-    "summary": "The blast at the state-run mine has prompted fresh questions over safety standards and the role of a private operator, as police make a third arrest in connection with the disaster.",
-    "link": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
-    "published": "Thu, 17 Dec 2026 16:43:34 +0100",
-    "source": "News | Euronews RSS",
-    "id": "f86678d5193d386174e28475fb9d31e1",
-    "fetched_at": "2026-12-17T20:12:19.604641+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Europe must break reliance on US and China, Rory Stewart warns",
-    "summary": "Former UK cabinet minister turned popular podcaster Rory Stewart told Euronews that Washington's allies are \"over a barrel\" and Europe must build an alternative to the US and China.",
-    "link": "https://www.euronews.com/2026/12/17/europe-must-break-reliance-on-us-and-china-rory-stewart-warns",
-    "published": "Thu, 17 Dec 2026 16:58:10 +0100",
-    "source": "News | Euronews RSS",
-    "id": "c1aaf000397346d8dd243192376a84cf",
-    "fetched_at": "2026-12-17T20:12:19.604640+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "EU's Gulf envoy foresees 'a new era' for strategic EU-Gulf alliance",
-    "summary": "As Qatar and the Gulf countries continue seeking intensified cooperation with Europe as one bloc in a joint effort to address global wars and geopolitical rivalries, the EU’s special envoy to the Gulf outlined to Euronews this year’s achievements and the 2027 outlook for this strategic partnership.",
-    "link": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance",
-    "published": "Thu, 17 Dec 2026 17:02:03 +0100",
-    "source": "News | Euronews RSS",
-    "id": "e892df9d411d978d3b63e8b948049b16",
-    "fetched_at": "2026-12-17T20:12:19.604639+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-    "summary": "Five days after deadly factory explosions devastated Barič, residents returned on Thursday to find deserted streets, wrecked vehicles and badly damaged homes. Nearly 6,000 people were evacuated from the Serbian town and remain unable to return for good.",
-    "link": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
-    "published": "Thu, 17 Dec 2026 17:22:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "425c95e61e2da680a79ded2a617f9353",
-    "fetched_at": "2026-12-17T20:12:19.604638+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Gaza: Displaced families struggle to keep their belongings dry",
-    "summary": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
-    "link": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
-    "published": "Thu, 17 Dec 2026 17:27:39 +0100",
-    "source": "News | Euronews RSS",
-    "id": "10c647900e5da97c49aa538284aa5d57",
-    "fetched_at": "2026-12-17T20:12:19.604636+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
-    "summary": "Lutnick, a close ally of US President Donald Trump, opened his remarks to the Senate Banking Committee with a fiery defence, saying “national security is personal for me.”",
-    "link": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
-    "published": "Thu, 17 Dec 2026 17:32:18 +0100",
-    "source": "News | Euronews RSS",
-    "id": "e4cf46782404b783d81534621bafdf71",
-    "fetched_at": "2026-12-17T20:12:19.604635+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 17th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
-    "published": "Thu, 17 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "73af62609ac1dabb7bd4e2207f0d0ba3",
-    "fetched_at": "2026-12-17T20:12:19.604633+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-    "summary": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
-    "link": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
-    "published": "Thu, 17 Dec 2026 19:35:37 +0100",
-    "source": "News | Euronews RSS",
-    "id": "b6eaed56ab63ee08a442d476432f3765",
-    "fetched_at": "2026-12-17T20:12:19.604631+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
-    "summary": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
-    "link": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-    "published": "Thu, 17 Dec 2026 19:46:39 +0100",
-    "source": "News | Euronews RSS",
-    "id": "3be1ac097da2b17ce9be7de9189d5614",
-    "fetched_at": "2026-12-17T20:12:19.604630+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-    "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 07:38:40 GMT",
-    "source": "BBC News",
-    "id": "9fb88ee30ee7477eb4158f786a3320b0",
-    "fetched_at": "2026-12-17T20:12:19.604629+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 14:21:56 GMT",
-    "source": "BBC News",
-    "id": "1fb39f4b4046082ed5d8debf68d585aa",
-    "fetched_at": "2026-12-17T20:12:19.604627+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 14:22:58 GMT",
-    "source": "BBC News",
-    "id": "8da0b5ded2911c1e85a5143fb3744a81",
-    "fetched_at": "2026-12-17T20:12:19.604625+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Sicily to offer €500 a month to stop young people leaving",
-    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 15:54:00 GMT",
-    "source": "BBC News",
-    "id": "27658e9a24af458dcda3088a7f8779af",
-    "fetched_at": "2026-12-17T20:12:19.604623+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
-    "summary": "Germany&apos;s AfD pushes tougher migration policies as Austrian state introduces new integration rules and Portugal backs efforts to expand voluntary returns amid a wider European policy shift.",
-    "link": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
-    "published": "Wed, 16 Dec 2026 09:49:20 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "74a2e3f501080fd3ffe2bd077ac48f13",
-    "fetched_at": "2026-12-17T20:12:19.604622+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
-    "summary": "Britain&apos;s government vows to eradicate antisemitism in its National Health Service as Jewish patients report hiding their identity and medical staff describe abuse.",
-    "link": "https://www.foxnews.com/world/nazi-salute-death-threats-abuse-fuel-antisemitism-concerns-uks-national-health-service",
-    "published": "Wed, 16 Dec 2026 10:36:39 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "b09bea10729d71cb60b34acdbc9e3dac",
-    "fetched_at": "2026-12-17T20:12:19.604620+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-    "summary": "Andy Burnham&apos;s &quot;Hope for Britain&quot; plan would replace the unelected Lords with a senate chosen by voters, plus free buses for teens and capped train fares.",
-    "link": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
-    "published": "Thu, 17 Dec 2026 11:10:37 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "ef8dfd32e3276ffb7c345a5cff788617",
-    "fetched_at": "2026-12-17T20:12:19.604618+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
-    "summary": "The State Department warns Mali, Burkina Faso and Niger they face secondary sanctions after a strategic deal with Iran, citing banking and energy risks.",
-    "link": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
-    "published": "Thu, 17 Dec 2026 11:18:16 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "5389563f534bf4aad56197971f3dcf16",
-    "fetched_at": "2026-12-17T20:12:19.604616+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-    "summary": "Curious what we talked about this year beyond the headlines? Here are eight <em>Morning Edition</em> interviews worth a second listen.",
-    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-    "published": "Wed, 16 Dec 2026 15:51:51 -0500",
-    "source": "NPR Topics: World",
-    "id": "962478c9058681ddd71706a9bf2e4363",
-    "fetched_at": "2026-12-17T20:12:19.604581+00:00"
   }
 ]
