@@ -1,6 +1,106 @@
 [
   {
     "region": "Europe",
+    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+    "source": "BBC News",
+    "id": "a3dd06fdf241df31eae5155ad1f45d12",
+    "fetched_at": "2026-12-19T21:00:45.936235+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 19 Dec 2026 19:07:20 GMT",
+    "source": "BBC News",
+    "id": "7932e28aadf64fab5cc947fde204173b",
+    "fetched_at": "2026-12-19T21:00:45.936232+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+    "summary": "Nicusor Dan blames Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe.",
+    "link": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+    "published": "Sat, 19 Dec 2026 12:54:06 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "7f778907a313ed292939166d80896258",
+    "fetched_at": "2026-12-19T21:00:45.936182+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Sweden's immigration U-turn yields results after decades of open-door policies",
+    "summary": "Sweden will pay the EU up to $18.1 million in 2027 instead of taking asylum seekers, mirroring Mette Frederiksen&apos;s restrictive turn in Denmark.",
+    "link": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
+    "published": "Sat, 19 Dec 2026 13:41:02 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "4ba4ff44d2c6c0db86f5dcb0689de4d8",
+    "fetched_at": "2026-12-19T21:00:44.849985+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+    "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "published": "Thu, 17 Dec 2026 17:09:22 -0500",
+    "source": "NPR Topics: World",
+    "id": "37fe25df2320014f68b9f2ea2407351e",
+    "fetched_at": "2026-12-19T21:00:43.768407+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+    "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+    "published": "Fri, 18 Dec 2026 04:11:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "5471982c1cf32828cecd24389d79862a",
+    "fetched_at": "2026-12-19T21:00:42.687934+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+    "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 14:21:37 GMT",
+    "source": "BBC News",
+    "id": "82315bd13a5644bd6eabc250fd077036",
+    "fetched_at": "2026-12-19T21:00:41.595652+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 14:43:54 GMT",
+    "source": "BBC News",
+    "id": "99188edb1e83c74628abd7396a758c47",
+    "fetched_at": "2026-12-19T21:00:40.506225+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 19:09:26 GMT",
+    "source": "BBC News",
+    "id": "2b7b5b2d05cc71c32372a9965a123fb6",
+    "fetched_at": "2026-12-19T21:00:39.426699+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 19 Dec 2026 19:12:38 GMT",
+    "source": "BBC News",
+    "id": "f1fba604f2161d01ea84defc5e8be8cf",
+    "fetched_at": "2026-12-19T21:00:38.336748+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
     "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
     "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
@@ -498,105 +598,5 @@
     "source": "BBC News",
     "id": "432ea1819f5d093e1a34940ba5f16830",
     "fetched_at": "2026-12-19T00:58:23.884298+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 18 Dec 2026 23:54:54 GMT",
-    "source": "BBC News",
-    "id": "69a1c4362c8593782fff7286fa3fbd3f",
-    "fetched_at": "2026-12-19T00:58:22.796387+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 18 Dec 2026 19:57:35 GMT",
-    "source": "BBC News",
-    "id": "8e7c922e04b0560dadb4e2c046bc4b31",
-    "fetched_at": "2026-12-18T20:15:27.523960+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Justin Timberlake tells documentary he was abused as a toddler",
-    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 18 Dec 2026 12:49:23 GMT",
-    "source": "BBC News",
-    "id": "598ffe4bbcd5c9e991fdf656f5d6f704",
-    "fetched_at": "2026-12-18T20:15:27.523958+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-    "summary": "The Japanese prime minister advised those that \"experienced strong shaking\" to remain vigilant, warning that \"further earthquakes of a similar magnitude may occur.\"",
-    "link": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-    "published": "Fri, 18 Dec 2026 15:50:55 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0dec559dfbd78625fa60a57231aa8f1a",
-    "fetched_at": "2026-12-18T20:15:27.523957+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut",
-    "summary": "Hezbollah supporters fired fireworks at security forces in Beirut, sparking a blaze near the Grand Serail amid protests over an explosives case.",
-    "link": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
-    "published": "Fri, 18 Dec 2026 15:57:44 +0100",
-    "source": "News | Euronews RSS",
-    "id": "787b90165431870a614fdfcd9708e921",
-    "fetched_at": "2026-12-18T20:15:27.523955+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russian strike destroys historic Cossack church in Ukraine's Zaporizhzhia",
-    "summary": "A historic Cossack-style church on Khortytsia Island in Zaporizhzhia was destroyed by fire after a Russian strike, according to Ukraine's emergency services.",
-    "link": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
-    "published": "Fri, 18 Dec 2026 16:30:49 +0100",
-    "source": "News | Euronews RSS",
-    "id": "f41bc986876614dfccbdc105f9a39c69",
-    "fetched_at": "2026-12-18T20:15:27.523954+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 18th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 18th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-evening",
-    "published": "Fri, 18 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "75eb31b6631668ed1c91953ebe8dcdde",
-    "fetched_at": "2026-12-18T20:15:27.523952+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Denmark in talks with Afghanistan over forced returns, says immigration ministry",
-    "summary": "Germany, France, and Sweden have also begun talks with the Taliban authorities to enable deportations to Afghanistan, a move criticised by human rights groups.",
-    "link": "https://www.euronews.com/2026/12/18/denmark-in-talks-with-afghanistan-over-forced-returns-says-immigration-ministry",
-    "published": "Fri, 18 Dec 2026 18:02:11 +0100",
-    "source": "News | Euronews RSS",
-    "id": "d507d416e244b7ee47d31305b8669c62",
-    "fetched_at": "2026-12-18T20:15:27.523950+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Sicily to offer €500 a month to stop young people leaving",
-    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 15:54:00 GMT",
-    "source": "BBC News",
-    "id": "27658e9a24af458dcda3088a7f8779af",
-    "fetched_at": "2026-12-18T20:15:27.523948+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-    "summary": "Andy Burnham&apos;s &quot;Hope for Britain&quot; plan would replace the unelected Lords with a senate chosen by voters, plus free buses for teens and capped train fares.",
-    "link": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
-    "published": "Thu, 17 Dec 2026 11:10:37 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "ef8dfd32e3276ffb7c345a5cff788617",
-    "fetched_at": "2026-12-18T20:15:27.523946+00:00"
   }
 ]
