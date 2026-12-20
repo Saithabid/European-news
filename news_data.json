@@ -1,6 +1,126 @@
 [
   {
     "region": "Europe",
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+    "source": "BBC News",
+    "id": "aa51584ccec3e26139d7f11e509996a9",
+    "fetched_at": "2026-12-20T07:26:50.919606+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 20 Dec 2026 05:26:43 GMT",
+    "source": "BBC News",
+    "id": "deba3720930177fecb5ea34a1936cf22",
+    "fetched_at": "2026-12-20T07:26:50.919603+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 20 Dec 2026 02:00:53 GMT",
+    "source": "BBC News",
+    "id": "09cf5a73ae5267751f8cf0d633cff6b0",
+    "fetched_at": "2026-12-20T07:26:50.919600+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Dozens injured as Israel anti-government protests turn violent",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 20 Dec 2026 05:48:41 GMT",
+    "source": "BBC News",
+    "id": "6cb7af5a9721cac78104b20f59e05f3b",
+    "fetched_at": "2026-12-20T07:26:50.919597+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 20th, 2026 – Morning",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning",
+    "published": "Sun, 20 Dec 2026 07:00:32 +0100",
+    "source": "News | Euronews RSS",
+    "id": "a9b87270cb88542758e9c896bb2d672c",
+    "fetched_at": "2026-12-20T07:26:50.919568+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+    "summary": "France arrested 662 protesters as 70,000 officers policed cost of living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.",
+    "link": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+    "published": "Sat, 19 Dec 2026 20:48:46 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "58c821acc4feb868dd91a2309fdf7694",
+    "fetched_at": "2026-12-20T07:26:49.840040+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+    "summary": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
+    "link": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+    "published": "Sat, 19 Dec 2026 20:56:42 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "15498ea3ca77d2f4ac0583ff0e85048c",
+    "fetched_at": "2026-12-20T07:26:48.753153+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+    "published": "Thu, 17 Dec 2026 07:13:24 -0500",
+    "source": "NPR Topics: World",
+    "id": "f165b9e912385269ae822797b4450520",
+    "fetched_at": "2026-12-20T07:26:47.685051+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+    "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+    "published": "Fri, 18 Dec 2026 18:51:57 -0500",
+    "source": "NPR Topics: World",
+    "id": "517517e6f0f4811ebf12bcbb54f4079c",
+    "fetched_at": "2026-12-20T07:26:46.601330+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "published": "Sun, 20 Dec 2026 01:27:11 -0500",
+    "source": "NPR Topics: World",
+    "id": "5b41ec001b188ff1d9cffdbef10fadb8",
+    "fetched_at": "2026-12-20T07:26:45.512661+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 19 Dec 2026 00:33:50 GMT",
+    "source": "BBC News",
+    "id": "e92672759c7c84b5cc330002b533d733",
+    "fetched_at": "2026-12-20T07:26:44.429102+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+    "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
+    "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 18 Dec 2026 21:40:14 GMT",
+    "source": "BBC News",
+    "id": "432ea1819f5d093e1a34940ba5f16830",
+    "fetched_at": "2026-12-20T07:26:43.339851+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Russian strike destroys historic Cossack church in Ukraine's Zaporizhzhia",
     "summary": "A historic Cossack-style church on Khortytsia Island in Zaporizhzhia was destroyed by fire after a Russian strike, according to Ukraine's emergency services.",
     "link": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
@@ -478,125 +598,5 @@
     "source": "News | Euronews RSS",
     "id": "a154902abeb5ca3ed8d082ae1617cdeb",
     "fetched_at": "2026-12-19T07:17:10.958533+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-    "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 12:55:51 GMT",
-    "source": "BBC News",
-    "id": "ac3042605fa390270b219f9feb0d98a2",
-    "fetched_at": "2026-12-19T07:17:09.882817+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-    "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-    "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 18 Dec 2026 00:34:48 GMT",
-    "source": "BBC News",
-    "id": "49dfa4ca74a5395c9a4cb5ac99d70cec",
-    "fetched_at": "2026-12-19T07:17:08.798986+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
-    "summary": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
-    "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
-    "published": "Thu, 17 Dec 2026 21:34:54 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "73ba9c2c056d5435747a23b5a71bba9b",
-    "fetched_at": "2026-12-19T07:17:07.724581+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
-    "summary": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba&apos;s financial, manufacturing and energy sectors in a fresh Friday round.",
-    "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
-    "published": "Fri, 18 Dec 2026 20:41:23 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "36b8df74d6f7003af534f9194d96447c",
-    "fetched_at": "2026-12-19T07:17:06.641035+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-    "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
-    "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-    "published": "Fri, 18 Dec 2026 23:56:30 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "c3183b520f8c972577d32933d847dd6f",
-    "fetched_at": "2026-12-19T07:17:05.553370+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 18 Dec 2026 21:18:24 GMT",
-    "source": "BBC News",
-    "id": "c45df2255d11c35fa31820317cd733d0",
-    "fetched_at": "2026-12-19T00:58:30.344219+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 19 Dec 2026 00:12:39 GMT",
-    "source": "BBC News",
-    "id": "bb4497eee69ff6acd9dc5fa41e2e1016",
-    "fetched_at": "2026-12-19T00:58:30.344216+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 06:22:05 GMT",
-    "source": "BBC News",
-    "id": "4f70af65db1d3aff19d9d75703a848f7",
-    "fetched_at": "2026-12-19T00:58:30.344213+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 14:55:05 GMT",
-    "source": "BBC News",
-    "id": "c7f2017b135209eb2efa00367e964e4e",
-    "fetched_at": "2026-12-19T00:58:30.344210+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 14:03:48 GMT",
-    "source": "BBC News",
-    "id": "be5234224e39a4e8dd89f2e0fd9cd4d8",
-    "fetched_at": "2026-12-19T00:58:30.344208+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 17 Dec 2026 22:13:02 GMT",
-    "source": "BBC News",
-    "id": "a7d459d35ffa1838afec5c97065c2693",
-    "fetched_at": "2026-12-19T00:58:30.344205+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
-    "summary": "Russia loaded an RS-24 Yars intercontinental ballistic missile into a silo near Moscow while military cargo flights into Kaliningrad increased, per reports.",
-    "link": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed",
-    "published": "Thu, 17 Dec 2026 15:58:16 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "f27c0677bd2c500b9b4d6c243d217ed7",
-    "fetched_at": "2026-12-19T00:58:30.344200+00:00"
   }
 ]
