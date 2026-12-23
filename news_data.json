@@ -1,6 +1,226 @@
 [
   {
     "region": "Europe",
+    "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+    "summary": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru.",
+    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+    "published": "Tue, 22 Dec 2026 22:21:10 +0100",
+    "source": "News | Euronews RSS",
+    "id": "d9a9276d510c920ea41e416dec3dc8c4",
+    "fetched_at": "2026-12-23T00:05:30.856715+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
+    "summary": "A sudden increase in the cycle of violence between the US and Iran, together with new attacks in Hormuz, bring renewed volatility to the Gulf, while the UN is citing a rare \"progress\" in talks to secure humanitarian vessels passage through the key waterway.",
+    "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+    "published": "Wed, 23 Dec 2026 00:21:40 +0100",
+    "source": "News | Euronews RSS",
+    "id": "acd0204296a58af8f9e46c502a1fab36",
+    "fetched_at": "2026-12-23T00:05:30.856714+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "German states back commission to assess possible ban on far-right AfD",
+    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 19 Dec 2026 10:16:49 GMT",
+    "source": "BBC News",
+    "id": "00c26a2409b53e6a5b9a242aaf1c403b",
+    "fetched_at": "2026-12-23T00:05:30.856713+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+    "source": "BBC News",
+    "id": "73dd59f0bcf44c08d54c53575d651658",
+    "fetched_at": "2026-12-23T00:05:30.856712+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 21 Dec 2026 18:58:37 GMT",
+    "source": "BBC News",
+    "id": "5a60889dd72ad6af67c5395311cead1c",
+    "fetched_at": "2026-12-23T00:05:30.856710+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "What we know about Ukraine's new ballistic missile",
+    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+    "source": "BBC News",
+    "id": "0155d2bec08c4e73d8fad89a41647805",
+    "fetched_at": "2026-12-23T00:05:30.856709+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "summary": "Kuwait&apos;s military says its air defenses shot down enemy missiles and drones as Iran&apos;s Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+    "link": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+    "published": "Mon, 21 Dec 2026 19:18:08 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "390ba7f59ddd9fb3ba1005e31aec4926",
+    "fetched_at": "2026-12-23T00:05:30.856707+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+    "summary": "Tehran ordered a third nationwide shutdown as gas shortages and rolling blackouts darken Iran, with Scott Bessent blasting the regime&apos;s priorities.",
+    "link": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+    "published": "Mon, 21 Dec 2026 19:27:07 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "a687d65750126160ee92b828143ae301",
+    "fetched_at": "2026-12-23T00:05:30.856706+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
+    "summary": "Mike Waltz says Trump has never said a negative word about him, dismissing Signalgate as &quot;a bunch of hullabaloo&quot; ahead of his return to the White House.",
+    "link": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
+    "published": "Tue, 22 Dec 2026 14:02:11 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "ef407c7c154e2d933f2532af6cc2e270",
+    "fetched_at": "2026-12-23T00:05:30.856704+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+    "summary": "President Volodymyr Zelenskyy announced Ukraine&apos;s FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming.",
+    "link": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+    "published": "Tue, 22 Dec 2026 15:37:56 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "3bdb0ca1687f4178c42887a4eb438c58",
+    "fetched_at": "2026-12-23T00:05:30.856703+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+    "summary": "U.S. intelligence reportedly linked Russia to a deadly explosion at Serbia&apos;s Prva Iskra TNT factory that killed up to 20 people in December.",
+    "link": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+    "published": "Tue, 22 Dec 2026 16:35:53 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "30c95792e36381db741c4a779ee5a347",
+    "fetched_at": "2026-12-23T00:05:30.856701+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+    "summary": "The Islamic Revolutionary Guard Corps vows a harsh response to America after a drone strike in southern Iraq and a deadly blast outside Tehran.",
+    "link": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+    "published": "Tue, 22 Dec 2026 17:27:51 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "e21b3086de13800e852a29aee5aada9e",
+    "fetched_at": "2026-12-23T00:05:30.856698+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump signals strong start ahead of Eisenkot meeting: ‘We’re going to do very well’",
+    "summary": "President Donald Trump says U.S. military aid to Israel is on the agenda for upcoming Eiseknkot talks",
+    "link": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+    "published": "Tue, 22 Dec 2026 17:33:21 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "5c19e5c9f4b36ad92cc5f0641d7acf89",
+    "fetched_at": "2026-12-23T00:05:30.856696+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "published": "Sun, 20 Dec 2026 08:41:34 -0500",
+    "source": "NPR Topics: World",
+    "id": "1abdf1537df86a4d2a05dd805553481e",
+    "fetched_at": "2026-12-23T00:05:30.856694+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+    "published": "Sun, 20 Dec 2026 17:28:46 -0500",
+    "source": "NPR Topics: World",
+    "id": "038ccaa351a9fbe500d0b392edb5e4b5",
+    "fetched_at": "2026-12-23T00:05:30.856657+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 21 Dec 2026 20:46:23 GMT",
+    "source": "BBC News",
+    "id": "2396fbf52839161ffdf5c8eebd187431",
+    "fetched_at": "2026-12-23T00:05:29.799641+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Why Canada is asking citizens to keep cash on hand",
+    "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 21 Dec 2026 23:02:47 GMT",
+    "source": "BBC News",
+    "id": "8bf83cfbca24bab3dc093e0b83c9a4ee",
+    "fetched_at": "2026-12-23T00:05:28.722997+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+    "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+    "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 22:37:13 GMT",
+    "source": "BBC News",
+    "id": "57f54233cd4954e786888d5cf1e47095",
+    "fetched_at": "2026-12-23T00:05:27.631270+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "China and EU criticise US move to restrict AI chip exports",
+    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+    "source": "BBC News",
+    "id": "ed433e02a7e764efe839ed61ac9443bc",
+    "fetched_at": "2026-12-23T00:05:26.553491+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+    "source": "BBC News",
+    "id": "fa8eac89a08ee3e5c1ef0b674ecba933",
+    "fetched_at": "2026-12-23T00:05:25.488398+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Severe weather threatens busy US holiday travel",
+    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 21:24:46 GMT",
+    "source": "BBC News",
+    "id": "1adc099153b30bbc742e7b09130ba226",
+    "fetched_at": "2026-12-23T00:05:24.403834+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 21:44:53 GMT",
+    "source": "BBC News",
+    "id": "75c9b860d2bc9e36bc1b7ee1b24f02e8",
+    "fetched_at": "2026-12-23T00:05:23.322255+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
     "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
     "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
@@ -378,225 +598,5 @@
     "source": "BBC News",
     "id": "8b13c76ea008e513e821f7656e4c6e42",
     "fetched_at": "2026-12-22T10:56:18.738590+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "India bans foreigners from joining anti-government protests",
-    "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 07:46:08 GMT",
-    "source": "BBC News",
-    "id": "59a7d452fed71254c8d434e3a69c77a2",
-    "fetched_at": "2026-12-22T10:56:18.738586+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 06:00:17 GMT",
-    "source": "BBC News",
-    "id": "aff2e88c72fb7b744bc98052d60d3f8d",
-    "fetched_at": "2026-12-22T10:56:18.738583+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Petros the pelican keeps Mykonos tradition alive amid tourist crowds",
-    "summary": "Petros the pelican keeps a Mykonos tradition alive, strolling the alleys with caretaker Eirini as tourism and photo-hungry crowds increasingly stress him.",
-    "link": "https://www.euronews.com/video/2026/12/22/petros-the-pelican-keeps-mykonos-tradition-alive-amid-tourist-crowds",
-    "published": "Tue, 22 Dec 2026 07:46:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "a65baf752aacb358b2158de06c8f4ac6",
-    "fetched_at": "2026-12-22T10:56:18.738580+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
-    "summary": "In the United States, Trump's Democratic rivals swept congressional elections in part on anger over the US joining Netanyahu in attacking Iran and many Democrats have sought to slash support for Israel.",
-    "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-    "published": "Tue, 22 Dec 2026 07:54:30 +0100",
-    "source": "News | Euronews RSS",
-    "id": "954aa50f399dc68ab375bc6f21f192b0",
-    "fetched_at": "2026-12-22T10:56:18.738576+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Making a difference: Saudi Princess Lamia on turning philanthropy into real-world impact",
-    "summary": "From restoring access to water in Syria to creating opportunities for women and young people, Alwaleed Philanthropies is focusing on long-term development tailored to local needs.",
-    "link": "https://www.euronews.com/2026/12/22/making-a-difference-saudi-princess-lamia-on-turning-philanthropy-into-real-world-impact",
-    "published": "Tue, 22 Dec 2026 08:08:58 +0100",
-    "source": "News | Euronews RSS",
-    "id": "1b9167ab3c3d6c0b49e5d4ba4a399307",
-    "fetched_at": "2026-12-22T10:56:18.738573+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Footballers hit the ground as bees invade pitch in Benin",
-    "summary": "A swarm of bees halted a Benin first-division match in Savalou, sending players and fans scrambling for cover before play resumed in a 2-2 draw.",
-    "link": "https://www.euronews.com/video/2026/12/22/footballers-hit-the-ground-as-bees-invade-pitch-in-benin",
-    "published": "Tue, 22 Dec 2026 08:37:42 +0100",
-    "source": "News | Euronews RSS",
-    "id": "51e63659315ec8696cca528a86f2861c",
-    "fetched_at": "2026-12-22T10:56:18.738570+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Residents of Ecuador town buried by mudslide after El Niño rains say aid is insufficient",
-    "summary": "El Niño starts with a warming of the tropical Pacific and influences rainfall, temperature and storms around the globe. It adds extra heat to global warming from the burning of fossil fuels.",
-    "link": "https://www.euronews.com/2026/12/22/residents-of-ecuador-town-buried-by-mudslide-after-el-nino-rains-say-aid-is-insufficient",
-    "published": "Tue, 22 Dec 2026 08:44:21 +0100",
-    "source": "News | Euronews RSS",
-    "id": "79c0631f33bf7bf564e821de83d606ca",
-    "fetched_at": "2026-12-22T10:56:18.738566+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
-    "summary": "The remark suggests Pyongyang is not only unwilling to give up its nuclear weapons but also has no intention of halting the expansion of its arsenal.",
-    "link": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
-    "published": "Tue, 22 Dec 2026 09:28:36 +0100",
-    "source": "News | Euronews RSS",
-    "id": "d021371b72ff0005fa9b7f8bbd98e603",
-    "fetched_at": "2026-12-22T10:56:18.738563+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Haitians flee by boat as fighting with gangs grips Port-au-Prince area",
-    "summary": "Residents in Carrefour crowd boats at Khawly port to flee clashes between security forces and gangs, as violence kills hundreds and displaces thousands.",
-    "link": "https://www.euronews.com/video/2026/12/22/haitians-flee-by-boat-as-fighting-with-gangs-grips-port-au-prince-area",
-    "published": "Tue, 22 Dec 2026 10:04:54 +0100",
-    "source": "News | Euronews RSS",
-    "id": "39a631b3fc61867a58ae905b46b7e88b",
-    "fetched_at": "2026-12-22T10:56:18.738560+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-    "summary": "In a significant geopolitical move, Azerbaijan and the UK sign a joint 2027 defence plan covering military training, cybersecurity and capability development.",
-    "link": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
-    "published": "Tue, 22 Dec 2026 10:51:28 +0100",
-    "source": "News | Euronews RSS",
-    "id": "9fe1c79f47784a08b72471d1145bea39",
-    "fetched_at": "2026-12-22T10:56:18.738557+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-    "summary": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
-    "link": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-    "published": "Tue, 22 Dec 2026 11:10:28 +0100",
-    "source": "News | Euronews RSS",
-    "id": "eedc0b13725d30037cca898eb2d3dc81",
-    "fetched_at": "2026-12-22T10:56:18.738553+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-    "summary": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although he said the election impact is unknown.",
-    "link": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
-    "published": "Tue, 22 Dec 2026 11:40:07 +0100",
-    "source": "News | Euronews RSS",
-    "id": "cc19cfc502a7ce46a5e4e345143406c6",
-    "fetched_at": "2026-12-22T10:56:18.738549+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Young leaders sought for UK-France scheme",
-    "summary": "Jersey professionals under 40 can apply for a leadership programme linking the UK and France.",
-    "link": "https://www.bbc.co.uk/news/articles/c9p881g1n1z2o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 06:57:19 GMT",
-    "source": "BBC News",
-    "id": "d8207072a467a32cf2c6d429a8dfc886",
-    "fetched_at": "2026-12-22T10:56:18.738545+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
-    "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
-    "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 21 Dec 2026 10:11:38 GMT",
-    "source": "BBC News",
-    "id": "5acb905b6ca59ad1a4cd5e73892f1cc3",
-    "fetched_at": "2026-12-22T10:56:18.738541+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-    "summary": "Iranian commander Mostafa Izadi claims U.S. warships are &quot;highly vulnerable&quot; as drone strikes hit tankers near Basra and mine-laying video airs.",
-    "link": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
-    "published": "Sun, 20 Dec 2026 19:35:48 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "e5d2b18ae7273db180d613e9abf9fd26",
-    "fetched_at": "2026-12-22T10:56:18.738538+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
-    "summary": "U.S. Central Command says 122 ships have cleared its Iran blockade on humanitarian grounds as Washington and Tehran clash over food and medicine access.",
-    "link": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
-    "published": "Sun, 20 Dec 2026 20:51:23 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "508309bcac57f3ed0b245ae0a76bd2cc",
-    "fetched_at": "2026-12-22T10:56:18.738510+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-    "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-    "published": "Fri, 18 Dec 2026 18:51:57 -0500",
-    "source": "NPR Topics: World",
-    "id": "517517e6f0f4811ebf12bcbb54f4079c",
-    "fetched_at": "2026-12-22T10:56:17.539772+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-    "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
-    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-    "published": "Sun, 20 Dec 2026 01:27:11 -0500",
-    "source": "NPR Topics: World",
-    "id": "5b41ec001b188ff1d9cffdbef10fadb8",
-    "fetched_at": "2026-12-22T10:56:16.454255+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-    "published": "Mon, 21 Dec 2026 04:51:22 -0500",
-    "source": "NPR Topics: World",
-    "id": "7d276094e74877729bcc789ba2a5a510",
-    "fetched_at": "2026-12-22T10:56:15.370232+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UN Security Council backs interim secretary-general",
-    "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-    "published": "Mon, 21 Dec 2026 23:12:42 -0500",
-    "source": "NPR Topics: World",
-    "id": "93c5ac1716bfe09173d77451f66c3db3",
-    "fetched_at": "2026-12-22T10:56:14.288704+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-    "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 03:30:59 GMT",
-    "source": "BBC News",
-    "id": "a07622021119186f4b23733b86a24486",
-    "fetched_at": "2026-12-22T10:56:13.196477+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-    "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-    "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 01:42:32 GMT",
-    "source": "BBC News",
-    "id": "e787e836bb0c6c02ee95318f73e5ee8e",
-    "fetched_at": "2026-12-22T10:56:12.109868+00:00"
   }
 ]
