@@ -1,6 +1,166 @@
 [
   {
     "region": "Europe",
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 22:16:20 GMT",
+    "source": "BBC News",
+    "id": "ade2742df10a0dcbc2079fdba3e27928",
+    "fetched_at": "2026-12-23T22:27:53.775975+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 23rd, 2026 – Evening",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening",
+    "published": "Wed, 23 Dec 2026 18:00:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "d7c99d134b5270afb9c5fa227fe0828a",
+    "fetched_at": "2026-12-23T22:27:53.775973+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+    "summary": "The blast sparked a major fire and shattered windows in nearby buildings, with residents reporting tremors dozens of kilometres away.",
+    "link": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
+    "published": "Wed, 23 Dec 2026 18:45:38 +0100",
+    "source": "News | Euronews RSS",
+    "id": "4235e8bda279c5cd8be5831590a1a247",
+    "fetched_at": "2026-12-23T22:27:53.775971+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+    "summary": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
+    "link": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
+    "published": "Wed, 23 Dec 2026 19:15:12 +0100",
+    "source": "News | Euronews RSS",
+    "id": "9ceaffe0e676424608fdbd3ada79d476",
+    "fetched_at": "2026-12-23T22:27:53.775969+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "UN appoints Catherine Pollard as interim secretary-general",
+    "summary": "The last time the UN was unable to agree on a new secretary-general was in 1961, following the death of Swedish diplomat Dag Hammarskjold in a plane crash.",
+    "link": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+    "published": "Wed, 23 Dec 2026 22:43:40 +0100",
+    "source": "News | Euronews RSS",
+    "id": "e45cda97b3113a51b8abaa90a5a147d0",
+    "fetched_at": "2026-12-23T22:27:53.775967+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+    "summary": "Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee.",
+    "link": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+    "published": "Wed, 23 Dec 2026 23:23:27 +0100",
+    "source": "News | Euronews RSS",
+    "id": "bf7f56dae0c57cbbdfa3aaee1d8e92b3",
+    "fetched_at": "2026-12-23T22:27:53.775965+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 16:41:08 GMT",
+    "source": "BBC News",
+    "id": "9d1617fea03b68cbf4f93c2c085ebbb4",
+    "fetched_at": "2026-12-23T22:27:53.775963+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+    "summary": "Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.",
+    "link": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 18:27:54 GMT",
+    "source": "BBC News",
+    "id": "397668ac4d4ada8aa5fc979612272bae",
+    "fetched_at": "2026-12-23T22:27:53.775960+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+    "summary": "The Islamic Revolutionary Guard Corps vows a harsh response to America after a drone strike in southern Iraq and a deadly blast outside Tehran.",
+    "link": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+    "published": "Tue, 22 Dec 2026 17:27:51 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "e21b3086de13800e852a29aee5aada9e",
+    "fetched_at": "2026-12-23T22:27:53.775924+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+    "summary": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks",
+    "link": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+    "published": "Tue, 22 Dec 2026 17:33:21 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "5c19e5c9f4b36ad92cc5f0641d7acf89",
+    "fetched_at": "2026-12-23T22:27:52.703163+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+    "summary": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliban.",
+    "link": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+    "published": "Wed, 23 Dec 2026 12:21:56 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "cef1befcdac9317618066d39efc47364",
+    "fetched_at": "2026-12-23T22:27:51.635367+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+    "summary": "Lianne Pollak-David says Gadi Eisenkot will press Iran with economic leverage and trade routes that reduce the Strait of Hormuz&apos;s importance.",
+    "link": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
+    "published": "Wed, 23 Dec 2026 14:18:36 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "1b9bf4d243884e23998ae4ec7efb9bc2",
+    "fetched_at": "2026-12-23T22:27:50.555580+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+    "summary": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
+    "link": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
+    "published": "Wed, 23 Dec 2026 15:56:53 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "859b062d165c82cc3b5f666ed1b78d18",
+    "fetched_at": "2026-12-23T22:27:49.484800+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+    "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+    "published": "Wed, 23 Dec 2026 04:40:59 -0500",
+    "source": "NPR Topics: World",
+    "id": "d96cdb664ac5d0e70adf73052c96512a",
+    "fetched_at": "2026-12-23T22:27:48.413698+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 22 Dec 2026 20:13:34 GMT",
+    "source": "BBC News",
+    "id": "fa8eac89a08ee3e5c1ef0b674ecba933",
+    "fetched_at": "2026-12-23T22:27:47.340762+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 14:58:02 GMT",
+    "source": "BBC News",
+    "id": "75c9b860d2bc9e36bc1b7ee1b24f02e8",
+    "fetched_at": "2026-12-23T22:27:46.265484+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Dozens killed in second deadly mudslide in Peru in a week",
     "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
     "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
@@ -438,165 +598,5 @@
     "source": "Latest World News on Fox News",
     "id": "b7bd071a3e1aa16e0572c57304196c45",
     "fetched_at": "2026-12-23T08:07:50.424834+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-    "summary": "Joint U.S. military training has begun at Naval Station Guantanamo Bay, covering maritime interdiction, personnel recovery and casualty evacuation.",
-    "link": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-    "published": "Tue, 22 Dec 2026 20:30:12 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "82ae36514bea4a15af89e163f76f6e2b",
-    "fetched_at": "2026-12-23T08:07:50.424801+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
-    "summary": "Gaurav Srivastava, a discredited ex-FBI informant, acted as an unofficial backchannel between the United States and Iran, the White House confirmed.",
-    "link": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms",
-    "published": "Tue, 22 Dec 2026 21:10:15 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "8d4622271628813b2675a5809fe23309",
-    "fetched_at": "2026-12-23T08:07:49.339801+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-    "published": "Mon, 21 Dec 2026 04:51:22 -0500",
-    "source": "NPR Topics: World",
-    "id": "7d276094e74877729bcc789ba2a5a510",
-    "fetched_at": "2026-12-23T08:07:48.266468+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-    "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "published": "Wed, 23 Dec 2026 01:11:14 -0500",
-    "source": "NPR Topics: World",
-    "id": "e1e28d0c152774a82b3c59c3dd6b985c",
-    "fetched_at": "2026-12-23T08:07:47.190486+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-    "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-    "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 14:06:08 GMT",
-    "source": "BBC News",
-    "id": "e787e836bb0c6c02ee95318f73e5ee8e",
-    "fetched_at": "2026-12-23T08:07:46.100910+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "In pictures: Clint Eastwood's life on screen and off",
-    "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
-    "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 02:35:21 GMT",
-    "source": "BBC News",
-    "id": "be63d2fa96bccd6fcfd939ff480e7b32",
-    "fetched_at": "2026-12-23T08:07:45.021668+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-    "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-    "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 05:21:15 GMT",
-    "source": "BBC News",
-    "id": "0e2137f0c50f374c6e59b0318662337d",
-    "fetched_at": "2026-12-23T08:07:43.933545+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
-    "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-    "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 02:27:39 GMT",
-    "source": "BBC News",
-    "id": "ca95e5fb9bee4343570161177ca158b4",
-    "fetched_at": "2026-12-23T08:07:42.854412+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
-    "summary": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru.",
-    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-    "published": "Tue, 22 Dec 2026 22:21:10 +0100",
-    "source": "News | Euronews RSS",
-    "id": "d9a9276d510c920ea41e416dec3dc8c4",
-    "fetched_at": "2026-12-23T00:05:30.856715+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
-    "summary": "A sudden increase in the cycle of violence between the US and Iran, together with new attacks in Hormuz, bring renewed volatility to the Gulf, while the UN is citing a rare \"progress\" in talks to secure humanitarian vessels passage through the key waterway.",
-    "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
-    "published": "Wed, 23 Dec 2026 00:21:40 +0100",
-    "source": "News | Euronews RSS",
-    "id": "acd0204296a58af8f9e46c502a1fab36",
-    "fetched_at": "2026-12-23T00:05:30.856714+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "German states back commission to assess possible ban on far-right AfD",
-    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 19 Dec 2026 10:16:49 GMT",
-    "source": "BBC News",
-    "id": "00c26a2409b53e6a5b9a242aaf1c403b",
-    "fetched_at": "2026-12-23T00:05:30.856713+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-    "source": "BBC News",
-    "id": "73dd59f0bcf44c08d54c53575d651658",
-    "fetched_at": "2026-12-23T00:05:30.856712+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Two polar bears killed in Iceland after rare sighting in country",
-    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 21 Dec 2026 18:58:37 GMT",
-    "source": "BBC News",
-    "id": "5a60889dd72ad6af67c5395311cead1c",
-    "fetched_at": "2026-12-23T00:05:30.856710+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "What we know about Ukraine's new ballistic missile",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 20:04:03 GMT",
-    "source": "BBC News",
-    "id": "0155d2bec08c4e73d8fad89a41647805",
-    "fetched_at": "2026-12-23T00:05:30.856709+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
-    "summary": "Kuwait&apos;s military says its air defenses shot down enemy missiles and drones as Iran&apos;s Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
-    "link": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
-    "published": "Mon, 21 Dec 2026 19:18:08 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "390ba7f59ddd9fb3ba1005e31aec4926",
-    "fetched_at": "2026-12-23T00:05:30.856707+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
-    "summary": "Tehran ordered a third nationwide shutdown as gas shortages and rolling blackouts darken Iran, with Scott Bessent blasting the regime&apos;s priorities.",
-    "link": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
-    "published": "Mon, 21 Dec 2026 19:27:07 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "a687d65750126160ee92b828143ae301",
-    "fetched_at": "2026-12-23T00:05:30.856706+00:00"
   }
 ]
