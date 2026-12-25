@@ -1,6 +1,116 @@
 [
   {
     "region": "Europe",
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 00:22:28 GMT",
+    "source": "BBC News",
+    "id": "da60750c0511f6bfaa7d97f29c262324",
+    "fetched_at": "2026-12-25T04:03:31.522183+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 03:16:22 GMT",
+    "source": "BBC News",
+    "id": "73d049863af60f0789782fc6c57bdfde",
+    "fetched_at": "2026-12-25T04:03:31.522181+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+    "source": "BBC News",
+    "id": "f8ad72762d023ddef9faae66d0688acd",
+    "fetched_at": "2026-12-25T04:03:31.522179+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+    "summary": "Donald Trump called Cuba a &quot;failed nation&quot; as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats.",
+    "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+    "published": "Thu, 24 Dec 2026 18:59:05 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "f05497df3e05203e5a9ef05a5c3a3199",
+    "fetched_at": "2026-12-25T04:03:31.522142+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+    "summary": "The investors reportedly relinquished stakes in two companies connected to World Liberty Financial as congressional Democrats prepare to examine the deal.",
+    "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+    "published": "Thu, 24 Dec 2026 22:10:26 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "2812b298c6ed142283bae18565597c0e",
+    "fetched_at": "2026-12-25T04:03:30.462791+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "U.S. and China agree to extend their trade truce for 6 months",
+    "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "published": "Thu, 24 Dec 2026 01:33:05 -0500",
+    "source": "NPR Topics: World",
+    "id": "9d72342639b1275720dc287798c652f8",
+    "fetched_at": "2026-12-25T04:03:29.377243+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+    "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+    "published": "Thu, 24 Dec 2026 04:46:32 -0500",
+    "source": "NPR Topics: World",
+    "id": "42c94b99bf15a39f871e45f738ec094d",
+    "fetched_at": "2026-12-25T04:03:28.291250+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+    "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+    "published": "Thu, 24 Dec 2026 05:00:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "40f4f570d25577a8dd14151ede5a1aa9",
+    "fetched_at": "2026-12-25T04:03:27.201645+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "published": "Thu, 24 Dec 2026 06:13:06 -0500",
+    "source": "NPR Topics: World",
+    "id": "efe9d4209a20cb16b92b00ce923b3e62",
+    "fetched_at": "2026-12-25T04:03:26.124724+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "published": "Thu, 24 Dec 2026 06:30:18 -0500",
+    "source": "NPR Topics: World",
+    "id": "fa02e5052c1cdc6c738fabce75b914af",
+    "fetched_at": "2026-12-25T04:03:25.005206+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+    "source": "BBC News",
+    "id": "82ecd80653b5ac9b5c25507453ff4fc2",
+    "fetched_at": "2026-12-25T04:03:23.914559+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
@@ -488,115 +598,5 @@
     "source": "News | Euronews RSS",
     "id": "da877d9ab40bcbca563e3f8f9f65d8ef",
     "fetched_at": "2026-12-24T13:00:59.354235+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-    "summary": "The death toll from a devastating landslide near San Gabán, in the southeastern region of Puno, has risen to 61, with another 60 people missing, according to a civil defence report. Rescuers and relatives are searching through mud, rocks and crushed vehicles.",
-    "link": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-    "published": "Thu, 24 Dec 2026 11:13:54 +0100",
-    "source": "News | Euronews RSS",
-    "id": "cd8058e987dcc43c78f38ed6b6dc4ce8",
-    "fetched_at": "2026-12-24T13:00:59.354232+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "South Africa: Families left homeless in Cape Town ahead of Christmas",
-    "summary": "Hundreds of homes have been destroyed by a fire at the Joe Slovo informal settlement in Cape Town on Wednesday 23 December 2026. Families have been left homeless on Christmas Eve, with emergency teams assessing the damage.",
-    "link": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas",
-    "published": "Thu, 24 Dec 2026 11:30:31 +0100",
-    "source": "News | Euronews RSS",
-    "id": "901bddbb7b2bdcbb54d0da6c6b181710",
-    "fetched_at": "2026-12-24T13:00:59.354230+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 24th, 2026 – Midday",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 24th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-midday",
-    "published": "Thu, 24 Dec 2026 12:00:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "198bbc5cb5da93c535c7986560d79c39",
-    "fetched_at": "2026-12-24T13:00:59.354228+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-    "summary": "Christmas shopping is underway across Tehran, attracting both Christian and Muslim customers seeking trees, ornaments, wreaths and Father Christmas figurines. The seasonal demand reflects the growing appeal of Christmas traditions beyond Iran’s Christian communities.",
-    "link": "https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran",
-    "published": "Thu, 24 Dec 2026 12:14:33 +0100",
-    "source": "News | Euronews RSS",
-    "id": "5b13ceb6e7b542dac155c38c9c8253a1",
-    "fetched_at": "2026-12-24T13:00:59.354225+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
-    "summary": "Answering Euronews’ question in Tashkent, Iranian Foreign Minister Abbas Araghchi said Washington had failed to achieve its military objectives. He insisted Iran could overcome the US naval blockade as Tehran seeks closer ties with Central Asia.",
-    "link": "https://www.euronews.com/2026/12/24/us-pressure-will-not-force-iran-to-surrender-foreign-minister-araghchi-tells-euronews",
-    "published": "Thu, 24 Dec 2026 13:29:07 +0100",
-    "source": "News | Euronews RSS",
-    "id": "a8d66e354f7b677ac25f94ab629458e7",
-    "fetched_at": "2026-12-24T13:00:59.354222+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Man fined €150 for early alarm clock in Austria",
-    "summary": "Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.",
-    "link": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 22 Dec 2026 11:07:35 GMT",
-    "source": "BBC News",
-    "id": "8413037965a8463b09faef12becae761",
-    "fetched_at": "2026-12-24T13:00:59.354219+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-    "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-    "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 00:24:28 GMT",
-    "source": "BBC News",
-    "id": "76aedf5038f61a8e27630a7d78358618",
-    "fetched_at": "2026-12-24T13:00:59.354216+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-    "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 08:03:46 GMT",
-    "source": "BBC News",
-    "id": "4352d7cf7d274bd076e0f335694e66ce",
-    "fetched_at": "2026-12-24T13:00:59.354213+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 12:32:00 GMT",
-    "source": "BBC News",
-    "id": "06d7cab0e901bad2c9eb59612d00214f",
-    "fetched_at": "2026-12-24T13:00:59.354209+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 12:14:10 GMT",
-    "source": "BBC News",
-    "id": "6ac82e5920330bb94b84191895d0d23c",
-    "fetched_at": "2026-12-24T13:00:59.354179+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-    "summary": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia.",
-    "link": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
-    "published": "Tue, 22 Dec 2026 19:56:50 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "b7bd071a3e1aa16e0572c57304196c45",
-    "fetched_at": "2026-12-24T13:00:58.278569+00:00"
   }
 ]
