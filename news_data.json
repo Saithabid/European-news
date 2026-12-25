@@ -1,6 +1,116 @@
 [
   {
     "region": "Europe",
+    "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
+    "summary": "At Berlin’s Orankesee, the ‘Seals’ club keeps its icy Christmas dip tradition, with a 90-year-old doctor and newcomers braving 3.5°C waters.",
+    "link": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
+    "published": "Fri, 25 Dec 2026 20:36:27 +0100",
+    "source": "News | Euronews RSS",
+    "id": "73e15bcd59393d55b55aa804b7be4b4f",
+    "fetched_at": "2026-12-25T23:38:48.251365+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 16:54:36 GMT",
+    "source": "BBC News",
+    "id": "a61906929bb3a1faf1b75c7326dbbed7",
+    "fetched_at": "2026-12-25T23:38:48.251363+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 16:58:08 GMT",
+    "source": "BBC News",
+    "id": "d7a31c71666a8b130f4c9b740cc26975",
+    "fetched_at": "2026-12-25T23:38:48.251361+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 23:21:36 GMT",
+    "source": "BBC News",
+    "id": "ebaf11b597be5daad58b4394792ea00f",
+    "fetched_at": "2026-12-25T23:38:48.251329+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
+    "summary": "U.S. Ambassador Mike Hukabee marked Christmas in Haifa, honoring Holy Land Christian communities walking in the light of Christ for 2,000 years.",
+    "link": "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
+    "published": "Thu, 24 Dec 2026 09:53:36 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "353d686f780e2ade8896ac8a3869bf8d",
+    "fetched_at": "2026-12-25T23:38:47.148425+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
+    "summary": "Prominent educator Katharine Birbalsingh discusses Britain&apos;s changing culture after parents learned only halal turkey was served at a school Christmas lunch.",
+    "link": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
+    "published": "Thu, 24 Dec 2026 13:28:26 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "4ffc4fc5caf06530f96840d683ee8b62",
+    "fetched_at": "2026-12-25T23:38:46.044955+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "UK city council tells Christmas markets not to be too Christian: report",
+    "summary": "A Liverpool City Council equality impact assessment reportedly warned Christmas markets that focusing solely on Christmas may exclude other faiths.",
+    "link": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report",
+    "published": "Thu, 24 Dec 2026 14:10:39 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "af996cac3487fc0a6df606cefe9adec9",
+    "fetched_at": "2026-12-25T23:38:44.934467+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+    "summary": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+    "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+    "published": "Fri, 25 Dec 2026 18:15:50 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "11125603afafd7134649a8daf879aba9",
+    "fetched_at": "2026-12-25T23:38:43.820858+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+    "summary": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, per The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
+    "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+    "published": "Fri, 25 Dec 2026 18:22:46 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "ac906c43d22a7d722373c595f5e5daf5",
+    "fetched_at": "2026-12-25T23:38:42.722343+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+    "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 19:25:43 GMT",
+    "source": "BBC News",
+    "id": "f7aad3854e94e482178665b50f7889ca",
+    "fetched_at": "2026-12-25T23:38:41.608474+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Bruce Willis' wife calls for US dementia registry",
+    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+    "source": "BBC News",
+    "id": "3825d5ecf2cdfd24ab4a8a5f3124b0ea",
+    "fetched_at": "2026-12-25T23:38:40.476618+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "DR Congo floods kill at least 115 in Kinshasa",
     "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
     "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
@@ -488,115 +598,5 @@
     "source": "Latest World News on Fox News",
     "id": "859b062d165c82cc3b5f666ed1b78d18",
     "fetched_at": "2026-12-24T23:51:35.771919+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
-    "summary": "Catherine Pollard becomes the United Nations&apos; first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor.",
-    "link": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
-    "published": "Wed, 23 Dec 2026 19:16:57 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "8db4b5ecf3664623d072dff11c7e7c6c",
-    "fetched_at": "2026-12-24T23:51:35.771917+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
-    "summary": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year&apos;s and Orthodox Christmas pauses ahead.",
-    "link": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
-    "published": "Wed, 23 Dec 2026 20:07:52 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "c05bcb90844a15e265df5ee632d7ee81",
-    "fetched_at": "2026-12-24T23:51:35.771882+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-    "summary": "A new Christmas tree rises in Beirut&apos;s Martyrs&apos; Square as Hezbollah pauses protests for Christmas and Lebanon&apos;s government orders a tougher crackdown.",
-    "link": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
-    "published": "Thu, 24 Dec 2026 17:04:48 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "3127863aec40ecd0c62c8253d64c6845",
-    "fetched_at": "2026-12-24T23:51:34.676296+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-    "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-    "published": "Thu, 24 Dec 2026 16:27:24 -0500",
-    "source": "NPR Topics: World",
-    "id": "d10cdbb3a1f562765742a8f7cf42580b",
-    "fetched_at": "2026-12-24T23:51:33.585426+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 21:56:13 GMT",
-    "source": "BBC News",
-    "id": "75c9b860d2bc9e36bc1b7ee1b24f02e8",
-    "fetched_at": "2026-12-24T23:51:32.496767+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-    "summary": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.",
-    "link": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 21:08:04 GMT",
-    "source": "BBC News",
-    "id": "c40dee7a74b8a698370407f059a07b4f",
-    "fetched_at": "2026-12-24T23:51:31.413876+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 20:54:43 GMT",
-    "source": "BBC News",
-    "id": "cb25e152022b4a6a5749cea0d488fe34",
-    "fetched_at": "2026-12-24T23:51:30.307690+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US-China trade truce extended by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 14:25:11 GMT",
-    "source": "BBC News",
-    "id": "518699b687095381f01454d8846501a9",
-    "fetched_at": "2026-12-24T23:51:29.206034+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 23:14:29 GMT",
-    "source": "BBC News",
-    "id": "b46ab41f36f204b2debdbf278bfcce71",
-    "fetched_at": "2026-12-24T23:51:28.097031+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-    "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-    "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 12:35:23 GMT",
-    "source": "BBC News",
-    "id": "1fa24b315ffe488aa8929b97e68ec0de",
-    "fetched_at": "2026-12-24T19:44:07.127291+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-    "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 14:22:48 GMT",
-    "source": "BBC News",
-    "id": "19459daeac7bbdf475c09cc49d2a8048",
-    "fetched_at": "2026-12-24T19:44:07.127290+00:00"
   }
 ]
