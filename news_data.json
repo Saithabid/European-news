@@ -1,6 +1,146 @@
 [
   {
     "region": "Europe",
+    "title": "Beirut flights to resume after street protests stopped air travel",
+    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 09:18:03 GMT",
+    "source": "BBC News",
+    "id": "63104632ab898ba2c5c9fbfac8d87088",
+    "fetched_at": "2026-12-27T21:45:11.492932+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+    "summary": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
+    "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+    "published": "Sun, 27 Dec 2026 21:38:54 +0100",
+    "source": "News | Euronews RSS",
+    "id": "32c58283017f672e5f0fa5691eaa02e7",
+    "fetched_at": "2026-12-27T21:45:11.492931+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+    "summary": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.",
+    "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+    "published": "Sun, 27 Dec 2026 22:17:24 +0100",
+    "source": "News | Euronews RSS",
+    "id": "0791439804de089b2ad8fd5a033bdb05",
+    "fetched_at": "2026-12-27T21:45:11.492929+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+    "source": "BBC News",
+    "id": "f8ad72762d023ddef9faae66d0688acd",
+    "fetched_at": "2026-12-27T21:45:11.492927+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+    "source": "BBC News",
+    "id": "8fa8dc50380928cfacbd7c288bf632de",
+    "fetched_at": "2026-12-27T21:45:11.492925+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 21:08:48 GMT",
+    "source": "BBC News",
+    "id": "a6be905471345a9772a086912d1bd621",
+    "fetched_at": "2026-12-27T21:45:11.492922+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+    "summary": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+    "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+    "published": "Sat, 26 Dec 2026 08:06:43 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "dc6a84fe8ec60460dfc70aa47e380f69",
+    "fetched_at": "2026-12-27T21:45:11.492893+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "summary": "The USS Hershel &quot;Woody&quot; Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+    "link": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "published": "Sat, 26 Dec 2026 08:32:25 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "899df0bf73e21bc63ea4eda81c1813ce",
+    "fetched_at": "2026-12-27T21:45:10.410175+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+    "summary": "The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation.",
+    "link": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
+    "published": "Sat, 26 Dec 2026 11:36:45 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "a6b32f5984ba7fea18834127400d15df",
+    "fetched_at": "2026-12-27T21:45:09.322820+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+    "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+    "published": "Sat, 26 Dec 2026 07:38:11 -0500",
+    "source": "NPR Topics: World",
+    "id": "f47dfbbdbcfe4eee2448a80ce47da9f5",
+    "fetched_at": "2026-12-27T21:45:08.244464+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "published": "Sat, 26 Dec 2026 12:13:16 -0500",
+    "source": "NPR Topics: World",
+    "id": "f64c7b6e38078d91acd68690656f4e7d",
+    "fetched_at": "2026-12-27T21:45:07.162200+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "published": "Sun, 27 Dec 2026 14:07:38 -0500",
+    "source": "NPR Topics: World",
+    "id": "a73ff0baaf4093d87179b197f7e7bd6e",
+    "fetched_at": "2026-12-27T21:45:06.081517+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "published": "Sun, 27 Dec 2026 16:12:10 -0500",
+    "source": "NPR Topics: World",
+    "id": "fe8985757f10f6b854aca296a1f113d2",
+    "fetched_at": "2026-12-27T21:45:04.995810+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US northeast braces for another powerful winter storm",
+    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 17:48:06 GMT",
+    "source": "BBC News",
+    "id": "94649a8bedd53ade8a397734c6f86289",
+    "fetched_at": "2026-12-27T21:45:03.911824+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
     "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
     "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
@@ -458,145 +598,5 @@
     "source": "BBC News",
     "id": "76aedf5038f61a8e27630a7d78358618",
     "fetched_at": "2026-12-26T23:16:34.225943+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-    "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 08:03:46 GMT",
-    "source": "BBC News",
-    "id": "4352d7cf7d274bd076e0f335694e66ce",
-    "fetched_at": "2026-12-26T23:16:34.225941+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 16:40:54 GMT",
-    "source": "BBC News",
-    "id": "06d7cab0e901bad2c9eb59612d00214f",
-    "fetched_at": "2026-12-26T23:16:34.225939+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-    "summary": "Volodymyr Zelenskyy warns Russia could launch a massive attack days before New Year&apos;s, as strikes on Kyiv leave 3,000 apartment buildings without heating.",
-    "link": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-    "published": "Sat, 26 Dec 2026 13:57:04 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "fe0a7541ddf3bcceb0fac534c2870f84",
-    "fetched_at": "2026-12-26T23:16:34.225937+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
-    "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people as oxygen cylinders for oxygen therapy fueled the spread.",
-    "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-    "published": "Sat, 26 Dec 2026 16:17:32 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "7a3c5dc7b7044ce1a542d611a887560a",
-    "fetched_at": "2026-12-26T23:16:34.225898+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-    "summary": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-    "published": "Thu, 24 Dec 2026 09:40:34 -0500",
-    "source": "NPR Topics: World",
-    "id": "9b40daf6a62c7543de2da798cf0e1795",
-    "fetched_at": "2026-12-26T23:16:33.154865+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-    "summary": "The UN names its first female Secretary-General — but only for two months.",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-    "published": "Sat, 26 Dec 2026 17:21:34 -0500",
-    "source": "NPR Topics: World",
-    "id": "a084b122e5d6ace08b4ecb195f814776",
-    "fetched_at": "2026-12-26T23:16:32.086805+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 09:57:01 GMT",
-    "source": "BBC News",
-    "id": "4404c82889a5ade763cc8c8e1c0d93bb",
-    "fetched_at": "2026-12-26T23:16:31.022453+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 19:16:27 GMT",
-    "source": "BBC News",
-    "id": "30dc6385018f4efaa592685cb3578449",
-    "fetched_at": "2026-12-26T23:16:29.954082+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-    "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 00:00:17 GMT",
-    "source": "BBC News",
-    "id": "9faa92bb0f338b3d13956b7502cc0724",
-    "fetched_at": "2026-12-26T23:16:28.882428+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US storm continues to disrupt holiday travel",
-    "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 15:12:08 GMT",
-    "source": "BBC News",
-    "id": "92fe5c303999c16b7caaa9ed7cbe246b",
-    "fetched_at": "2026-12-26T23:16:27.807598+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 21:21:45 GMT",
-    "source": "BBC News",
-    "id": "549102a5c19f094c8f8f9a04898606bb",
-    "fetched_at": "2026-12-26T23:16:26.733231+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-    "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-    "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 00:02:20 GMT",
-    "source": "BBC News",
-    "id": "0becb43b26a2fa4b8753e800e441da4c",
-    "fetched_at": "2026-12-26T18:34:03.342598+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 16:14:23 GMT",
-    "source": "BBC News",
-    "id": "f567955067704035048f652297a4cb7b",
-    "fetched_at": "2026-12-26T18:34:03.342596+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 18:18:43 GMT",
-    "source": "BBC News",
-    "id": "caf2a85102099a6a7a5586342b273ef6",
-    "fetched_at": "2026-12-26T18:34:03.342594+00:00"
   }
 ]
