@@ -1,6 +1,136 @@
 [
   {
     "region": "Europe",
+    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 07:26:19 GMT",
+    "source": "BBC News",
+    "id": "e291f15979d9e3df4bda0d0d4386bf1c",
+    "fetched_at": "2026-12-27T10:52:43.667082+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+    "summary": "Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact.",
+    "link": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
+    "published": "Sun, 27 Dec 2026 06:15:30 +0100",
+    "source": "News | Euronews RSS",
+    "id": "6dd4367f6306071a72441b5d945c1c57",
+    "fetched_at": "2026-12-27T10:52:43.667080+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 27th, 2026 – Morning",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning",
+    "published": "Sun, 27 Dec 2026 07:00:32 +0100",
+    "source": "News | Euronews RSS",
+    "id": "78cf1e849bd10976410f2ee8acd5d72f",
+    "fetched_at": "2026-12-27T10:52:43.667077+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+    "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time.",
+    "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+    "published": "Sun, 27 Dec 2026 08:00:36 +0100",
+    "source": "News | Euronews RSS",
+    "id": "2d712f52c033bbe21e1f4915cdbaced1",
+    "fetched_at": "2026-12-27T10:52:43.667075+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+    "summary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+    "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+    "published": "Sun, 27 Dec 2026 09:14:37 +0100",
+    "source": "News | Euronews RSS",
+    "id": "aeb84be554d52e722e35710404b2b44f",
+    "fetched_at": "2026-12-27T10:52:43.667073+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+    "summary": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
+    "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+    "published": "Sun, 27 Dec 2026 10:39:34 +0100",
+    "source": "News | Euronews RSS",
+    "id": "cbcb796c993cf12cee28ada3a6f03ba3",
+    "fetched_at": "2026-12-27T10:52:43.667042+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+    "summary": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits alongside Ukraine and its Western allies.",
+    "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
+    "published": "Sun, 27 Dec 2026 10:49:15 +0100",
+    "source": "News | Euronews RSS",
+    "id": "d15a0b1ae1ef85f579a43c4823f11013",
+    "fetched_at": "2026-12-27T10:52:42.582402+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 16:58:08 GMT",
+    "source": "BBC News",
+    "id": "d7a31c71666a8b130f4c9b740cc26975",
+    "fetched_at": "2026-12-27T10:52:41.478027+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+    "source": "BBC News",
+    "id": "ebaf11b597be5daad58b4394792ea00f",
+    "fetched_at": "2026-12-27T10:52:40.404821+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "published": "Sat, 26 Dec 2026 23:25:20 -0500",
+    "source": "NPR Topics: World",
+    "id": "3b177e5128be3613da423c1c0adfd2b4",
+    "fetched_at": "2026-12-27T10:52:39.315373+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "published": "Sun, 27 Dec 2026 02:31:29 -0500",
+    "source": "NPR Topics: World",
+    "id": "f0b40b360c64c130c76b396a7f2dcf5c",
+    "fetched_at": "2026-12-27T10:52:38.217232+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+    "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+    "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+    "published": "Sun, 27 Dec 2026 05:00:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "5f885b66221c4a7b5207b12faeef4807",
+    "fetched_at": "2026-12-27T10:52:37.116010+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US-China trade truce extended by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 14:25:11 GMT",
+    "source": "BBC News",
+    "id": "518699b687095381f01454d8846501a9",
+    "fetched_at": "2026-12-27T10:52:36.017413+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
@@ -468,135 +598,5 @@
     "source": "News | Euronews RSS",
     "id": "92fb865901019836385067f82ac7748b",
     "fetched_at": "2026-12-26T12:12:44.666821+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 26th, 2026 – Midday",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
-    "published": "Sat, 26 Dec 2026 12:00:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "616fa6a084e542dc7684881da4ee4915",
-    "fetched_at": "2026-12-26T12:12:43.605374+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-    "summary": "Heavy rains force the suspension of operations at the country's largest refinery, while Peru and Paraguay also suffer severe, widespread flooding.",
-    "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-    "published": "Sat, 26 Dec 2026 12:16:16 +0100",
-    "source": "News | Euronews RSS",
-    "id": "47d0ca6f1d5ea91096d5843ed07f9b9c",
-    "fetched_at": "2026-12-26T12:12:42.528869+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
-    "summary": "Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.",
-    "link": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 18:27:54 GMT",
-    "source": "BBC News",
-    "id": "397668ac4d4ada8aa5fc979612272bae",
-    "fetched_at": "2026-12-26T12:12:41.455420+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
-    "summary": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a &quot;level of civilized life.&quot;",
-    "link": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
-    "published": "Fri, 25 Dec 2026 23:11:58 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "a4fd274c8b2fa73ba27a751a96f8830c",
-    "fetched_at": "2026-12-26T12:12:40.384646+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "published": "Thu, 24 Dec 2026 06:30:18 -0500",
-    "source": "NPR Topics: World",
-    "id": "fa02e5052c1cdc6c738fabce75b914af",
-    "fetched_at": "2026-12-26T12:12:39.308761+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-    "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-    "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-    "published": "Sat, 26 Dec 2026 04:09:57 -0500",
-    "source": "NPR Topics: World",
-    "id": "7c5078d6c23a4ae20391b4a52dc9ac43",
-    "fetched_at": "2026-12-26T12:12:38.231066+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Boko Haram attack kills dozens of Chadian soldiers",
-    "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-    "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "published": "Sat, 26 Dec 2026 06:32:03 -0500",
-    "source": "NPR Topics: World",
-    "id": "cf4bc55882596eb5989aa7a688bce274",
-    "fetched_at": "2026-12-26T12:12:37.160105+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-    "summary": "A new Christmas tree rises in Beirut&apos;s Martyrs&apos; Square as Hezbollah pauses protests for Christmas and Lebanon&apos;s government orders a tougher crackdown.",
-    "link": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
-    "published": "Thu, 24 Dec 2026 17:04:48 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "3127863aec40ecd0c62c8253d64c6845",
-    "fetched_at": "2026-12-26T04:01:17.220059+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
-    "summary": "Cuba is reportedly conducting air-raid drills and deploying troops as President Donald Trump weighs possible U.S. military action against the island.",
-    "link": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
-    "published": "Fri, 25 Dec 2026 20:09:36 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "1f73d5030fdb64f9ec710e35b49b41e4",
-    "fetched_at": "2026-12-26T04:01:16.134556+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-    "summary": "Christian Concern warns &quot;Silent Night&quot; and &quot;O Come All Ye Faithful&quot; may vanish from Scottish school assemblies under new guidance on religious observance.",
-    "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
-    "published": "Fri, 25 Dec 2026 20:43:40 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "b4a10ed170a7168fa32ad7e4e8fa3e48",
-    "fetched_at": "2026-12-26T04:01:15.050921+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-    "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-    "published": "Thu, 24 Dec 2026 16:27:24 -0500",
-    "source": "NPR Topics: World",
-    "id": "d10cdbb3a1f562765742a8f7cf42580b",
-    "fetched_at": "2026-12-26T04:01:13.969823+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 25 Dec 2026 14:55:53 GMT",
-    "source": "BBC News",
-    "id": "75c9b860d2bc9e36bc1b7ee1b24f02e8",
-    "fetched_at": "2026-12-26T04:01:12.884853+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 20:54:43 GMT",
-    "source": "BBC News",
-    "id": "cb25e152022b4a6a5749cea0d488fe34",
-    "fetched_at": "2026-12-26T04:01:11.799356+00:00"
   }
 ]
