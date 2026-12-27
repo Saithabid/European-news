@@ -1,6 +1,86 @@
 [
   {
     "region": "Europe",
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+    "source": "BBC News",
+    "id": "75a3868a1609f426a382ef13f509ed1a",
+    "fetched_at": "2026-12-27T03:44:20.504748+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Japan approves a record €77.3 billion defence budget",
+    "summary": "China’s growing military activity near southwestern Japan and in the Pacific has alarmed Japanese defence officials and prompted calls to step up defence.",
+    "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+    "published": "Fri, 25 Dec 2026 17:29:51 +0100",
+    "source": "News | Euronews RSS",
+    "id": "ca67a753ac72ebbf94f8eb95926e14ec",
+    "fetched_at": "2026-12-27T03:44:19.396911+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 25th, 2026 – Evening",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 25th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
+    "published": "Fri, 25 Dec 2026 18:00:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "45fa815a6efba845d4a13ef6bad5872a",
+    "fetched_at": "2026-12-27T03:44:18.283227+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 16:09:00 GMT",
+    "source": "BBC News",
+    "id": "98bdc7754d9df2c49b12c9c25988d1c9",
+    "fetched_at": "2026-12-27T03:44:17.179964+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+    "summary": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
+    "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+    "published": "Fri, 25 Dec 2026 18:22:46 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "ac906c43d22a7d722373c595f5e5daf5",
+    "fetched_at": "2026-12-27T03:44:16.078427+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+    "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+    "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+    "published": "Sat, 26 Dec 2026 21:42:33 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "7c2c52b82cc873f658ff870d1baa5838",
+    "fetched_at": "2026-12-27T03:44:14.970504+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+    "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 19:25:43 GMT",
+    "source": "BBC News",
+    "id": "f7aad3854e94e482178665b50f7889ca",
+    "fetched_at": "2026-12-27T03:44:13.877997+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Bruce Willis' wife calls for US dementia registry",
+    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+    "source": "BBC News",
+    "id": "3825d5ecf2cdfd24ab4a8a5f3124b0ea",
+    "fetched_at": "2026-12-27T03:44:12.751666+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
     "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -518,85 +598,5 @@
     "source": "BBC News",
     "id": "cb25e152022b4a6a5749cea0d488fe34",
     "fetched_at": "2026-12-26T04:01:11.799356+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US-China trade truce extended by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 14:25:11 GMT",
-    "source": "BBC News",
-    "id": "518699b687095381f01454d8846501a9",
-    "fetched_at": "2026-12-26T04:01:10.705554+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
-    "summary": "At Berlin’s Orankesee, the ‘Seals’ club keeps its icy Christmas dip tradition, with a 90-year-old doctor and newcomers braving 3.5°C waters.",
-    "link": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
-    "published": "Fri, 25 Dec 2026 20:36:27 +0100",
-    "source": "News | Euronews RSS",
-    "id": "73e15bcd59393d55b55aa804b7be4b4f",
-    "fetched_at": "2026-12-25T23:38:48.251365+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 16:54:36 GMT",
-    "source": "BBC News",
-    "id": "a61906929bb3a1faf1b75c7326dbbed7",
-    "fetched_at": "2026-12-25T23:38:48.251363+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Belgium's king uses Christmas message to call for end to political crisis",
-    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 16:58:08 GMT",
-    "source": "BBC News",
-    "id": "d7a31c71666a8b130f4c9b740cc26975",
-    "fetched_at": "2026-12-25T23:38:48.251361+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "published": "Fri, 25 Dec 2026 23:21:36 GMT",
-    "source": "BBC News",
-    "id": "ebaf11b597be5daad58b4394792ea00f",
-    "fetched_at": "2026-12-25T23:38:48.251329+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
-    "summary": "U.S. Ambassador Mike Hukabee marked Christmas in Haifa, honoring Holy Land Christian communities walking in the light of Christ for 2,000 years.",
-    "link": "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
-    "published": "Thu, 24 Dec 2026 09:53:36 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "353d686f780e2ade8896ac8a3869bf8d",
-    "fetched_at": "2026-12-25T23:38:47.148425+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
-    "summary": "Prominent educator Katharine Birbalsingh discusses Britain&apos;s changing culture after parents learned only halal turkey was served at a school Christmas lunch.",
-    "link": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
-    "published": "Thu, 24 Dec 2026 13:28:26 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "4ffc4fc5caf06530f96840d683ee8b62",
-    "fetched_at": "2026-12-25T23:38:46.044955+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UK city council tells Christmas markets not to be too Christian: report",
-    "summary": "A Liverpool City Council equality impact assessment reportedly warned Christmas markets that focusing solely on Christmas may exclude other faiths.",
-    "link": "https://www.foxnews.com/world/uk-city-council-tells-christmas-markets-not-be-too-christian-report",
-    "published": "Thu, 24 Dec 2026 14:10:39 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "af996cac3487fc0a6df606cefe9adec9",
-    "fetched_at": "2026-12-25T23:38:44.934467+00:00"
   }
 ]
