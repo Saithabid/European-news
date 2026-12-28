@@ -1,6 +1,226 @@
 [
   {
     "region": "Europe",
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+    "source": "BBC News",
+    "id": "b1d0b24425fe6d50a8a1ea8e3d2dd893",
+    "fetched_at": "2026-12-28T20:30:13.886517+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Why the United States attacked Cuba after months of pressure",
+    "summary": "Trump has ramped up sanctions and repeatedly raised the possibility of military action against Cuba since returning to the White House in January 2025.",
+    "link": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
+    "published": "Mon, 28 Dec 2026 15:39:11 +0100",
+    "source": "News | Euronews RSS",
+    "id": "bc944805d34f8d45468c33f555a4cce2",
+    "fetched_at": "2026-12-28T20:30:13.886515+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
+    "summary": "Hundreds in Miami’s Little Havana celebrated US strikes on Cuba, backing Donald Trump and calling for freedom as Havana condemned the attack.",
+    "link": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
+    "published": "Mon, 28 Dec 2026 15:54:08 +0100",
+    "source": "News | Euronews RSS",
+    "id": "55a49dbb712534bbac8b25fd0f38bd5c",
+    "fetched_at": "2026-12-28T20:30:13.886513+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+    "summary": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
+    "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+    "published": "Mon, 28 Dec 2026 15:56:56 +0100",
+    "source": "News | Euronews RSS",
+    "id": "e83f34107b7c9ae90fc23568db25d04d",
+    "fetched_at": "2026-12-28T20:30:13.886511+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
+    "summary": "Trump also accused Cuba of \"covertly\" developing a weapons programme, adding that some of its systems such as torpedoes were \"unbelievably sophisticated.\" Havana has called the attack \"entirely unjustified.\"",
+    "link": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana",
+    "published": "Mon, 28 Dec 2026 17:01:32 +0100",
+    "source": "News | Euronews RSS",
+    "id": "b2c01d52d57a80ab62c583352fd43782",
+    "fetched_at": "2026-12-28T20:30:13.886509+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "EU urges Trump to show restraint after US strikes on Cuba",
+    "summary": "EU leaders Ursula von der Leyen and António Costa have called for restraint following US strikes on Cuba, with the European Council president warning against violating international law.",
+    "link": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba",
+    "published": "Mon, 28 Dec 2026 17:27:50 +0100",
+    "source": "News | Euronews RSS",
+    "id": "95aaaf9e79b534dccd2b2b80c75a29a7",
+    "fetched_at": "2026-12-28T20:30:13.886507+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Latest news bulletin | December 28th, 2026 – Evening",
+    "summary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "link": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening",
+    "published": "Mon, 28 Dec 2026 18:00:26 +0100",
+    "source": "News | Euronews RSS",
+    "id": "6862971b66d734c08c0c093ce59fdc94",
+    "fetched_at": "2026-12-28T20:30:13.886505+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+    "summary": "Abandoned shoes and personal belongings lay scattered outside Yaoundé’s  Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to a provisional government toll.",
+    "link": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+    "published": "Mon, 28 Dec 2026 19:58:48 +0100",
+    "source": "News | Euronews RSS",
+    "id": "98fe552d33b9af6f98a6c3547a04d068",
+    "fetched_at": "2026-12-28T20:30:13.886502+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+    "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
+    "link": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+    "published": "Mon, 28 Dec 2026 20:10:34 +0100",
+    "source": "News | Euronews RSS",
+    "id": "5bcc3fa948b2b7b945669db14bca7cd4",
+    "fetched_at": "2026-12-28T20:30:13.886500+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "11-storey building collapses onto busy Istanbul highway",
+    "summary": "An 11-storey building toppled towards Istanbul's busy E-5 highway during a demolition operation on Monday 28 December 2026. Several vehicles were damaged, but no injuries were reported.",
+    "link": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+    "published": "Mon, 28 Dec 2026 20:44:48 +0100",
+    "source": "News | Euronews RSS",
+    "id": "49809c74dd1ec71c66ac11e015e49934",
+    "fetched_at": "2026-12-28T20:30:13.886498+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Kashmir hit by heaviest snowfall in a decade, disrupting travel",
+    "summary": "Heavy snowfall in Srinagar, Indian-administered Kashmir, damaged vehicles and a houseboat, disrupted power and left tourists and residents stranded.",
+    "link": "https://www.euronews.com/video/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-a-decade-disrupting-travel",
+    "published": "Mon, 28 Dec 2026 21:07:50 +0100",
+    "source": "News | Euronews RSS",
+    "id": "d5252f4ead642aec1225c7c2a3e445fa",
+    "fetched_at": "2026-12-28T20:30:13.886495+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 16:58:08 GMT",
+    "source": "BBC News",
+    "id": "d7a31c71666a8b130f4c9b740cc26975",
+    "fetched_at": "2026-12-28T20:30:13.886493+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+    "source": "BBC News",
+    "id": "ebaf11b597be5daad58b4394792ea00f",
+    "fetched_at": "2026-12-28T20:30:13.886490+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+    "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+    "published": "Mon, 28 Dec 2026 04:46:18 -0500",
+    "source": "NPR Topics: World",
+    "id": "94920ad2ecb561209fcc5f19bfce4587",
+    "fetched_at": "2026-12-28T20:30:13.886487+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+    "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+    "published": "Mon, 28 Dec 2026 04:49:18 -0500",
+    "source": "NPR Topics: World",
+    "id": "1401a6d1bb65aa147d6f28a1b869009e",
+    "fetched_at": "2026-12-28T20:30:13.886453+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "published": "Mon, 28 Dec 2026 07:24:34 -0500",
+    "source": "NPR Topics: World",
+    "id": "48dd2fa9e3f6723ed6f7472c700e1eac",
+    "fetched_at": "2026-12-28T20:30:12.766207+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+    "published": "Mon, 28 Dec 2026 10:00:24 -0500",
+    "source": "NPR Topics: World",
+    "id": "d9f74eebe0026a1dd09d54b044e84cf0",
+    "fetched_at": "2026-12-28T20:30:11.670455+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "published": "Mon, 28 Dec 2026 11:42:44 -0500",
+    "source": "NPR Topics: World",
+    "id": "40ea4fc041198ac159cc26dae0bf63fe",
+    "fetched_at": "2026-12-28T20:30:10.544858+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "published": "Mon, 28 Dec 2026 14:34:09 -0500",
+    "source": "NPR Topics: World",
+    "id": "e344418022d3a4dad2747535e375903c",
+    "fetched_at": "2026-12-28T20:30:09.445129+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+    "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 28 Dec 2026 18:31:32 GMT",
+    "source": "BBC News",
+    "id": "aae8e0008ef99e0e44013adca9ee489b",
+    "fetched_at": "2026-12-28T20:30:08.350094+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+    "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood.",
+    "link": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 28 Dec 2026 14:45:48 GMT",
+    "source": "BBC News",
+    "id": "65d9794ccca527cfd3bae794bc00f387",
+    "fetched_at": "2026-12-28T20:30:07.247425+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+    "published": "Mon, 28 Dec 2026 20:12:48 GMT",
+    "source": "BBC News",
+    "id": "0e491c016d7f9df7827a87fe1f6b8638",
+    "fetched_at": "2026-12-28T20:30:06.156321+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Japan executes man who stabbed 19 people in a care home",
     "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
@@ -378,225 +598,5 @@
     "source": "Latest World News on Fox News",
     "id": "a6b32f5984ba7fea18834127400d15df",
     "fetched_at": "2026-12-27T21:45:09.322820+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-    "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-    "published": "Sat, 26 Dec 2026 07:38:11 -0500",
-    "source": "NPR Topics: World",
-    "id": "f47dfbbdbcfe4eee2448a80ce47da9f5",
-    "fetched_at": "2026-12-27T21:45:08.244464+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-    "published": "Sat, 26 Dec 2026 12:13:16 -0500",
-    "source": "NPR Topics: World",
-    "id": "f64c7b6e38078d91acd68690656f4e7d",
-    "fetched_at": "2026-12-27T21:45:07.162200+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-    "published": "Sun, 27 Dec 2026 14:07:38 -0500",
-    "source": "NPR Topics: World",
-    "id": "a73ff0baaf4093d87179b197f7e7bd6e",
-    "fetched_at": "2026-12-27T21:45:06.081517+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-    "published": "Sun, 27 Dec 2026 16:12:10 -0500",
-    "source": "NPR Topics: World",
-    "id": "fe8985757f10f6b854aca296a1f113d2",
-    "fetched_at": "2026-12-27T21:45:04.995810+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US northeast braces for another powerful winter storm",
-    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 17:48:06 GMT",
-    "source": "BBC News",
-    "id": "94649a8bedd53ade8a397734c6f86289",
-    "fetched_at": "2026-12-27T21:45:03.911824+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 12:01:12 GMT",
-    "source": "BBC News",
-    "id": "444fcb21f32e9da6a4c51dd2bc86c232",
-    "fetched_at": "2026-12-27T17:40:22.679745+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Historic Paris BHV department store closes after 170 years",
-    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 16:09:39 GMT",
-    "source": "BBC News",
-    "id": "fe43ff05343f16ee1db361c667ceea31",
-    "fetched_at": "2026-12-27T17:40:22.679744+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 16:00:48 GMT",
-    "source": "BBC News",
-    "id": "dfc0a9e73adbd2462df0cdf28a69e140",
-    "fetched_at": "2026-12-27T17:40:22.679742+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 13:34:38 GMT",
-    "source": "BBC News",
-    "id": "78d6415cbf285c791b70ed5fa78b3ecb",
-    "fetched_at": "2026-12-27T17:40:22.679741+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 27th, 2026 – Midday",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
-    "published": "Sun, 27 Dec 2026 12:00:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "59e6139dd624de70919ae16ab1c5878e",
-    "fetched_at": "2026-12-27T17:40:22.679739+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
-    "summary": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
-    "link": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
-    "published": "Sun, 27 Dec 2026 12:36:20 +0100",
-    "source": "News | Euronews RSS",
-    "id": "858175b1e72e1a9261d2cdf7b02d7b1a",
-    "fetched_at": "2026-12-27T17:40:22.679738+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
-    "summary": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
-    "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
-    "published": "Sun, 27 Dec 2026 16:10:04 +0100",
-    "source": "News | Euronews RSS",
-    "id": "11465460c51d36c69f1c0f58073aeddf",
-    "fetched_at": "2026-12-27T17:40:22.679736+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-    "summary": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
-    "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-    "published": "Sun, 27 Dec 2026 16:26:28 +0100",
-    "source": "News | Euronews RSS",
-    "id": "ea30f5a4229d3968a0d1498b1750cfb5",
-    "fetched_at": "2026-12-27T17:40:22.679735+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 27th, 2026 – Evening",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
-    "published": "Sun, 27 Dec 2026 18:00:26 +0100",
-    "source": "News | Euronews RSS",
-    "id": "a24f907ff6804e56abdc207a2e07cadc",
-    "fetched_at": "2026-12-27T17:40:22.679733+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-    "summary": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
-    "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-    "published": "Sun, 27 Dec 2026 18:22:03 +0100",
-    "source": "News | Euronews RSS",
-    "id": "3ee56070984261119b61747c64650dda",
-    "fetched_at": "2026-12-27T17:40:22.679730+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
-    "summary": "Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.",
-    "link": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 18:27:54 GMT",
-    "source": "BBC News",
-    "id": "397668ac4d4ada8aa5fc979612272bae",
-    "fetched_at": "2026-12-27T17:40:22.679728+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-    "summary": "Christian Concern warns &quot;Silent Night&quot; and &quot;O Come All Ye Faithful&quot; may vanish from Scottish school assemblies under new guidance on religious observance.",
-    "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
-    "published": "Fri, 25 Dec 2026 20:43:40 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "b4a10ed170a7168fa32ad7e4e8fa3e48",
-    "fetched_at": "2026-12-27T17:40:22.679725+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
-    "summary": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter, Kim Ju Ae, and state media touted a &quot;level of civilized life.&quot;",
-    "link": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
-    "published": "Fri, 25 Dec 2026 23:11:58 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "a4fd274c8b2fa73ba27a751a96f8830c",
-    "fetched_at": "2026-12-27T17:40:22.679697+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-    "summary": "Volodymyr Zelenskyy says Russia&apos;s strikes on Ukraine&apos;s energy infrastructure killed four and wounded 12, hitting regions from Zaporizhzhia to Odesa.",
-    "link": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
-    "published": "Sun, 27 Dec 2026 07:43:23 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "2013d97f7e08056aa1c4388c52d3cee9",
-    "fetched_at": "2026-12-27T17:40:21.595715+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Why Taiwan matters to America's national security as experts weigh threats from China",
-    "summary": "Experts weigh Taiwan&apos;s importance to U.S. economic and national security interests, from its dominance in advanced semiconductor manufacturing to its strategic location amid China&apos;s military buildup.",
-    "link": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
-    "published": "Sun, 27 Dec 2026 09:08:00 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "cb349b3f930187b6dac53d0a2b016c18",
-    "fetched_at": "2026-12-27T17:40:20.532179+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-    "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-    "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-    "published": "Sat, 26 Dec 2026 04:09:57 -0500",
-    "source": "NPR Topics: World",
-    "id": "7c5078d6c23a4ae20391b4a52dc9ac43",
-    "fetched_at": "2026-12-27T17:40:19.448290+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Boko Haram attack kills dozens of Chadian soldiers",
-    "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-    "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "published": "Sat, 26 Dec 2026 06:32:03 -0500",
-    "source": "NPR Topics: World",
-    "id": "cf4bc55882596eb5989aa7a688bce274",
-    "fetched_at": "2026-12-27T17:40:18.372967+00:00"
   }
 ]
