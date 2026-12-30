@@ -1,6 +1,146 @@
 [
   {
     "region": "Europe",
+    "title": "The end of the world? Why some experts are worried - and others aren't",
+    "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 30 Dec 2026 01:03:49 GMT",
+    "source": "BBC News",
+    "id": "7f7cfea94ffdfd114366a5645a7109b2",
+    "fetched_at": "2026-12-30T02:29:32.500369+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 30 Dec 2026 00:47:02 GMT",
+    "source": "BBC News",
+    "id": "82f939a035198c986402e4168c2a6e6c",
+    "fetched_at": "2026-12-30T02:29:32.500366+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 30 Dec 2026 02:07:18 GMT",
+    "source": "BBC News",
+    "id": "8c9e3d371096789da9ee2aa556c882fc",
+    "fetched_at": "2026-12-30T02:29:32.500363+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Cuba backlash puts distance between US and European allies",
+    "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+    "source": "BBC News",
+    "id": "237f8fabd63a957de4f1f834043453df",
+    "fetched_at": "2026-12-30T02:29:32.500359+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+    "source": "BBC News",
+    "id": "ebaf11b597be5daad58b4394792ea00f",
+    "fetched_at": "2026-12-30T02:29:32.500355+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Historic Paris BHV department store closes after 170 years",
+    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 16:09:39 GMT",
+    "source": "BBC News",
+    "id": "fe43ff05343f16ee1db361c667ceea31",
+    "fetched_at": "2026-12-30T02:29:32.500333+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+    "summary": "President Donald Trump&apos;s Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
+    "link": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+    "published": "Mon, 28 Dec 2026 15:52:52 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "8ecca56657e4bde67f0d15b0c8b98f7c",
+    "fetched_at": "2026-12-30T02:29:32.500299+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+    "summary": "CENTCOM released video showing U.S. forces destroying an Iranian sea drone suspected of a mine-laying operation in the Strait of Hormuz, a vital oil route.",
+    "link": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+    "published": "Mon, 28 Dec 2026 20:15:45 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "4c050ce2da2e195a10f028e0019c79cb",
+    "fetched_at": "2026-12-30T02:29:31.417527+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
+    "summary": "Florida Lt. Gov. Jay Collins warns cheap drone warfare threatens the U.S. homeland, saying Havana&apos;s possible hidden stockpiles could have survived the Port of Havana strikes.",
+    "link": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+    "published": "Mon, 28 Dec 2026 20:33:55 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "230bf3a6e506aa13a8f10bdae6972dee",
+    "fetched_at": "2026-12-30T02:29:30.333324+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+    "summary": "Church leaders say at least 34 Christian men abducted during a pre-Christmas service in Manlia, Mozambique, were found beheaded as operations continue.",
+    "link": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+    "published": "Tue, 29 Dec 2026 20:15:20 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "81f870288a135375e93c8b922024ff4c",
+    "fetched_at": "2026-12-30T02:29:29.217779+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+    "summary": "Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland&apos;s airspace, but Alexander Stubb blames Moscow.",
+    "link": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+    "published": "Tue, 29 Dec 2026 20:22:47 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "76e03a5431c8aba667c63880ec3a1047",
+    "fetched_at": "2026-12-30T02:29:28.131837+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+    "summary": "Draganfly CEO Cameron Chell says the U.S. strike on a Havana shipyard aimed to stop an Iran-style drone blockade threat in the Straits of Florida.",
+    "link": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+    "published": "Tue, 29 Dec 2026 20:32:20 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "6896d5ddabd3c34dd52c0617157a6273",
+    "fetched_at": "2026-12-30T02:29:27.041794+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "UN Condemns U.S. Strikes while Miami cheers",
+    "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "published": "Tue, 29 Dec 2026 17:11:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "cc6d20a628d3e6d5ffd5291d68d57a09",
+    "fetched_at": "2026-12-30T02:29:25.948409+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "US northeast braces for another powerful winter storm",
+    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+    "published": "Sun, 27 Dec 2026 22:04:40 GMT",
+    "source": "BBC News",
+    "id": "94649a8bedd53ade8a397734c6f86289",
+    "fetched_at": "2026-12-30T02:29:24.853766+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
     "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
@@ -458,145 +598,5 @@
     "source": "NPR Topics: World",
     "id": "c62174ed8cbb0914e550fc2c6d6e5463",
     "fetched_at": "2026-12-29T14:20:23.305780+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Morning news brief",
-    "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-    "published": "Tue, 29 Dec 2026 04:44:54 -0500",
-    "source": "NPR Topics: World",
-    "id": "8dfacdc74cbb8088383984f35b022363",
-    "fetched_at": "2026-12-29T14:20:23.305776+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-    "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-    "published": "Tue, 29 Dec 2026 05:00:00 -0500",
-    "source": "NPR Topics: World",
-    "id": "d2509a0203bb51289b6fb4ff3fb26b5b",
-    "fetched_at": "2026-12-29T14:20:23.305772+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-    "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-    "published": "Tue, 29 Dec 2026 05:00:00 -0500",
-    "source": "NPR Topics: World",
-    "id": "6e190de89aec53c2cd16034a0b062f05",
-    "fetched_at": "2026-12-29T14:20:23.305767+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-    "published": "Tue, 29 Dec 2026 06:20:54 -0500",
-    "source": "NPR Topics: World",
-    "id": "c47b8ceeb3e62ff79340c0d4a9d84240",
-    "fetched_at": "2026-12-29T14:20:23.305724+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-    "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-    "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-    "published": "Tue, 29 Dec 2026 07:28:58 -0500",
-    "source": "NPR Topics: World",
-    "id": "84c222fe3aacff565b46e00e6f0676b6",
-    "fetched_at": "2026-12-29T14:20:22.203737+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 08:33:11 GMT",
-    "source": "BBC News",
-    "id": "549102a5c19f094c8f8f9a04898606bb",
-    "fetched_at": "2026-12-29T14:20:21.083789+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-    "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 00:00:17 GMT",
-    "source": "BBC News",
-    "id": "9faa92bb0f338b3d13956b7502cc0724",
-    "fetched_at": "2026-12-29T14:20:19.956669+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump says he plans to ban US cash transfers to Somalia",
-    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-    "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 21:44:15 GMT",
-    "source": "BBC News",
-    "id": "411a00c0cc0ede3d0d51284d52b91101",
-    "fetched_at": "2026-12-29T14:20:18.848254+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "published": "Mon, 28 Dec 2026 08:29:23 GMT",
-    "source": "BBC News",
-    "id": "9e6c0f3e88aba5617ee3b7bc4fce18ec",
-    "fetched_at": "2026-12-29T14:20:17.726040+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "How Canada is turning its cultural hits into a soft power play",
-    "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-    "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 29 Dec 2026 00:08:40 GMT",
-    "source": "BBC News",
-    "id": "85290485bb64da667878ee1a9f32ee4a",
-    "fetched_at": "2026-12-29T14:20:16.645764+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Watch: People elated and dancing in Miami's Little Havana",
-    "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba.",
-    "link": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 29 Dec 2026 08:06:39 GMT",
-    "source": "BBC News",
-    "id": "e173faf496461e8ab237b18d57bd7dda",
-    "fetched_at": "2026-12-29T14:20:15.527708+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 22:37:54 GMT",
-    "source": "BBC News",
-    "id": "dfc0a9e73adbd2462df0cdf28a69e140",
-    "fetched_at": "2026-12-29T04:05:25.179269+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "published": "Sun, 27 Dec 2026 13:34:38 GMT",
-    "source": "BBC News",
-    "id": "78d6415cbf285c791b70ed5fa78b3ecb",
-    "fetched_at": "2026-12-29T04:05:25.179268+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 29 Dec 2026 00:02:30 GMT",
-    "source": "BBC News",
-    "id": "d4d7883a759a78a7bbd2c9a0e9db46c8",
-    "fetched_at": "2026-12-29T04:05:25.179265+00:00"
   }
 ]
