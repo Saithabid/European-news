@@ -1,6 +1,116 @@
 [
   {
     "region": "Europe",
+    "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 01 Jan 2027 01:08:55 GMT",
+    "source": "BBC News",
+    "id": "6be3ece948f5dd32b59ab4f94311d278",
+    "fetched_at": "2027-01-01T04:51:58.210681+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 01 Jan 2027 02:52:11 GMT",
+    "source": "BBC News",
+    "id": "ff9dff2248c5fa1d5b8f91e79d090721",
+    "fetched_at": "2027-01-01T04:51:58.210679+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 01 Jan 2027 04:10:27 GMT",
+    "source": "BBC News",
+    "id": "79c02075a56a210b035fa1c49d4e6dbd",
+    "fetched_at": "2027-01-01T04:51:58.210676+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "published": "Fri, 01 Jan 2027 01:43:18 GMT",
+    "source": "BBC News",
+    "id": "84bb17cc5bb29b382d67469f3de2594b",
+    "fetched_at": "2027-01-01T04:51:58.210646+00:00"
+  },
+  {
+    "region": "Europe",
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 31 Dec 2026 20:15:31 GMT",
+    "source": "BBC News",
+    "id": "55aab9096a0e610358a4d2e033f2ffd0",
+    "fetched_at": "2027-01-01T04:51:57.138069+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+    "summary": "Marco Rubio warned Raúl Castro&apos;s grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
+    "link": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+    "published": "Wed, 30 Dec 2026 20:26:12 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "92794ea55031db0ef3ffece37a2ae1cc",
+    "fetched_at": "2027-01-01T04:51:56.060925+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+    "summary": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
+    "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+    "published": "Thu, 31 Dec 2026 01:25:10 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "b51dcda3ed6e4c0979f5b1004251b190",
+    "fetched_at": "2027-01-01T04:51:54.980826+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
+    "summary": "Iran&apos;s military leaders say revenge for former Supreme Leader Ali Khamenei&apos;s killing is &quot;certain,&quot; warning U.S. strikes would trigger unlimited war.",
+    "link": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+    "published": "Thu, 31 Dec 2026 19:13:50 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "aa15159588806db2c51b6e66ec8c084a",
+    "fetched_at": "2027-01-01T04:51:53.899319+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+    "summary": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women&apos;s World Cup and the 50th anniversary of &quot;Star Wars.&quot;",
+    "link": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+    "published": "Thu, 31 Dec 2026 22:21:01 -0500",
+    "source": "Latest World News on Fox News",
+    "id": "c1874465ed1a3db8b32e93f7e73a0c9e",
+    "fetched_at": "2027-01-01T04:51:52.821365+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Historian shares what Cubans want for the island's future",
+    "summary": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+    "published": "Wed, 30 Dec 2026 04:42:29 -0500",
+    "source": "NPR Topics: World",
+    "id": "feb378a7061ca79926509c69c144ad64",
+    "fetched_at": "2027-01-01T04:51:51.742897+00:00"
+  },
+  {
+    "region": "USA",
+    "title": "Five moments that defined the U.S.-Cuba relationship",
+    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+    "published": "Wed, 30 Dec 2026 05:45:00 -0500",
+    "source": "NPR Topics: World",
+    "id": "a70fbfde498e7db55a7dd92771ada543",
+    "fetched_at": "2027-01-01T04:51:50.661724+00:00"
+  },
+  {
+    "region": "Europe",
     "title": "'The toughest year for Cubans' - BBC reports from Havana",
     "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
     "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
@@ -488,115 +598,5 @@
     "source": "BBC News",
     "id": "16c72f4e50e478b70268687596b546e6",
     "fetched_at": "2026-12-31T17:38:53.203637+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 31 Dec 2026 08:27:19 GMT",
-    "source": "BBC News",
-    "id": "994809d842a6be04305b5d3883897c63",
-    "fetched_at": "2026-12-31T08:50:59.278418+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 31 Dec 2026 06:32:41 GMT",
-    "source": "BBC News",
-    "id": "6ffe06b511cc796b756d6a7951ca9274",
-    "fetched_at": "2026-12-31T08:50:59.278417+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 31 Dec 2026 01:52:39 GMT",
-    "source": "BBC News",
-    "id": "372dd1287151054f042b6afe6f0dd286",
-    "fetched_at": "2026-12-31T08:50:59.278415+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 31 Dec 2026 08:35:33 GMT",
-    "source": "BBC News",
-    "id": "cb995c8345f25f43d744ba3fb50d9dd3",
-    "fetched_at": "2026-12-31T08:50:59.278414+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 31 Dec 2026 07:20:23 GMT",
-    "source": "BBC News",
-    "id": "24ba0c8e390d0fa06e9c7a2c472f1c4e",
-    "fetched_at": "2026-12-31T08:50:59.278412+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Hezbollah supporters block Beirut roads with burning tyres",
-    "summary": "Hezbollah supporters block roads in Beirut, burning tyres as they protest government moves to disarm the group and prosecute alleged smugglers.",
-    "link": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
-    "published": "Thu, 31 Dec 2026 06:15:42 +0100",
-    "source": "News | Euronews RSS",
-    "id": "50b00d39041696c17b373a448a855fbc",
-    "fetched_at": "2026-12-31T08:50:59.278411+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Latest news bulletin | December 31st, 2026 – Morning",
-    "summary": "Catch up with the most important stories from around Europe and beyond this December 31st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "link": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-morning",
-    "published": "Thu, 31 Dec 2026 07:00:32 +0100",
-    "source": "News | Euronews RSS",
-    "id": "9e45321d3a38f882df5eaa3ea1319dd0",
-    "fetched_at": "2026-12-31T08:50:59.278409+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "Mongolia enthrones 11-year-old boy as its highest Buddhist leader",
-    "summary": "An 11-year-old boy has been enthroned as Mongolia’s highest Buddhist leader, the Bogd, in Ulaanbaatar, amid sensitive tensions with China.",
-    "link": "https://www.euronews.com/video/2026/12/31/mongolia-enthrones-11-year-old-boy-as-its-highest-buddhist-leader",
-    "published": "Thu, 31 Dec 2026 07:16:29 +0100",
-    "source": "News | Euronews RSS",
-    "id": "7c6b86c8af238f642461c2067f15c88d",
-    "fetched_at": "2026-12-31T08:50:59.278408+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
-    "summary": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
-    "link": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
-    "published": "Thu, 31 Dec 2026 08:02:15 +0100",
-    "source": "News | Euronews RSS",
-    "id": "0667a3768d32f608564c6c4ba5c15fe7",
-    "fetched_at": "2026-12-31T08:50:59.278406+00:00"
-  },
-  {
-    "region": "Europe",
-    "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says",
-    "summary": "Nuclear-armed rivals India and Pakistan each administer part of the Himalayan region of Kashmir, but both claim the territory in its entirety.",
-    "link": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-    "published": "Thu, 31 Dec 2026 09:37:20 +0100",
-    "source": "News | Euronews RSS",
-    "id": "8cf2d1e6ec5d09eb645a523504c6b1ce",
-    "fetched_at": "2026-12-31T08:50:59.278404+00:00"
-  },
-  {
-    "region": "USA",
-    "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-    "summary": "Pope Leo XIV&apos;s new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he&apos;s not the pontiff&apos;s personal pet.",
-    "link": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-    "published": "Tue, 29 Dec 2026 23:26:43 -0500",
-    "source": "Latest World News on Fox News",
-    "id": "a59c173fa3b52b18c2904bf11345d6d2",
-    "fetched_at": "2026-12-31T08:50:59.278391+00:00"
   }
 ]
